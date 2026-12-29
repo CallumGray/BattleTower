@@ -1,0 +1,925 @@
+Instance,Entry,Species, Ability,Item,Move 1,Move 2,Move 3,Move 4,Lv 50 Speed,Level 50 stats,EVs (HP/Atk/Def/SpA/SpD/Spe),Fixed IVs (Brains only),Nature,Level 100 stats,Lv 100 speed
+1,732,Jolteon,Volt Absorb,King's Rock,Thunderbolt,Thunder Wave,Bite,Shadow Ball,200,140/76/80/162/115/200, 0 / 0 / 0 /255/ 0 /255,,Timid,271/149/156/319/226/394,394
+1,444,Jolteon,Volt Absorb,Cheri Berry,Thunderbolt,Thunder Wave,Attract,Protect,182,140/76/80/178/115/182, 0 / 0 / 0 /255/ 0 /255,,Modest,271/149/156/350/226/359,359
+1,650,Crobat,Inner Focus,Scope Lens,Air Cutter,Double-Edge,Shadow Ball,Screech,182,160/156/100/81/100/182, 0 /255/ 0 / 0 / 0 /255,,Adamant,311/306/196/158/196/359,359
+1,746,Crobat,Inner Focus,BrightPowder,Sludge Bomb,Aerial Ace,Shadow Ball,Confuse Ray,182,160/156/100/81/100/182, 0 /255/ 0 / 0 / 0 /255,,Adamant,311/306/196/158/196/359,359
+1,239,Ninjask,Speed Boost,Petaya Berry,Baton Pass,Swords Dance,Endure,Dig,180,157/110/77/77/91/180,170/ 0 /170/ 0 /170/ 0 ,,Mild,305/216/151/149/178/356,356
+1,344,Ninjask,Speed Boost,Focus Band,Slash,Shadow Ball,Swords Dance,Baton Pass,180,157/110/86/70/91/180,170/ 0 /170/ 0 /170/ 0 ,,Quirky,305/216/168/136/178/356,356
+1,318,Sneasel,Inner Focus / Keen Eye,King's Rock,Crush Claw,Brick Break,Aerial Ace,Screech,172,151/115/96/49/95/172,170/ 0 /170/ 0 / 0 /170,,Jolly,293/226/188/95/186/338,338
+1,373,Dugtrio,Sand Veil / Arena Trap,Soft Sand,Earthquake,Tri Attack,Slash,Sand Tomb,172,110/145/70/63/90/172, 0 /255/ 0 / 0 / 0 /255,,Adamant,211/284/136/122/176/339,339
+1,454,Sceptile,Overgrow,Leftovers,Leaf Blade,Leech Seed,Aerial Ace,Detect,172,145/94/85/172/105/172, 0 / 0 / 0 /255/ 0 /255,,Modest,281/185/166/339/206/339,339
+1,469,Dugtrio,Sand Veil / Arena Trap,King's Rock,Earthquake,AncientPower,Aerial Ace,Tri Attack,172,110/145/70/63/90/172, 0 /255/ 0 / 0 / 0 /255,,Adamant,211/284/136/122/176/339,339
+1,550,Sceptile,Overgrow,Lum Berry,Leaf Blade,ThunderPunch,Attract,Double Team,172,145/94/85/172/105/172, 0 / 0 / 0 /255/ 0 /255,,Modest,281/185/166/339/206/339,339
+1,565,Dugtrio,Sand Veil / Arena Trap,King's Rock,Earthquake,Double-Edge,Sludge Bomb,Fissure,172,110/145/70/63/90/172, 0 /255/ 0 / 0 / 0 /255,,Adamant,211/284/136/122/176/339,339
+1,661,Dugtrio,Sand Veil / Arena Trap,King's Rock,Earthquake,Double-Edge,Rock Slide,Fissure,172,110/145/70/63/90/172, 0 /255/ 0 / 0 / 0 /255,,Adamant,211/284/136/122/176/339,339
+1,742,Sceptile,Overgrow,BrightPowder,Leaf Blade,Dragon Claw,Crunch,ThunderPunch,172,145/94/85/172/105/172, 0 / 0 / 0 /255/ 0 /255,,Modest,281/185/166/339/206/339,339
+1,436,Aerodactyl,Rock Head / Pressure,King's Rock,AncientPower,DragonBreath,Aerial Ace,Roar,171,176/161/85/72/95/171,170/170/ 0 / 0 / 0 /170,,Adamant,343/316/166/140/186/338,338
+1,532,Aerodactyl,Rock Head / Pressure,Choice Band,Hyper Beam,Earthquake,Aerial Ace,AncientPower,171,176/161/85/72/95/171,170/170/ 0 / 0 / 0 /170,,Adamant,343/316/166/140/186/338,338
+1,309,Linoone,Pickup,Choice Band,Trick,Frustration,Thunder Wave,Sand-Attack,167,153/122/81/63/81/167, 0 /255/ 0 / 0 / 0 /255,,Jolly,297/239/158/122/158/328,328
+1,632,Starmie,Illuminate / Natural Cure,Lum Berry,Surf,Psychic,Thunderbolt,Ice Beam,167,135/85/105/167/105/167, 0 / 0 / 0 /255/ 0 /255,,Modest,261/167/206/328/206/329,329
+1,728,Starmie,Illuminate / Natural Cure,Lum Berry,Psychic,Thunderbolt,Ice Beam,Recover,167,135/85/105/167/105/167, 0 / 0 / 0 /255/ 0 /255,,Modest,261/167/206/328/206/329,329
+1,760,Raikou,Pressure,Chesto Berry,Thunderbolt,Thunder Wave,Calm Mind,Rest,167,165/94/95/183/120/167, 0 / 0 / 0 /255/ 0 /255,,Modest,321/185/186/361/236/329,329
+1,771,Raikou,Pressure,BrightPowder,Thunder,Rain Dance,Double Team,Reflect,167,165/94/95/183/120/167, 0 / 0 / 0 /255/ 0 /255,,Modest,321/185/186/361/236/329,329
+1,782,Raikou,Pressure,King's Rock,Thunderbolt,Thunder Wave,Quick Attack,Roar,167,165/94/95/183/120/167, 0 / 0 / 0 /255/ 0 /255,,Modest,321/185/186/361/236/329,329
+1,793,Raikou,Pressure,Lum Berry,Thunderbolt,Bite,Thunder Wave,Reflect,167,165/94/95/183/120/167, 0 / 0 / 0 /255/ 0 /255,,Modest,321/185/186/361/236/329,329
+1,817,Starmie,Illuminate / Natural Cure,Lum Berry,Surf,Psychic,Recover,Light Screen,167,135/85/105/167/105/167, 0 / 0 / 0 /255/ 0 /255,,Modest,261/167/206/328/206/329,329
+1,819,Starmie,Illuminate / Natural Cure,BrightPowder,Psychic,Ice Beam,Cosmic Power,Recover,167,135/85/105/167/105/167, 0 / 0 / 0 /255/ 0 /255,,Modest,261/167/206/328/206/329,329
+1,820,Starmie,Illuminate / Natural Cure,BrightPowder,Surf,Thunderbolt,Cosmic Power,Recover,167,135/85/105/167/105/167, 0 / 0 / 0 /255/ 0 /255,,Modest,261/167/206/328/206/329,329
+1,877,Raikou,Pressure,BrightPowder,Thunderbolt,Double-Edge,Roar,Reflect,167,165/94/95/183/120/167, 0 / 0 / 0 /255/ 0 /255,,Modest,321/185/186/361/236/329,329
+1,422,Gengar,Levitate,Leftovers,Dream Eater,Hypnosis,Confuse Ray,Attract,166,156/76/80/171/95/166,170/ 0 / 0 /170/ 0 /170,,Timid,303/149/156/338/186/327,327
+1,230,Jumpluff,Chlorophyll,Lax Incense,Aerial Ace,Swagger,Psych Up,Synthesis,162,182/75/90/75/105/162,255/ 0 / 0 / 0 / 0 /255,,Docile,354/146/176/146/206/319,319
+1,409,Tauros,Intimidate,Persim Berry,Earthquake,Thrash,Swagger,Facade,162,150/167/115/54/90/162, 0 /255/ 0 / 0 / 0 /255,,Adamant,291/328/226/104/176/319,319
+1,518,Gengar,Levitate,Leftovers,Sludge Bomb,Shadow Ball,Confuse Ray,Will-O-Wisp,162,135/128/80/135/95/162, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/251/156/266/186/319,319
+1,543,Espeon,Synchronize,Chesto Berry,Psychic,Shadow Ball,Calm Mind,Rest,162,140/117/80/150/115/162, 0 /255/ 0 / 0 / 0 /255,,Docile,271/229/156/296/226/319,319
+1,614,Gengar,Levitate,Quick Claw,Psychic,Thunderbolt,Giga Drain,Skill Swap,162,135/76/80/200/95/162, 0 / 0 / 0 /255/ 0 /255,,Modest,261/149/156/394/186/319,319
+1,639,Espeon,Synchronize,Lum Berry,Psychic,Bite,Wish,Reflect,162,140/76/80/200/115/162, 0 / 0 / 0 /255/ 0 /255,,Modest,271/149/156/394/226/319,319
+1,710,Gengar,Levitate,Lum Berry,Psychic,Fire Punch,Ice Punch,Destiny Bond,162,135/76/80/200/95/162, 0 / 0 / 0 /255/ 0 /255,,Modest,261/149/156/394/186/319,319
+1,735,Espeon,Synchronize,BrightPowder,Psychic,Bite,Attract,Calm Mind,162,140/76/80/200/115/162, 0 / 0 / 0 /255/ 0 /255,,Modest,271/149/156/394/226/319,319
+1,801,Gengar,Levitate,BrightPowder,Psychic,Shadow Ball,Thunderbolt,Fire Punch,162,135/76/80/200/95/162, 0 / 0 / 0 /255/ 0 /255,,Modest,261/149/156/394/186/319,319
+1,802,Gengar,Levitate,BrightPowder,Psychic,Shadow Ball,Thunderbolt,Ice Punch,162,135/76/80/200/95/162, 0 / 0 / 0 /255/ 0 /255,,Modest,261/149/156/394/186/319,319
+1,803,Gengar,Levitate,Lum Berry,Psychic,Thunderbolt,Fire Punch,Destiny Bond,162,135/76/80/200/95/162, 0 / 0 / 0 /255/ 0 /255,,Modest,261/149/156/394/186/319,319
+1,804,Gengar,Levitate,Lum Berry,Psychic,Thunderbolt,Ice Punch,Destiny Bond,162,135/76/80/200/95/162, 0 / 0 / 0 /255/ 0 /255,,Modest,261/149/156/394/186/319,319
+1,Spenser Silver,Crobat,Inner Focus,BrightPowder,Confuse Ray,Double Team,Toxic,Fly,162,172/113/93/85/106/162,152/ 0 / 0 /100/106/152 ,16,Adamant,334/221/181/167/207/319,319
+1,40,Diglett,Sand Veil / Arena Trap,King's Rock,Magnitude,Slash,Rock Tomb,Sand-Attack,161,85/107/45/55/58/161, 0 /255/ 0 / 0 / 0 /255,,Naive,161/209/86/106/113/317,317
+1,646,Sceptile,Overgrow,Scope Lens,Leaf Blade,Earthquake,Crush Claw,Aerial Ace,161,145/126/85/146/105/161, 0 /170/ 0 /170/ 0 /170,,Docile,281/248/166/288/206/318,318
+1,493,Electrode,Soundproof / Static,BrightPowder,Thunder,Rain Dance,Double Team,Swagger,160,156/63/111/110/121/160,170/ 0 /170/ 0 /170/ 0 ,,Modest,303/122/218/215/238/316,316
+1,589,Electrode,Soundproof / Static,Liechi Berry,Explosion,Thunderbolt,Thunder Wave,Endure,160,135/112/90/132/90/160, 0 /255/ 0 /255/ 0 / 0 ,,Naughty,261/218/176/259/176/316,316
+1,685,Electrode,Soundproof / Static,Lum Berry,Explosion,Thunderbolt,Thunder Wave,Mirror Coat,160,135/112/90/132/90/160, 0 /255/ 0 /255/ 0 / 0 ,,Naughty,261/218/176/259/176/316,316
+1,369,Scyther,Swarm,BrightPowder,Silver Wind,Aerial Ace,Swords Dance,Double Team,157,145/178/100/67/100/157, 0 /255/ 0 / 0 / 0 /255,,Adamant,281/350/196/131/196/309,309
+1,394,Manectric,Static / Lightningrod,Magnet,Thunderbolt,Flash,Quick Attack,Roar,157,145/85/80/172/80/157, 0 / 0 / 0 /255/ 0 /255,,Modest,281/167/156/339/156/309,309
+1,490,Manectric,Static / Lightningrod,Petaya Berry,Thunder,Rain Dance,Crunch,Roar,157,145/85/80/172/80/157, 0 / 0 / 0 /255/ 0 /255,,Modest,281/167/156/339/156/309,309
+1,586,Manectric,Static / Lightningrod,Lum Berry,Thunderbolt,Iron Tail,Thunder Wave,Roar,157,145/95/80/157/80/157, 0 / 0 / 0 /255/ 0 /255,,Quirky,281/186/156/309/156/309,309
+1,600,Electabuzz,Static,Lum Berry,Fire Punch,Ice Punch,Thunderbolt,Cross Chop,157,140/103/77/147/105/157, 0 / 0 / 0 /255/ 0 /255,,Quirky,271/202/150/289/206/309,309
+1,682,Manectric,Static / Lightningrod,Lum Berry,Thunderbolt,Crunch,Thunder Wave,Roar,157,145/85/80/172/80/157, 0 / 0 / 0 /255/ 0 /255,,Modest,281/167/156/339/156/309,309
+1,599,Kangaskhan,Early Bird,Salac Berry,Reversal,Endure,Thunderbolt,Earthquake,156,180/147/100/54/100/156, 0 /255/ 0 / 0 / 0 /255,,Jolly,351/289/196/104/196/306,306
+1,Anabel Silver,Alakazam,Synchronize / Inner Focus,BrightPowder,ThunderPunch,Fire Punch,Ice Punch,Disable,156,140/60/81/180/102/156,106/ 0 /152/100/ 0 /152 ,24,Modest,270/116/157/356/199/307,307
+1,198,Raticate,Run Away / Guts,Silk Scarf,Endeavor,Pursuit,Scary Face,Quick Attack,152,151/122/80/70/81/152,170/170/ 0 / 0 / 0 /170,,Naive,293/240/156/136/158/299,299
+1,376,Fearow,Keen Eye,Sharp Beak,Drill Peck,Tri Attack,Facade,Mud-Slap,152,140/156/85/73/81/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,271/306/166/142/158/299,299
+1,380,Dodrio,Run Away / Early Bird,Chesto Berry,Drill Peck,Tri Attack,Sleep Talk,Rest,152,135/178/90/72/80/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/350/176/140/156/299,299
+1,431,Ninetales,Flash Fire,Rawst Berry,Flamethrower,Roar,Confuse Ray,Will-O-Wisp,152,148/86/95/146/120/152, 0 / 0 / 0 /255/ 0 /255,,Modest,287/169/186/287/236/299,299
+1,441,Flygon,Levitate,BrightPowder,Earthquake,Steel Wing,Faint Attack,Facade,152,155/167/100/90/100/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,301/328/196/176/196/299,299
+1,455,Charizard,Blaze,Focus Band,Fire Blast,Sunny Day,Roar,Scary Face,152,153/94/98/177/105/152, 0 / 0 / 0 /255/ 0 /255,,Modest,297/183/192/348/206/299,299
+1,456,Typhlosion,Blaze,Focus Band,Fire Blast,Sunny Day,SmokeScreen,Roar,152,153/94/98/177/105/152, 0 / 0 / 0 /255/ 0 /255,,Modest,297/183/192/348/206/299,299
+1,466,Salamence,Intimidate,King's Rock,Dragon Claw,Aerial Ace,Headbutt,Rock Slide,152,170/187/100/130/100/152, 0 /255/ 0 / 0 / 0 /255,,Hardy,331/369/196/256/196/299,299
+1,474,Fearow,Keen Eye,Focus Band,Drill Peck,Tri Attack,Attract,Pursuit,152,140/156/85/73/81/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,271/306/166/142/158/299,299
+1,478,Dodrio,Run Away / Early Bird,King's Rock,Drill Peck,Double-Edge,Faint Attack,Protect,152,135/178/90/72/80/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/350/176/140/156/299,299
+1,488,Raichu,Static,Lum Berry,Thunderbolt,Reversal,Endure,Agility,152,135/156/75/99/100/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/306/146/194/196/299,299
+1,527,Ninetales,Flash Fire,Lum Berry,Heat Wave,Body Slam,Grudge,Sunny Day,152,148/96/95/133/120/152, 0 / 0 / 0 /255/ 0 /255,,Quirky,287/188/186/261/236/299,299
+1,537,Flygon,Levitate,BrightPowder,SolarBeam,Fire Blast,Crunch,Sunny Day,152,155/108/100/145/100/152, 0 / 0 / 0 /255/ 0 /255,,Modest,301/212/196/284/196/299,299
+1,551,Charizard,Blaze,BrightPowder,Earthquake,Aerial Ace,Dragon Dance,SmokeScreen,152,153/149/98/116/105/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,297/293/192/228/206/299,299
+1,568,Fearow,Keen Eye,Scope Lens,Drill Peck,Return,Steel Wing,Faint Attack,152,140/142/85/81/81/152, 0 /255/ 0 / 0 / 0 /255,,Hardy,271/279/166/158/158/299,299
+1,572,Dodrio,Run Away / Early Bird,Lum Berry,Double-Edge,Drill Peck,Steel Wing,Faint Attack,152,135/178/90/72/80/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/350/176/140/156/299,299
+1,584,Raichu,Static,Cheri Berry,Thunder,Rain Dance,Iron Tail,Attract,152,135/110/75/142/100/152, 0 / 0 / 0 /255/ 0 /255,,Docile,261/216/146/279/196/299,299
+1,623,Ninetales,Flash Fire,BrightPowder,Fire Blast,Iron Tail,Confuse Ray,Attract,152,148/96/95/133/120/152, 0 / 0 / 0 /255/ 0 /255,,Quirky,287/188/186/261/236/299,299
+1,647,Charizard,Blaze,Lum Berry,Flamethrower,Dragon Claw,Bite,Brick Break,152,153/94/98/177/105/152, 0 / 0 / 0 /255/ 0 /255,,Modest,297/183/192/348/206/299,299
+1,648,Typhlosion,Blaze,Salac Berry,Earthquake,Overheat,Endure,Reversal,152,153/149/98/116/105/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,297/293/192/228/206/299,299
+1,668,Dodrio,Run Away / Early Bird,Salac Berry,Flail,Endure,Drill Peck,Facade,152,135/178/90/72/80/152, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/350/176/140/156/299,299
+1,719,Ninetales,Flash Fire,White Herb,Overheat,Double-Edge,Confuse Ray,Will-O-Wisp,152,148/96/95/133/120/152, 0 / 0 / 0 /255/ 0 /255,,Quirky,287/188/186/261/236/299,299
+1,758,Zapdos,Pressure,Lum Berry,Thunderbolt,Drill Peck,Thunder Wave,Roar,152,165/110/105/177/110/152, 0 / 0 / 0 /255/ 0 /255,,Docile,321/216/206/349/216/299,299
+1,761,Entei,Pressure,Chesto Berry,Flamethrower,Double Team,Calm Mind,Rest,152,190/121/105/156/95/152, 0 / 0 / 0 /255/ 0 /255,,Modest,371/239/206/306/186/299,299
+1,769,Zapdos,Pressure,BrightPowder,Thunder,Rain Dance,Drill Peck,Double Team,152,165/142/105/145/110/152, 0 /255/ 0 / 0 / 0 /255,,Docile,321/279/206/286/216/299,299
+1,772,Entei,Pressure,BrightPowder,Fire Blast,Sunny Day,SolarBeam,Reflect,152,190/121/105/156/95/152, 0 / 0 / 0 /255/ 0 /255,,Modest,371/239/206/306/186/299,299
+1,783,Entei,Pressure,Lum Berry,Flamethrower,Double-Edge,Swagger,Psych Up,152,190/167/105/110/95/152, 0 /255/ 0 / 0 / 0 /255,,Docile,371/329/206/216/186/299,299
+1,794,Entei,Pressure,King's Rock,Flamethrower,Bite,Double Team,Reflect,152,190/121/105/156/95/152, 0 / 0 / 0 /255/ 0 /255,,Modest,371/239/206/306/186/299,299
+1,831,Salamence,Intimidate,Lum Berry,Flamethrower,Dragon Claw,Crunch,Brick Break,152,170/139/100/178/100/152, 0 / 0 / 0 /255/ 0 /255,,Modest,331/275/196/350/196/299,299
+1,832,Salamence,Intimidate,Leftovers,Flamethrower,Dragon Claw,Crunch,Attract,152,170/139/100/178/100/152, 0 / 0 / 0 /255/ 0 /255,,Modest,331/275/196/350/196/299,299
+1,Spenser Gold,Slaking,Truant,Scope Lens,Hyper Beam,Earthquake,Shadow Ball,Yawn,152,226/212/120/115/85/152, 6 /252/ 0 / 0 / 0 /252 ,31,Hardy,442/419/236/226/166/299,299
+1,Brandon Gold,Zapdos,Pressure,Lum Berry,Thunder,Detect,Drill Peck,Light Screen,152,166/110/123/160/110/152, 6 / 0 /252/ 0 / 0 /252 ,31,Mild,322/216/242/314/216/299,299
+1,447,Espeon,Synchronize,Lum Berry,Psychic,Charm,Calm Mind,Baton Pass,151,140/76/101/165/136/151, 0 / 0 /170/ 0 /170/170,,Modest,271/149/198/325/268/298,298
+1,846,Latias,Levitate,King's Rock,Psychic,Shadow Ball,Earthquake,Aerial Ace,151,155/121/110/151/150/151, 0 /170/ 0 /170/ 0 /170,,Docile,301/238/216/298/296/298,298
+1,850,Latios,Levitate,King's Rock,Psychic,Shadow Ball,Earthquake,Aerial Ace,151,155/131/100/171/130/151, 0 /170/ 0 /170/ 0 /170,,Docile,301/258/196/338/256/298,298
+1,370,Pinsir,Hyper Cutter,Salac Berry,Guillotine,Swords Dance,Flail,Endure,150,172/145/120/67/90/150,255/ 0 / 0 / 0 / 0 /255,,Jolly,334/286/236/131/176/295,295
+1,458,Crobat,Inner Focus,King's Rock,Sludge Bomb,Bite,Astonish,Screech,150,181/131/100/111/100/150,170/170/ 0 /170/ 0 / 0 ,,Quirky,353/258/196/218/196/296,296
+1,521,Heracross,Swarm / Guts,Lum Berry,Megahorn,Earthquake,Attract,Bulk Up,150,187/145/95/54/115/150,255/ 0 / 0 / 0 / 0 /255,,Jolly,364/286/186/104/226/295,295
+1,540,Jolteon,Volt Absorb,Scope Lens,Thunderbolt,Dig,Double Kick,Roar,150,140/117/80/162/115/150, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,271/229/156/319/226/296,296
+1,554,Crobat,Inner Focus,Leftovers,Toxic,Giga Drain,Confuse Ray,Double Team,150,181/99/121/90/133/150,170/ 0 /170/ 0 /170/ 0 ,,Calm,353/194/238/176/261/296,296
+1,578,Xatu,Synchronize / Early Bird,King's Rock,Drill Peck,Psychic,Giga Drain,Steel Wing,150,140/116/90/122/90/150, 0 /170/ 0 /170/ 0 /170,,Jolly,271/228/176/241/176/294,294
+1,628,Aerodactyl,Rock Head / Pressure,King's Rock,Double-Edge,Rock Slide,Fire Blast,Dragon Claw,150,155/157/85/112/95/150, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,301/309/166/219/186/296,296
+1,636,Jolteon,Volt Absorb,BrightPowder,Thunderbolt,Thunder Wave,Agility,Baton Pass,150,161/76/111/130/136/150,170/ 0 /170/ 0 /170/ 0 ,,Bold,313/149/217/256/268/296,296
+1,663,Misdreavus,Levitate,Lum Berry,Destiny Bond,Psychic,Shadow Ball,Thunderbolt,150,135/72/80/137/105/150, 0 / 0 / 0 /255/ 0 /255,,Timid,261/140/156/269/206/295,295
+1,724,Aerodactyl,Rock Head / Pressure,King's Rock,Double-Edge,Earthquake,Fire Blast,Bite,150,155/157/85/112/95/150, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,301/309/166/219/186/296,296
+1,303,Raticate,Run Away / Guts,Focus Band,Super Fang,Hyper Fang,Shadow Ball,Scary Face,149,130/146/80/63/90/149, 0 /255/ 0 / 0 / 0 /255,,Adamant,251/287/156/122/176/293,293
+1,Anabel Gold,Raikou,Pressure,Lum Berry,Thunderbolt,Calm Mind,Reflect,Rest,148,185/94/127/149/120/148,158/ 0 /252/ 0 / 0 /100 ,31,Modest,360/185/249/292/236/291,291
+1,292,Plusle,Plus,Petaya Berry,Thunderbolt,Thunder Wave,Seismic Toss,Wish,147,135/70/60/137/95/147, 0 / 0 / 0 /255/ 0 /255,,Docile,261/136/116/269/186/289,289
+1,293,Minun,Minus,Salac Berry,Thunderbolt,Attract,Charm,Wish,147,135/60/70/127/105/147, 0 / 0 / 0 /255/ 0 /255,,Docile,261/116/136/249/206/289,289
+1,294,Grovyle,Overgrow,Lum Berry,Giga Drain,Crush Claw,Screech,Rock Tomb,147,125/117/65/105/85/147, 0 /255/ 0 / 0 / 0 /255,,Docile,241/229/126/206/166/289,289
+1,465,Arcanine,Intimidate / Flash Fire,King's Rock,Flamethrower,ExtremeSpeed,Crunch,Body Slam,147,165/178/100/108/100/147, 0 /255/ 0 / 0 / 0 /255,,Adamant,321/350/196/212/196/289,289
+1,523,Houndoom,Early Bird / Flash Fire,Lum Berry,Fire Blast,Crunch,Roar,Rest,147,150/99/70/178/100/147, 0 / 0 / 0 /255/ 0 /255,,Modest,291/194/136/350/196/289,289
+1,561,Arcanine,Intimidate / Flash Fire,Lum Berry,Fire Blast,Sunny Day,Crunch,Roar,147,165/130/100/152/100/147, 0 / 0 / 0 /255/ 0 /255,,Docile,321/256/196/299/196/289,289
+1,619,Houndoom,Early Bird / Flash Fire,White Herb,Overheat,Shadow Ball,Sludge Bomb,Double-Edge,147,150/142/70/130/100/147, 0 /255/ 0 / 0 / 0 /255,,Quirky,291/279/136/256/196/289,289
+1,657,Arcanine,Intimidate / Flash Fire,White Herb,Overheat,ExtremeSpeed,Crunch,Aerial Ace,147,165/117/100/167/100/147, 0 / 0 / 0 /255/ 0 /255,,Modest,321/230/196/328/196/289,289
+1,715,Houndoom,Early Bird / Flash Fire,White Herb,Overheat,SolarBeam,Crunch,Sunny Day,147,150/99/70/178/100/147, 0 / 0 / 0 /255/ 0 /255,,Modest,291/194/136/350/196/289,289
+1,753,Arcanine,Intimidate / Flash Fire,White Herb,Overheat,ExtremeSpeed,Crunch,Double-Edge,147,165/130/100/152/100/147, 0 / 0 / 0 /255/ 0 /255,,Docile,321/256/196/299/196/289,289
+1,504,Electabuzz,Static,Leftovers,Thunder,Rain Dance,Attract,Focus Punch,146,140/124/77/136/105/146, 0 /170/ 0 /170/ 0 /170,,Quirky,271/244/150/268/206/288,288
+1,516,Rapidash,Run Away / Flash Fire,Leftovers,Fire Blast,Bounce,Double Team,Attract,146,140/141/90/121/100/146, 0 /170/ 0 /170/ 0 /170,,Docile,271/278/176/238/196/288,288
+1,612,Rapidash,Run Away / Flash Fire,White Herb,Overheat,SolarBeam,Sunny Day,Hypnosis,146,161/108/90/133/100/146,170/ 0 / 0 /170/ 0 /170,,Modest,313/212/176/261/196/288,288
+1,708,Rapidash,Run Away / Flash Fire,White Herb,Overheat,Double-Edge,Iron Tail,Double Kick,146,140/141/90/121/100/146, 0 /170/ 0 /170/ 0 /170,,Docile,271/278/176/238/196/288,288
+1,215,Swellow,Guts,King's Rock,Fly,Endeavor,Facade,Quick Attack,145,167/116/80/63/102/145,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,324/226/156/122/199/286,286
+1,320,Swellow,Guts,King's Rock,Facade,Aerial Ace,Pursuit,Double Team,145,167/116/80/63/102/145,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,324/226/156/122/199/286,286
+1,512,Magmar,Flame Body,Quick Claw,Fire Blast,SmokeScreen,ThunderPunch,Confuse Ray,145,140/103/77/167/105/145, 0 / 0 / 0 /255/ 0 /255,,Modest,271/203/150/328/206/285,285
+1,638,Meganium,Overgrow,Salac Berry,Earthquake,Flail,Endure,Giga Drain,145,155/134/120/93/120/145, 0 /255/ 0 / 0 / 0 /255,,Jolly,301/263/236/181/236/284,284
+1,814,Gardevoir,Synchronize / Trace,Lum Berry,Psychic,Thunderbolt,Will-O-Wisp,Destiny Bond,145,175/76/85/145/135/145,255/ 0 / 0 / 0 / 0 /255,,Timid,340/149/166/286/266/284,284
+1,397,Electrode,Soundproof / Static,Focus Band,Thunderbolt,Swift,Light Screen,Protect,144,167/70/90/145/100/144,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,324/136/176/284/196/284,284
+1,356,Pidgeot,Keen Eye,Scope Lens,Return,Aerial Ace,Steel Wing,Mud-Slap,143,158/145/95/81/90/143, 0 /255/ 0 / 0 / 0 /255,,Adamant,307/284/186/158/176/281,281
+1,67,Pikachu,Static,Light Ball,ThunderPunch,Thunder Wave,Double Team,Quick Attack,142,142/75/50/70/60/142,255/ 0 / 0 / 0 / 0 /255,,Docile,274/146/96/136/116/279,279
+1,91,Abra,Synchronize / Inner Focus,TwistedSpoon,Mimic,Metronome,Flash,Seismic Toss,142,132/44/31/125/75/142,255/ 0 / 0 / 0 / 0 /255,,Lonely,254/83/59/246/146/279,279
+1,227,Venomoth,Shield Dust,Persim Berry,Silver Wind,Psybeam,Sleep Powder,Skill Swap,142,177/85/80/110/95/142,255/ 0 / 0 / 0 / 0 /255,,Quirky,344/166/156/216/186/279,279
+1,297,Ponyta,Run Away / Flash Fire,Sitrus Berry,Flamethrower,Body Slam,Double Kick,Double Team,142,125/105/75/117/85/142, 0 / 0 / 0 /255/ 0 /255,,Quirky,241/206/146/229/166/279,279
+1,305,Furret,Run Away / Keen Eye,Choice Band,Trick,Frustration,Shadow Ball,Follow Me,142,160/140/84/58/75/142, 0 /255/ 0 / 0 / 0 /255,,Adamant,311/276/164/113/146/279,279
+1,332,Venomoth,Shield Dust,Lum Berry,Signal Beam,Psychic,Sludge Bomb,Giga Drain,142,177/85/80/110/95/142,255/ 0 / 0 / 0 / 0 /255,,Docile,344/166/156/216/186/279,279
+1,346,Zangoose,Immunity,Scope Lens,Crush Claw,Shadow Ball,Brick Break,Aerial Ace,142,148/183/80/72/80/142, 0 /255/ 0 / 0 / 0 /255,,Adamant,287/361/156/140/156/279,279
+1,695,Kangaskhan,Early Bird,BrightPowder,Mega Kick,Earthquake,Aerial Ace,Shadow Ball,142,180/161/100/54/100/142, 0 /255/ 0 / 0 / 0 /255,,Adamant,351/317/196/104/196/279,279
+1,781,Moltres,Pressure,Chesto Berry,Fire Blast,Sunny Day,Double Team,Rest,142,165/108/110/194/105/142, 0 / 0 / 0 /255/ 0 /255,,Modest,321/212/216/383/206/279,279
+1,875,Moltres,Pressure,White Herb,Overheat,Sunny Day,Swagger,Facade,142,165/120/110/177/105/142, 0 / 0 / 0 /255/ 0 /255,,Docile,321/236/216/349/206/279,279
+1,Brandon Gold,Moltres,Pressure,BrightPowder,Fire Blast,Hyper Beam,Aerial Ace,Safeguard,142,166/120/127/160/105/142, 6 / 0 /252/ 0 / 0 /252 ,31,Mild,322/236/251/314/206/279,279
+1,392,Raichu,Static,BrightPowder,Thunderbolt,Quick Attack,Light Screen,Double Team,141,135/99/96/144/100/141, 0 / 0 /170/170/ 0 /170,,Modest,261/194/188/283/196/278,278
+1,420,Rapidash,Run Away / Flash Fire,Charcoal,Flamethrower,Double Kick,Quick Attack,Protect,141,140/120/90/145/100/141, 0 / 0 / 0 /255/ 0 /255,,Quiet,271/236/176/284/196/278,278
+1,552,Typhlosion,Blaze,Scope Lens,Flamethrower,ThunderPunch,Aerial Ace,Rock Slide,141,153/125/98/150/105/141, 0 /170/ 0 /170/ 0 /170,,Hardy,297/246/192/296/206/278,278
+1,562,Salamence,Intimidate,Leftovers,Double-Edge,Crunch,Swagger,Protect,141,170/176/100/151/100/141, 0 /170/ 0 /170/ 0 /170,,Hardy,331/348/196/298/196/278,278
+1,627,Tentacruel,Clear Body / Liquid Ooze,Shell Bell,Surf,Giga Drain,Ice Beam,Mirror Coat,141,155/81/106/133/140/141, 0 / 0 /170/170/ 0 /170,,Modest,301/158/208/261/276/278,278
+1,633,Flygon,Levitate,Scope Lens,Earthquake,Dragon Claw,Flamethrower,Giga Drain,141,155/141/100/121/100/141, 0 /170/ 0 /170/ 0 /170,,Hardy,301/278/196/238/196/278,278
+1,729,Flygon,Levitate,Scope Lens,Earthquake,Dragon Claw,Double-Edge,Crunch,141,155/141/100/121/100/141, 0 /170/ 0 /170/ 0 /170,,Hardy,301/278/196/238/196/278,278
+1,743,Charizard,Blaze,White Herb,Overheat,Earthquake,Aerial Ace,Rock Slide,141,153/125/98/150/105/141, 0 /170/ 0 /170/ 0 /170,,Hardy,297/246/192/296/206/278,278
+1,744,Typhlosion,Blaze,White Herb,Overheat,ThunderPunch,Earthquake,Crush Claw,141,153/125/98/150/105/141, 0 /170/ 0 /170/ 0 /170,,Hardy,297/246/192/296/206/278,278
+1,780,Zapdos,Pressure,Leftovers,Thunderbolt,Drill Peck,Thunder Wave,Substitute,141,165/131/105/166/110/141, 0 /170/ 0 /170/ 0 /170,,Docile,321/258/206/328/216/278,278
+1,874,Zapdos,Pressure,Lum Berry,Thunder,Drill Peck,Rain Dance,Double-Edge,141,165/131/105/166/110/141, 0 /170/ 0 /170/ 0 /170,,Docile,321/258/206/328/216/278,278
+1,405,Alakazam,Synchronize / Inner Focus,Focus Band,ThunderPunch,Fire Punch,Ice Punch,Thunder Wave,140,130/63/97/205/105/140, 0 / 0 /255/255/ 0 / 0 ,,Modest,251/122/189/405/206/276,276
+1,501,Alakazam,Synchronize / Inner Focus,Lum Berry,Psychic,Calm Mind,Thunder Wave,Recover,140,130/63/97/205/105/140, 0 / 0 /255/255/ 0 / 0 ,,Modest,251/122/189/405/206/276,276
+1,597,Alakazam,Synchronize / Inner Focus,Choice Band,Trick,Disable,Psychic,Skill Swap,140,130/63/97/205/105/140, 0 / 0 /255/255/ 0 / 0 ,,Modest,251/122/189/405/206/276,276
+1,693,Alakazam,Synchronize / Inner Focus,BrightPowder,Psychic,ThunderPunch,Fire Punch,Ice Punch,140,130/63/97/205/105/140, 0 / 0 /255/255/ 0 / 0 ,,Modest,251/122/189/405/206/276,276
+1,160,Ledian,Swarm / Early Bird,Focus Band,Comet Punch,Baton Pass,Swords Dance,Agility,137,130/87/70/75/130/137, 0 /255/ 0 / 0 / 0 /255,,Bashful,251/169/136/146/256/269,269
+1,173,Volbeat,Illuminate / Swarm,Liechi Berry,Silver Wind,Confuse Ray,Quick Attack,Helping Hand,137,140/125/75/67/95/137, 0 /255/ 0 / 0 / 0 /255,,Quirky,271/245/146/130/186/269,269
+1,278,Volbeat,Illuminate / Swarm,Petaya Berry,Signal Beam,Thunderbolt,Ice Punch,Tail Glow,137,140/93/75/99/95/137, 0 / 0 / 0 /255/ 0 /255,,Quirky,271/182/146/193/186/269,269
+1,279,Illumise,Oblivious,Petaya Berry,Silver Wind,Thunderbolt,Ice Punch,Giga Drain,137,140/67/75/125/95/137, 0 / 0 / 0 /255/ 0 /255,,Quirky,271/130/146/245/186/269,269
+1,352,Stantler,Intimidate,Lax Incense,Frustration,Shadow Ball,Thunder Wave,Confuse Ray,137,148/161/82/94/85/137, 0 /255/ 0 / 0 / 0 /255,,Adamant,287/317/160/185/166/269,269
+1,617,Heracross,Swarm / Guts,BrightPowder,Megahorn,Earthquake,Rock Slide,Brick Break,137,155/194/95/54/115/137, 0 /255/ 0 / 0 / 0 /255,,Adamant,301/383/186/104/226/269,269
+1,707,Golduck,Damp / Cloud Nine,Scope Lens,Surf,Cross Chop,Ice Beam,Aerial Ace,137,155/134/98/115/100/137, 0 /255/ 0 / 0 / 0 /255,,Docile,301/263/192/226/196/269,269
+1,713,Heracross,Swarm / Guts,Salac Berry,Megahorn,Earthquake,Reversal,Endure,137,155/194/95/54/115/137, 0 /255/ 0 / 0 / 0 /255,,Adamant,301/383/186/104/226/269,269
+1,757,Articuno,Pressure,Lum Berry,Ice Beam,Water Pulse,Icy Wind,Roar,137,165/94/120/161/145/137, 0 / 0 / 0 /255/ 0 /255,,Modest,321/185/236/317/286/269,269
+1,762,Suicune,Pressure,Chesto Berry,Surf,Double Team,Calm Mind,Rest,137,175/85/135/156/135/137, 0 / 0 / 0 /255/ 0 /255,,Modest,341/167/266/306/266/269,269
+1,784,Suicune,Pressure,Lum Berry,Surf,Ice Beam,Rain Dance,Roar,137,175/85/135/156/135/137, 0 / 0 / 0 /255/ 0 /255,,Modest,341/167/266/306/266/269,269
+1,795,Suicune,Pressure,BrightPowder,Surf,Ice Beam,Bite,Reflect,137,175/85/135/156/135/137, 0 / 0 / 0 /255/ 0 /255,,Modest,341/167/266/306/266/269,269
+1,Brandon Gold,Articuno,Pressure,Scope Lens,Blizzard,Water Pulse,Aerial Ace,Reflect,137,166/105/136/127/145/137, 6 / 0 /252/ 0 / 0 /252 ,31,Mild,322/206/269/248/286/269,269
+1,348,Sharpedo,Rough Skin,Scope Lens,Double-Edge,Crunch,Earthquake,Surf,136,145/161/60/136/60/136, 0 /170/ 0 /170/ 0 /170,,Quirky,281/318/116/268/116/268,268
+1,427,Houndoom,Early Bird / Flash Fire,Focus Band,Flamethrower,Shadow Ball,Counter,Will-O-Wisp,136,150/131/70/151/100/136, 0 /170/ 0 /170/ 0 /170,,Quirky,291/258/136/298/196/268,268
+1,219,Persian,Limber,Silk Scarf,Fake Out,Slash,Torment,Swagger,135,161/90/101/85/106/135,170/ 0 /170/ 0 /170/ 0 ,,Quirky,313/176/198/166/208/266,266
+1,324,Persian,Limber,Silk Scarf,Frustration,Shadow Ball,Roar,Fake Out,135,161/90/101/85/106/135,170/ 0 /170/ 0 /170/ 0 ,,Quirky,313/176/198/166/208/266,266
+1,440,Starmie,Illuminate / Natural Cure,Shell Bell,Psychic,Confuse Ray,Thunder Wave,Recover,135,167/85/105/167/105/135,255/ 0 / 0 /255/ 0 / 0 ,,Modest,324/167/206/328/206/266,266
+1,536,Starmie,Illuminate / Natural Cure,Shell Bell,Hydro Pump,Thunder,Rain Dance,Recover,135,156/85/126/132/126/135,170/ 0 /170/ 0 /170/ 0 ,,Modest,303/167/248/259/248/266,266
+1,818,Starmie,Illuminate / Natural Cure,Leftovers,Surf,Confuse Ray,Thunder Wave,Recover,135,156/85/126/120/139/135,170/ 0 /170/ 0 /170/ 0 ,,Calm,303/167/248/236/272/266,266
+1,878,Raikou,Pressure,Chesto Berry,Thunderbolt,Calm Mind,Substitute,Rest,135,197/94/127/149/120/135,255/ 0 /255/ 0 / 0 / 0 ,,Modest,384/185/249/292/236/266,266
+1,383,Breloom,Effect Spore,King's Rock,Sky Uppercut,Mach Punch,Headbutt,Counter,134,135/182/100/72/80/134, 0 /255/ 0 / 0 / 0 /255,,Jolly,261/359/196/140/156/262,262
+1,Greta Gold,Breloom,Effect Spore,Lum Berry,Spore,Focus Punch,Giga Drain,Headbutt,134,136/182/100/72/80/134, 6 /252/ 0 / 0 / 0 /252 ,31,Jolly,262/359/196/140/156/262,262
+1,438,Gardevoir,Synchronize / Trace,Leftovers,Dream Eater,Hypnosis,Magical Leaf,Reflect,133,164/76/106/145/135/133,170/ 0 /170/ 0 / 0 /170,,Timid,319/149/208/286/266/261,261
+1,556,Gyarados,Intimidate,Shell Bell,Hydro Pump,Thunderbolt,Fire Blast,Blizzard,133,170/130/99/123/120/133, 0 / 0 / 0 /255/ 0 /255,,Modest,331/257/194/240/236/261,261
+1,93,Gastly,Levitate,Lax Incense,Dream Eater,Hypnosis,Night Shade,Confuse Ray,132,137/61/45/120/55/132,255/ 0 / 0 / 0 / 0 /255,,Lonely,264/116/86/236/106/259,259
+1,281,Charmeleon,Blaze,Scope Lens,Flamethrower,Slash,AncientPower,Dragon Rage,132,133/116/78/100/85/132, 0 /255/ 0 / 0 / 0 /255,,Hardy,257/227/152/196/166/259,259
+1,374,Medicham,Pure Power,Focus Band,Psychic,Hi Jump Kick,Calm Mind,Baton Pass,132,135/112/95/80/95/132, 0 /255/ 0 / 0 / 0 /255,,Docile,261/219/186/156/186/259,259
+1,470,Medicham,Pure Power,Salac Berry,Reversal,Endure,Psychic,Fake Out,132,135/112/95/80/95/132, 0 /255/ 0 / 0 / 0 /255,,Hardy,261/219/186/156/186/259,259
+1,496,Glalie,Inner Focus,Salac Berry,Explosion,Endure,Body Slam,Icy Wind,132,155/132/100/100/100/132, 0 /255/ 0 / 0 / 0 /255,,Quirky,301/259/196/196/196/259,259
+1,566,Medicham,Pure Power,Scope Lens,DynamicPunch,ThunderPunch,Ice Punch,Fire Punch,132,135/80/95/112/95/132, 0 / 0 / 0 /255/ 0 /255,,Hardy,261/156/186/219/186/259,259
+1,630,Gardevoir,Synchronize / Trace,Lum Berry,Psychic,Ice Punch,Fire Punch,Magical Leaf,132,143/76/85/194/135/132, 0 / 0 / 0 /255/ 0 /255,,Modest,277/149/166/383/266/259,259
+1,644,Blaziken,Blaze,Salac Berry,Overheat,Earthquake,Endure,Reversal,132,155/172/90/130/90/132, 0 /255/ 0 / 0 / 0 /255,,Hardy,301/339/176/256/176/259,259
+1,726,Gardevoir,Synchronize / Trace,BrightPowder,Psychic,Thunderbolt,Ice Punch,Fire Punch,132,143/76/85/194/135/132, 0 / 0 / 0 /255/ 0 /255,,Modest,277/149/166/383/266/259,259
+1,816,Gardevoir,Synchronize / Trace,BrightPowder,Psychic,Magical Leaf,Attract,Double Team,132,143/76/85/194/135/132, 0 / 0 / 0 /255/ 0 /255,,Modest,277/149/166/383/266/259,259
+1,856,Dragonite,Inner Focus,Shell Bell,Dragon Claw,Thunderbolt,Surf,Flamethrower,132,166/139/115/167/120/132, 0 / 0 / 0 /255/ 0 /255,,Modest,323/273/226/328/236/259,259
+1,857,Dragonite,Inner Focus,Shell Bell,Dragon Claw,Thunderbolt,Surf,Ice Beam,132,166/139/115/167/120/132, 0 / 0 / 0 /255/ 0 /255,,Modest,323/273/226/328/236/259,259
+1,858,Dragonite,Inner Focus,Shell Bell,Dragon Claw,Flamethrower,Ice Beam,Brick Break,132,166/139/115/167/120/132, 0 / 0 / 0 /255/ 0 /255,,Modest,323/273/226/328/236/259,259
+1,Anabel Gold,Latios,Levitate,BrightPowder,Psychic,Calm Mind,Recover,Dragon Claw,131,187/99/132/165/130/131,252/ 0 /252/ 0 / 0 / 6  ,31,Modest,364/194/259/325/256/257,257
+1,Tucker Gold,Latias,Levitate,Chesto Berry,Thunderbolt,Psychic,Calm Mind,Rest,131,187/90/142/143/150/131,252/ 0 /252/ 0 / 0 / 6  ,31,Modest,364/176/279/281/296/257,257
+1,335,Jumpluff,Chlorophyll,Leftovers,Leech Seed,Sleep Powder,Giga Drain,Double Team,130,150/67/134/75/137/130, 0 / 0 /255/ 0 /255/ 0 ,,Bold,291/131/262/146/269/256,256
+1,505,Tauros,Intimidate,Chesto Berry,Double-Edge,Earthquake,Double Team,Rest,130,182/167/115/54/90/130,255/255/ 0 / 0 / 0 / 0 ,,Adamant,354/328/226/104/176/256,256
+1,601,Tauros,Intimidate,Leftovers,Double-Edge,Earthquake,Flamethrower,Ice Beam,130,150/152/115/92/90/130, 0 /255/ 0 /255/ 0 / 0 ,,Docile,291/299/226/179/176/256,256
+1,697,Tauros,Intimidate,BrightPowder,Double-Edge,Rock Tomb,Thunderbolt,Surf,130,150/152/115/92/90/130, 0 /255/ 0 /255/ 0 / 0 ,,Docile,291/299/226/179/176/256,256
+1,766,Latias,Levitate,Lum Berry,Psychic,Thunderbolt,Ice Beam,Dragon Claw,130,187/90/110/178/150/130,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/176/216/350/296/256,256
+1,767,Latios,Levitate,Lum Berry,Psychic,Thunderbolt,Ice Beam,Dragon Claw,130,187/99/100/200/130/130,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/194/196/394/256/256,256
+1,777,Latias,Levitate,Quick Claw,Psychic,Thunderbolt,Ice Beam,Earthquake,130,155/132/110/162/150/130, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/259/216/319/296/256,256
+1,778,Latios,Levitate,Quick Claw,Psychic,Thunderbolt,Ice Beam,Earthquake,130,155/142/100/182/130/130, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/279/196/359/256/256,256
+1,788,Latias,Levitate,Focus Band,Dragon Claw,Thunderbolt,Ice Beam,Earthquake,130,155/132/110/162/150/130, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/259/216/319/296/256,256
+1,789,Latios,Levitate,Focus Band,Dragon Claw,Thunderbolt,Ice Beam,Earthquake,130,155/142/100/182/130/130, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/279/196/359/256/256,256
+1,799,Latias,Levitate,Leftovers,Mist Ball,Shadow Ball,Charm,Reflect,130,176/121/110/151/150/130,170/170/ 0 /170/ 0 / 0 ,,Docile,343/238/216/298/296/256,256
+1,800,Latios,Levitate,Lum Berry,Luster Purge,Thunderbolt,Ice Beam,Dragon Claw,130,187/99/100/200/130/130,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/194/196/394/256/256,256
+1,843,Latias,Levitate,BrightPowder,Dragon Claw,Thunder Wave,Calm Mind,Recover,130,176/90/131/143/171/130,170/ 0 /170/ 0 /170/ 0 ,,Modest,343/176/258/281/338/256,256
+1,844,Latias,Levitate,Shell Bell,Mist Ball,Dragon Claw,Attract,Thunder Wave,130,187/90/110/178/150/130,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/176/216/350/296/256,256
+1,845,Latias,Levitate,Leftovers,Earthquake,Shadow Ball,Swagger,Psych Up,130,187/110/142/117/150/130,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,364/215/279/230/296/256,256
+1,847,Latios,Levitate,BrightPowder,Dragon Claw,Thunder Wave,Calm Mind,Recover,130,176/99/121/165/151/130,170/ 0 /170/ 0 /170/ 0 ,,Modest,343/194/238/325/298/256,256
+1,848,Latios,Levitate,Shell Bell,Luster Purge,Shadow Ball,Dragon Claw,Thunder Wave,130,155/142/100/182/130/130, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/279/196/359/256/256,256
+1,849,Latios,Levitate,BrightPowder,Earthquake,Shadow Ball,Dragon Dance,Recover,130,187/121/132/135/130/130,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,364/237/259/266/256/256,256
+1,Greta Silver,Heracross,Guts / Swarm,Salac Berry,Megahorn,Rock Tomb,Endure,Reversal,130,163/159/90/49/122/130,106/152/ 0 /0/100/152 ,20,Jolly,316/313/175/94/240/256,256
+1,Greta Gold,Gengar,Levitate,Leftovers,Psychic,Hypnosis,Dream Eater,Destiny Bond,130,167/76/112/166/95/130,252/ 0 /252/ 6 / 0 / 0  ,31,Modest,324/149/219/326/186/256,256
+1,637,Flareon,Flash Fire,Quick Claw,Shadow Ball,Flail,Endure,Overheat,128,140/182/80/103/130/128, 0 /255/ 0 / 0 / 0 /255,,Jolly,271/359/156/203/256/251,251
+1,69,Poliwag,Water Absorb / Damp,Mystic Water,Hypnosis,Icy Wind,Water Gun,Rain Dance,127,147/70/66/60/60/127,255/ 0 / 0 / 0 / 0 /255,,Relaxed,284/136/127/116/116/251,251
+1,92,Doduo,Run Away / Early Bird,Liechi Berry,Fury Attack,Uproar,Mud-Slap,Faint Attack,127,142/116/58/55/55/127,255/ 0 / 0 / 0 / 0 /255,,Lonely,274/226/113/106/106/249,249
+1,144,Elekid,Static,Cheri Berry,ThunderPunch,Quick Attack,Swift,Light Screen,127,152/83/57/117/67/127,255/ 0 / 0 /255/ 0 / 0 ,,Naive,294/162/110/229/131/248,248
+1,155,Beedrill,Swarm,Scope Lens,Twineedle,Pursuit,Endeavor,Agility,127,140/145/60/65/90/127, 0 /255/ 0 / 0 / 0 /255,,Naughty,271/284/116/126/176/249,249
+1,353,Absol,Pressure,Choice Band,Double-Edge,Shadow Ball,Aerial Ace,Iron Tail,127,140/200/80/85/80/127, 0 /255/ 0 / 0 / 0 /255,,Adamant,271/394/156/167/156/249,249
+1,Tucker Silver,Salamence,Blaze,Lum Berry,Earthquake,Brick Break,Dragon Claw,Aerial Ace,127,184/185/108/112/95/127,152/152/106/ 0 / 0 /100 ,20,Adamant,358/366/211/220/185/250,250
+1,Spenser Gold,Arcanine,Flash Fire / Intimidate,White Herb,Overheat,ExtremeSpeed,Roar,Protect,127,166/162/118/120/100/127, 6 /252/252/ 0 / 0 / 0  ,31,Hasty,322/319/233/236/196/248,248
+1,45,Taillow,Guts,Salac Berry,Fly,Quick Attack,Endeavor,Focus Energy,126,136/96/45/50/55/126,170/170/ 0 / 0 / 0 /170,,Gentle,263/188/86/96/105/248,248
+1,515,Golduck,Damp / Cloud Nine,Lum Berry,Cross Chop,Surf,Swagger,Psych Up,126,155/123/98/136/100/126, 0 /170/ 0 /170/ 0 /170,,Quirky,301/242/192/268/196/248,248
+1,Spenser Silver,Slaking,Truant,Scope Lens,Earthquake,Swagger,Shadow Ball,Brick Break,126,237/192/113/120/78/126,152/152/ 0 /100/ 0 /106 ,16,Hardy,464/379/221/236/151/247,247
+1,170,Kadabra,Synchronize / Inner Focus,TwistedSpoon,Confusion,Role Play,Future Sight,Disable,125,147/55/90/126/90/125,255/ 0 /255/ 0 / 0 / 0 ,,Impish,284/106/174/248/176/246,246
+1,275,Kadabra,Synchronize / Inner Focus,TwistedSpoon,Psychic,Thunder Wave,Reflect,Recover,125,147/49/82/154/90/125,255/ 0 /255/ 0 / 0 / 0 ,,Modest,284/95/159/303/176/246,246
+1,696,Electabuzz,Static,Scope Lens,Thunderbolt,Psychic,Mega Kick,Cross Chop,125,140/135/77/147/105/125, 0 /255/ 0 /255/ 0 / 0 ,,Docile,271/265/150/289/206/246,246
+1,553,Lapras,Water Absorb / Shell Armor,Quick Claw,Surf,Ice Beam,Body Slam,Roar,123,205/94/100/137/115/123, 0 / 0 / 0 /255/ 0 /255,,Timid,401/185/196/269/226/240,240
+1,38,Spearow,Keen Eye,Liechi Berry,Fury Attack,Pursuit,Mirror Move,Protect,122,147/80/50/51/51/122,255/ 0 / 0 / 0 / 0 /255,,Docile,284/156/96/98/98/239,239
+1,245,Magneton,Magnet Pull / Sturdy,Cheri Berry,Shock Wave,SonicBoom,Thunder Wave,Supersonic,122,125/88/103/172/90/122, 0 / 0 / 0 /255/ 0 /255,,Lonely,241/171/203/339/176/239,239
+1,268,Delcatty,Cute Charm,Quick Claw,Fake Tears,Sing,Thunderbolt,Ice Beam,122,145/76/85/117/75/122, 0 / 0 / 0 /255/ 0 /255,,Modest,281/149/166/229/146/239,239
+1,481,Breloom,Effect Spore,BrightPowder,Giga Drain,Leech Seed,Focus Punch,Spore,122,135/150/100/112/80/122, 0 / 0 / 0 /255/ 0 /255,,Docile,261/296/196/219/156/239,239
+1,575,Breloom,Effect Spore,Leftovers,Iron Tail,Focus Punch,Attract,Spore,122,135/200/100/72/80/122, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/394/196/140/156/239,239
+1,671,Breloom,Effect Spore,Quick Claw,Focus Punch,Sludge Bomb,Spore,Double Team,122,135/200/100/72/80/122, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/394/196/140/156/239,239
+1,833,Metagross,Clear Body,Quick Claw,Explosion,Earthquake,Rock Slide,Brick Break,122,176/176/150/103/110/122,170/170/ 0 / 0 / 0 /170,,Jolly,343/348/296/203/216/239,239
+1,213,Sneasel,Inner Focus / Keen Eye,Persim Berry,Faint Attack,Fake Out,Icy Wind,Quick Attack,121,151/115/106/55/116/121,170/ 0 /170/ 0 /170/ 0 ,,Relaxed,293/226/206/106/228/239,239
+1,592,Glalie,Inner Focus,Shell Bell,Blizzard,Earthquake,Double-Edge,Shadow Ball,121,155/121/100/121/100/121, 0 /170/ 0 /170/ 0 /170,,Hardy,301/238/196/238/196/238,238
+1,813,Gardevoir,Synchronize / Trace,Salac Berry,Psychic,Shadow Ball,Endure,Destiny Bond,121,164/85/106/145/135/121,170/ 0 /170/ 0 / 0 /170,,Docile,319/166/208/286/266/238,238
+1,116,Voltorb,Soundproof / Static,Lax Incense,Spark,Screech,Rollout,Light Screen,120,147/50/70/107/75/120,255/ 0 / 0 /255/ 0 / 0 ,,Docile,284/96/136/209/146/236,236
+1,204,Linoone,Pickup,White Herb,Secret Power,Sand-Attack,Covet,Tickle,120,185/134/81/63/81/120,255/255/ 0 / 0 / 0 / 0 ,,Adamant,360/262/158/122/158/236,236
+1,412,Miltank,Thick Fat,Focus Band,Facade,Shadow Ball,Counter,Milk Drink,120,191/100/146/54/122/120,170/ 0 /170/ 0 /170/ 0 ,,Careful,373/196/288/104/239/236,236
+1,435,Tentacruel,Clear Body / Liquid Ooze,Persim Berry,Sludge Bomb,Icy Wind,Barrier,Confuse Ray,120,155/122/128/90/140/120, 0 /255/255/ 0 / 0 / 0 ,,Impish,301/239/251/176/276/236,236
+1,468,Slaking,Truant,Scope Lens,Yawn,Bulk Up,Swagger,Aerial Ace,120,246/198/141/103/106/120,170/ 0 /170/ 0 /170/ 0 ,,Adamant,483/391/278/203/208/236,236
+1,508,Miltank,Thick Fat,Leftovers,Focus Punch,Shadow Ball,Attract,Thunder Wave,120,191/121/125/54/122/120,170/170/ 0 / 0 /170/ 0 ,,Careful,373/238/246/104/239/236,236
+1,531,Tentacruel,Clear Body / Liquid Ooze,Leftovers,Toxic,Giga Drain,Confuse Ray,Surf,120,176/90/106/121/140/120,170/ 0 /170/170/ 0 / 0 ,,Hardy,343/176/208/238/276/236,236
+1,564,Slaking,Truant,Leftovers,Mega Kick,Shadow Ball,Yawn,Amnesia,120,225/198/152/103/117/120, 0 / 0 /255/ 0 /255/ 0 ,,Adamant,441/391/299/203/229/236,236
+1,590,Exploud,Soundproof,White Herb,Overheat,Ice Beam,ThunderPunch,Extrasensory,120,179/100/83/157/83/120, 0 / 0 / 0 /255/ 0 /255,,Modest,349/196/162/309/162/235,235
+1,604,Miltank,Thick Fat,Salac Berry,Reversal,Endure,Earthquake,Shadow Ball,120,170/145/125/54/122/120, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,331/284/246/104/239/236,236
+1,658,Salamence,Intimidate,Salac Berry,Double-Edge,Earthquake,Crunch,Endure,120,170/187/100/162/100/120, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,331/369/196/319/196/236,236
+1,660,Slaking,Truant,Choice Band,Earthquake,Shadow Ball,Aerial Ace,Brick Break,120,225/198/152/103/117/120, 0 / 0 /255/ 0 /255/ 0 ,,Adamant,441/391/299/203/229/236,236
+1,664,Fearow,Keen Eye,Lum Berry,Drill Peck,Double-Edge,Steel Wing,Sky Attack,120,140/142/85/113/81/120, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,271/279/166/221/158/236,236
+1,680,Raichu,Static,BrightPowder,Thunderbolt,Thunder Wave,Protect,Mega Kick,120,135/142/75/142/100/120, 0 /255/ 0 /255/ 0 / 0 ,,Docile,261/279/146/279/196/236,236
+1,700,Miltank,Thick Fat,Lum Berry,Double-Edge,Curse,Double Team,Milk Drink,120,170/145/125/54/122/120, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,331/284/246/104/239/236,236
+1,723,Tentacruel,Clear Body / Liquid Ooze,Shell Bell,Hydro Pump,Sludge Bomb,Ice Beam,Mirror Coat,120,155/111/106/121/140/120, 0 /170/170/170/ 0 / 0 ,,Quirky,301/218/208/238/276/236,236
+1,754,Salamence,Intimidate,BrightPowder,Double-Edge,Earthquake,Aerial Ace,Dragon Dance,120,202/205/100/117/100/120,255/255/ 0 / 0 / 0 / 0 ,,Adamant,394/405/196/230/196/236,236
+1,756,Slaking,Truant,Lum Berry,Thunderbolt,Flamethrower,Ice Beam,Yawn,120,225/162/120/161/117/120, 0 / 0 / 0 /255/255/ 0 ,,Modest,441/320/236/317/229/236,236
+1,791,Zapdos,Pressure,Shell Bell,Thunderbolt,Drill Peck,Thunder Wave,Light Screen,120,165/142/105/177/110/120, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/279/206/349/216/236,236
+1,829,Salamence,Intimidate,BrightPowder,Facade,Earthquake,Rock Slide,Dragon Dance,120,191/171/121/117/121/120,170/ 0 /170/ 0 /170/ 0 ,,Adamant,373/336/238/230/238/236,236
+1,830,Salamence,Intimidate,Lum Berry,Headbutt,Aerial Ace,Crunch,Dragon Dance,120,191/155/121/130/121/120,170/ 0 /170/ 0 /170/ 0 ,,Hardy,373/306/238/256/238/236,236
+1,873,Zapdos,Pressure,Scope Lens,Thunderbolt,Drill Peck,Double-Edge,Thunder Wave,120,165/142/105/177/110/120, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/279/206/349/216/236,236
+1,879,Entei,Pressure,Salac Berry,Fire Blast,Double-Edge,Endure,Reflect,120,190/135/137/110/127/120, 0 / 0 /255/ 0 /255/ 0 ,,Docile,371/266/269/216/249/236,236
+1,880,Entei,Pressure,Chesto Berry,Flamethrower,Calm Mind,Roar,Rest,120,190/121/137/121/127/120, 0 / 0 /255/ 0 /255/ 0 ,,Modest,371/239/269/237/249/236,236
+1,Tucker Silver,Charizard,Torrent,White Herb,Overheat,Rock Slide,Aerial Ace,Earthquake,120,160/118/106/136/100/120,100/152/106/ 0 / 0 /152 ,20,Quiet,311/231/207/267/195/236,236
+1,574,Lanturn,Volt Absorb / Illuminate,BrightPowder,Hydro Pump,Thunder,Confuse Ray,Rain Dance,119,200/70/78/140/96/119, 0 / 0 / 0 /255/ 0 /255,,Modest,391/136/152/276/188/233,233
+1,670,Lanturn,Volt Absorb / Illuminate,Lum Berry,Surf,Thunderbolt,Ice Beam,Confuse Ray,119,200/70/78/140/96/119, 0 / 0 / 0 /255/ 0 /255,,Modest,391/136/152/276/188/233,233
+1,65,Electrike,Static / Lightningrod,Cheri Berry,Spark,Thunder Wave,Roar,Quick Attack,117,147/65/60/85/60/117,255/ 0 / 0 / 0 / 0 /255,,Docile,284/126/116/166/116/229,229
+1,66,Vulpix,Flash Fire,Rawst Berry,Will-O-Wisp,Confuse Ray,Fire Spin,Quick Attack,117,145/61/60/70/85/117,255/ 0 / 0 / 0 / 0 /255,,Docile,280/118/116/136/166/229,229
+1,74,Remoraid,Hustle,Petaya Berry,BubbleBeam,Aurora Beam,Psybeam,Protect,117,110/85/55/117/55/117, 0 / 0 / 0 /255/ 0 /255,,Quirky,211/166/106/229/106/229,229
+1,158,Beautifly,Swarm,Mental Herb,Silver Wind,Mega Drain,Attract,Whirlwind,117,167/90/70/110/70/117,255/ 0 / 0 / 0 / 0 /255,,Docile,324/176/136/216/136/229,229
+1,159,Dustox,Shield Dust,SilverPowder,Silver Wind,Toxic,Psybeam,Whirlwind,117,167/70/90/70/110/117,255/ 0 / 0 / 0 / 0 /255,,Docile,324/136/176/136/216/229,229
+1,255,Cacturne,Sand Veil,Scope Lens,Needle Arm,Faint Attack,Acid,Mega Punch,117,177/135/72/135/80/117,255/ 0 / 0 / 0 / 0 /255,,Hasty,344/266/140/266/156/229,229
+1,Anabel Silver,Entei,Pressure,Lum Berry,Fire Blast,Calm Mind,Return,Roar,117,199/166/108/119/92/117,100/152/152/100/ 6 / 0  ,24,Lonely,389/326/213/234/180/229,229
+2,211,Gligar,Hyper Cutter / Sand Veil,Scope Lens,Metal Claw,Dig,Aerial Ace,Quick Attack,116,172/95/112/55/117/116,255/ 0 / 0 / 0 /255/ 0 ,,Hasty,334/186/221/106/229/226,226
+2,Spenser Gold,Suicune,Pressure,King's Rock,Blizzard,Surf,Bite,Calm Mind,116,207/95/150/110/135/116,252/ 0 /252/ 0 / 0 / 6  ,31,Hasty,404/186/296/216/266/227,227
+2,180,Haunter,Levitate,Persim Berry,Shadow Punch,Confuse Ray,Spite,Grudge,115,152/102/65/149/67/115,255/255/ 0 / 0 / 0 / 0 ,,Rash,294/199/126/292/131/226,226
+2,187,Plusle,Plus,Petaya Berry,Spark,Fake Tears,Quick Attack,Helping Hand,115,167/70/92/105/95/115,255/ 0 /255/ 0 / 0 / 0 ,,Docile,324/136/179/206/186/226,226
+2,188,Minun,Minus,Salac Berry,Spark,Charm,Encore,Helping Hand,115,167/60/102/95/105/115,255/ 0 /255/ 0 / 0 / 0 ,,Docile,324/116/199/186/206/226,226
+2,233,Primeape,Vital Spirit,Scope Lens,Karate Chop,Counter,Swagger,Screech,115,161/125/101/80/111/115,170/ 0 /170/ 0 /170/ 0 ,,Quirky,313/246/198/156/218/226,226
+2,243,Sharpedo,Rough Skin,Scope Lens,Slash,Bite,Water Pulse,Scary Face,115,145/189/60/103/92/115, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,281/372/116/203/179/226,226
+2,338,Primeape,Vital Spirit,Scope Lens,Cross Chop,Rock Tomb,Overheat,Bulk Up,115,161/125/101/80/111/115,170/ 0 /170/ 0 /170/ 0 ,,Quirky,313/246/198/156/218/226,226
+2,378,Jynx,Oblivious,Shell Bell,Ice Beam,Fake Out,Lovely Kiss,Attract,115,172/63/55/183/115/115,255/ 0 / 0 /255/ 0 / 0 ,,Modest,334/122/106/361/226/226,226
+2,386,Xatu,Synchronize / Early Bird,Sharp Beak,Drill Peck,Night Shade,Wish,Future Sight,115,161/116/90/136/90/115,170/170/ 0 /170/ 0 / 0 ,,Hardy,313/228/176/268/176/226,226
+2,476,Jynx,Oblivious,BrightPowder,Perish Song,Mean Look,Lovely Kiss,Protect,115,172/70/95/121/115/115,255/ 0 /255/ 0 / 0 / 0 ,,Impish,334/136/185/239/226/226,226
+2,485,Xatu,Synchronize / Early Bird,Leftovers,Fly,Toxic,Confuse Ray,Attract,115,161/95/122/103/111/115,170/ 0 /170/ 0 /170/ 0 ,,Impish,313/186/239/203/218/226,226
+2,570,Jynx,Oblivious,Quick Claw,Dream Eater,Lovely Kiss,Attract,Substitute,115,172/70/87/135/115/115,255/ 0 /255/ 0 / 0 / 0 ,,Hardy,334/136/169/266/226/226,226
+2,666,Jynx,Oblivious,Lum Berry,Psychic,Ice Beam,Lovely Kiss,Fake Tears,115,172/63/55/183/115/115,255/ 0 / 0 /255/ 0 / 0 ,,Modest,334/122/106/361/226/226,226
+2,674,Xatu,Synchronize / Early Bird,Petaya Berry,Psychic,Drill Peck,Shadow Ball,Confuse Ray,115,140/127/90/147/90/115, 0 /255/ 0 /255/ 0 / 0 ,,Docile,271/249/176/289/176/226,226
+2,608,Magmar,Flame Body,Scope Lens,Mega Kick,Cross Chop,Iron Tail,Counter,113,140/147/119/108/105/113, 0 /255/255/ 0 / 0 / 0 ,,Impish,271/289/234/212/206/222,222
+2,704,Magmar,Flame Body,Scope Lens,Flamethrower,Psychic,Cross Chop,Confuse Ray,113,172/115/109/120/105/113,255/ 0 /255/ 0 / 0 / 0 ,,Docile,334/226/213/236/206/222,222
+2,264,Scyther,Swarm,Liechi Berry,Fury Cutter,Aerial Ace,Light Screen,Double Team,112,177/162/110/75/100/112,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,344/319/215/146/196/221,221
+2,408,Electabuzz,Static,Cheri Berry,Thunderbolt,Thunder Wave,Brick Break,Light Screen,112,161/103/108/136/105/112,170/ 0 /170/170/ 0 / 0 ,,Relaxed,313/202/211/268/206/221,221
+2,524,Donphan,Sturdy,Quick Claw,Flail,Endure,Earthquake,Rock Tomb,112,165/172/140/72/80/112, 0 /255/ 0 / 0 / 0 /255,,Jolly,321/339/276/140/156/218,218
+2,185,Murkrow,Insomnia,Lax Incense,Faint Attack,Fly,Torment,Taunt,111,156/105/83/105/83/111,170/ 0 /170/ 0 /170/ 0 ,,Quirky,303/206/162/206/162/218,218
+2,251,Pidgeot,Keen Eye,Sharp Beak,Aerial Ace,FeatherDance,Mud-Slap,Faint Attack,111,190/132/95/90/90/111,255/255/ 0 / 0 / 0 / 0 ,,Hardy,370/259/186/176/176/218,218
+2,290,Murkrow,Insomnia,BrightPowder,Perish Song,Mean Look,Double Team,Thunder Wave,111,156/105/83/105/83/111,170/ 0 /170/ 0 /170/ 0 ,,Quirky,303/206/162/206/162/218,218
+2,467,Metagross,Clear Body,Leftovers,Meteor Mash,Aerial Ace,Facade,Light Screen,111,155/194/150/103/131/111, 0 /170/ 0 / 0 /170/170,,Adamant,301/382/296/203/258/218,218
+2,563,Metagross,Clear Body,Lum Berry,Earthquake,Meteor Mash,Psych Up,Swagger,111,176/171/150/103/131/111,170/ 0 / 0 / 0 /170/170,,Adamant,343/336/296/203/258/218,218
+2,659,Metagross,Clear Body,Chesto Berry,Earthquake,Meteor Mash,Double Team,Rest,111,176/194/150/103/110/111,170/170/ 0 / 0 / 0 /170,,Adamant,343/382/296/203/216/218,218
+2,836,Metagross,Clear Body,Quick Claw,Meteor Mash,Earthquake,Brick Break,Explosion,111,176/194/150/103/110/111,170/170/ 0 / 0 / 0 /170,,Adamant,343/382/296/203/216/218,218
+2,57,Meowth,Pickup,Persim Berry,Slash,Bite,Screech,Fake Out,110,147/97/55/60/60/110,255/255/ 0 / 0 / 0 / 0 ,,Quirky,284/189/106/116/116/216,216
+2,156,Poliwhirl,Water Absorb / Damp,Petaya Berry,Water Pulse,DoubleSlap,Icy Wind,Rain Dance,110,172/85/85/102/70/110,255/ 0 / 0 /255/ 0 / 0 ,,Quirky,334/166/166/199/136/216,216
+2,192,Ponyta,Run Away / Flash Fire,Rawst Berry,Fire Spin,Bounce,Quick Attack,Tail Whip,110,157/137/75/85/85/110,255/255/ 0 / 0 / 0 / 0 ,,Hardy,304/269/146/166/166/216,216
+2,200,Furret,Run Away / Keen Eye,Liechi Berry,Slam,Protect,Helping Hand,Follow Me,110,160/96/116/65/107/110, 0 / 0 /255/ 0 /255/ 0 ,,Serious,311/188/227/126/209/216,216
+2,222,Vigoroth,Vital Spirit,Focus Band,Slash,Counter,Encore,Uproar,110,187/145/90/75/75/110,255/255/ 0 / 0 / 0 / 0 ,,Lonely,364/284/176/146/146/216,216
+2,241,Zangoose,Immunity,Persim Berry,Slash,Double Kick,Roar,Quick Attack,110,180/167/80/80/80/110,255/255/ 0 / 0 / 0 / 0 ,,Hardy,350/329/156/156/156/216,216
+2,327,Vigoroth,Vital Spirit,Salac Berry,Crush Claw,Reversal,Endure,Shadow Ball,110,155/145/100/67/107/110, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,301/284/196/131/209/216,216
+2,337,Golbat,Inner Focus,Scope Lens,Sludge Bomb,Shadow Ball,Confuse Ray,Air Cutter,110,182/145/90/76/95/110,255/255/ 0 / 0 / 0 / 0 ,,Adamant,354/284/176/149/186/216,216
+2,407,Kangaskhan,Early Bird,Focus Band,Dizzy Punch,Brick Break,Counter,Fake Out,110,212/161/100/54/100/110,255/255/ 0 / 0 / 0 / 0 ,,Adamant,414/317/196/104/196/216,216
+2,479,Mr. Mime,Soundproof,Liechi Berry,Baton Pass,Swagger,Psych Up,Psychic,110,136/72/106/108/161/110,170/ 0 /170/ 0 /170/ 0 ,,Adamant,263/138/208/212/318/216,216
+2,503,Kangaskhan,Early Bird,Lum Berry,Crush Claw,Shadow Ball,Attract,Rest,110,212/161/100/54/100/110,255/255/ 0 / 0 / 0 / 0 ,,Adamant,414/317/196/104/196/216,216
+2,573,Mr. Mime,Soundproof,Choice Band,Trick,Torment,Psychic,Thunderbolt,110,147/58/85/167/140/110,255/ 0 / 0 /255/ 0 / 0 ,,Modest,284/113/166/328/276/216,216
+2,669,Mr. Mime,Soundproof,BrightPowder,Psychic,Thunderbolt,Ice Punch,Fire Punch,110,147/58/85/167/140/110,255/ 0 / 0 /255/ 0 / 0 ,,Modest,284/113/166/328/276/216,216
+2,759,Moltres,Pressure,Lum Berry,Flamethrower,Aerial Ace,Mud-Slap,Roar,110,165/152/110/177/105/110, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/299/216/349/206/216,216
+2,770,Moltres,Pressure,White Herb,Overheat,Aerial Ace,Double Team,Protect,110,165/152/110/177/105/110, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,321/299/216/349/206/216,216
+2,876,Moltres,Pressure,White Herb,Overheat,Double-Edge,Aerial Ace,Steel Wing,110,165/152/110/177/105/110, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/299/216/349/206/216,216
+2,114,Eevee,Run Away,Salac Berry,Charm,Attract,Flail,Endure,107,162/75/70/65/85/107,255/ 0 / 0 / 0 / 0 /255,,Docile,314/146/136/126/166/209,209
+2,234,Hitmonlee,Limber,Black Belt,Rolling Kick,Brick Break,Focus Energy,Facade,107,157/154/105/49/130/107,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,304/303/205/95/256/210,210
+2,339,Hitmonlee,Limber,Lax Incense,Mega Kick,Brick Break,Foresight,Rock Tomb,107,157/154/105/49/130/107,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,304/303/205/95/256/210,210
+2,46,Wingull,Keen Eye,Persim Berry,Water Pulse,Fly,Quick Attack,Steel Wing,105,147/50/50/107/50/105,255/ 0 / 0 /255/ 0 / 0 ,,Hardy,284/96/96/209/96/206,206
+2,124,Luvdisc,Swift Swim,Quick Claw,Sweet Kiss,Attract,Dive,Rain Dance,105,150/50/83/92/85/105,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,290/96/160/179/166/207,207
+2,129,Staryu,Illuminate / Natural Cure,Shell Bell,BubbleBeam,Minimize,Swift,Light Screen,105,137/65/75/122/75/105,255/ 0 / 0 /255/ 0 / 0 ,,Quirky,264/126/146/239/146/206,206
+2,174,Illumise,Oblivious,Liechi Berry,Silver Wind,Wish,Quick Attack,Helping Hand,105,172/99/75/93/95/105,255/255/ 0 / 0 / 0 / 0 ,,Quirky,334/193/146/182/186/206,206
+2,212,Qwilfish,Poison Point / Swift Swim,Cheri Berry,BubbleBeam,Pin Missile,Spikes,Minimize,105,140/115/105/96/107/105, 0 / 0 / 0 /255/255/ 0 ,,Impish,271/226/204/188/209/206,206
+2,247,Stantler,Intimidate,TwistedSpoon,Extrasensory,Confuse Ray,Stomp,Sand-Attack,105,180/115/74/137/94/105,255/ 0 / 0 /255/ 0 / 0 ,,Gentle,350/226/144/269/182/206,206
+2,265,Pinsir,Hyper Cutter,Black Belt,Submission,Focus Energy,Swords Dance,Revenge,105,172/194/120/75/81/105,255/255/ 0 / 0 / 0 / 0 ,,Naughty,334/383/236/146/158/206,206
+2,316,Gligar,Hyper Cutter / Sand Veil,Quick Claw,Earthquake,Aerial Ace,Guillotine,Screech,105,172/105/125/49/117/105,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,334/204/246/95/229/206,206
+2,317,Qwilfish,Poison Point / Swift Swim,Focus Band,Revenge,Sludge Bomb,Shadow Ball,Destiny Bond,105,172/127/95/67/107/105,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,334/248/186/131/209/206,206
+2,325,Seadra,Poison Point,Shell Bell,Hydro Pump,Frustration,DragonBreath,Dragon Dance,105,162/85/115/115/97/105,255/ 0 / 0 / 0 /255/ 0 ,,Docile,314/166/226/226/189/206,206
+2,341,Girafarig,Inner Focus / Early Bird,Lum Berry,Psychic,Crunch,Baton Pass,Agility,105,145/90/117/121/117/105, 0 / 0 /255/ 0 /255/ 0 ,,Modest,281/176/229/237/229/206,206
+2,375,Misdreavus,Levitate,Focus Band,Pain Split,Shadow Ball,Confuse Ray,Thunder Wave,105,167/80/123/94/105/105,255/ 0 /255/ 0 / 0 / 0 ,,Impish,324/156/240/185/206/206,206
+2,415,Nidoking,Poison Point,Quick Claw,Horn Drill,Double Kick,Body Slam,Counter,105,188/158/97/94/95/105,255/255/ 0 / 0 / 0 / 0 ,,Adamant,366/311/190/185/186/206,206
+2,425,Heracross,Swarm / Guts,Focus Band,Megahorn,Brick Break,Rock Tomb,Counter,105,155/194/127/54/115/105, 0 /255/255/ 0 / 0 / 0 ,,Adamant,301/383/249/104/226/206,206
+2,462,Kingdra,Swift Swim,Lum Berry,Hydro Pump,DragonBreath,Icy Wind,Attract,105,182/103/115/161/115/105,255/ 0 / 0 /255/ 0 / 0 ,,Modest,354/203/226/317/226/206,206
+2,473,Misdreavus,Levitate,Leftovers,Psychic,Attract,Thunder Wave,Confuse Ray,105,135/72/123/137/105/105, 0 / 0 /255/255/ 0 / 0 ,,Bold,261/140/240/269/206/206,206
+2,511,Nidoking,Poison Point,Shell Bell,Mega Kick,Earthquake,Shadow Ball,Brick Break,105,188/158/97/94/95/105,255/255/ 0 / 0 / 0 / 0 ,,Adamant,366/311/190/185/186/206,206
+2,558,Kingdra,Swift Swim,Chesto Berry,Surf,Ice Beam,DragonBreath,Rest,105,171/103/136/127/136/105,170/ 0 /170/ 0 /170/ 0 ,,Modest,333/203/268/248/268/206,206
+2,567,Misdreavus,Levitate,BrightPowder,Perish Song,Mean Look,Thunder Wave,Confuse Ray,105,167/72/123/105/105/105,255/ 0 /255/ 0 / 0 / 0 ,,Bold,324/140/240/206/206/206,206
+2,607,Nidoking,Poison Point,Leppa Berry,Horn Drill,Fire Blast,Blizzard,Surf,105,188/101/97/150/95/105,255/ 0 / 0 /255/ 0 / 0 ,,Modest,366/198/190/295/186/206,206
+2,611,Golduck,Damp / Cloud Nine,Shell Bell,Hydro Pump,Cross Chop,Blizzard,Protect,105,155/134/98/147/100/105, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/263/192/289/196/206,206
+2,654,Kingdra,Swift Swim,Salac Berry,Flail,Hydro Pump,Dragon Dance,Endure,105,171/127/136/103/136/105,170/ 0 /170/ 0 /170/ 0 ,,Adamant,333/248/268/203/268/206,206
+2,703,Nidoking,Poison Point,Lum Berry,Megahorn,Sludge Bomb,Earthquake,Thunder,105,156/144/97/137/95/105, 0 /255/ 0 /255/ 0 / 0 ,,Docile,303/283/190/269/186/206,206
+2,750,Kingdra,Swift Swim,Chesto Berry,Double-Edge,Ice Beam,Dragon Dance,Rest,105,171/115/136/115/136/105,170/ 0 /170/ 0 /170/ 0 ,,Hardy,333/226/268/226/268/206,206
+2,768,Articuno,Pressure,Leftovers,Substitute,Toxic,Blizzard,Double Team,105,186/105/155/103/166/105,170/ 0 /170/ 0 /170/ 0 ,,Impish,363/206/305/203/328/206,206
+2,773,Suicune,Pressure,Leftovers,Toxic,Dive,Double Team,Protect,105,196/85/156/110/172/105,170/ 0 /170/ 0 /170/ 0 ,,Calm,383/167/308/216/338/206,206
+2,779,Articuno,Pressure,BrightPowder,Ice Beam,Facade,Aerial Ace,Protect,105,165/137/120/147/145/105, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/269/236/289/286/206,206
+2,790,Articuno,Pressure,Chesto Berry,Blizzard,Double-Edge,Rest,Reflect,105,165/137/120/147/145/105, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/269/236/289/286/206,206
+2,871,Articuno,Pressure,Focus Band,Blizzard,Double-Edge,Agility,Swagger,105,165/137/120/147/145/105, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/269/236/289/286/206,206
+2,872,Articuno,Pressure,Chesto Berry,Ice Beam,Aerial Ace,Reflect,Rest,105,165/137/120/147/145/105, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/269/236/289/286/206,206
+2,881,Suicune,Pressure,Lum Berry,Surf,Ice Beam,Calm Mind,Icy Wind,105,207/85/135/156/135/105,255/ 0 / 0 /255/ 0 / 0 ,,Modest,404/167/266/306/266/206,206
+2,882,Suicune,Pressure,Chesto Berry,Surf,Ice Beam,Calm Mind,Rest,105,196/85/156/121/156/105,170/ 0 /170/ 0 /170/ 0 ,,Modest,383/167/308/237/308/206,206
+2,150,Magby,Flame Body,Lax Incense,Fire Punch,SmokeScreen,Confuse Ray,Smog,103,152/95/57/122/75/103,255/ 0 / 0 /255/ 0 / 0 ,,Docile,294/186/110/239/146/202,202
+2,162,Yanma,Speed Boost / Compoundeyes,Lax Incense,Signal Beam,Aerial Ace,Double Team,Detect,103,140/85/106/95/97/103, 0 / 0 /255/ 0 /255/ 0 ,,Relaxed,271/166/207/186/189/203,203
+2,189,Grovyle,Overgrow,BrightPowder,Fury Cutter,Endeavor,Brick Break,Double Team,103,157/117/72/105/85/103,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,304/229/138/206/166/203,203
+2,196,Pupitar,Shed Skin,Soft Sand,Dig,Bite,Scary Face,Sandstorm,103,177/104/90/85/90/103,255/ 0 / 0 / 0 / 0 /255,,Hardy,344/204/176/166/176/201,201
+2,285,Haunter,Levitate,Lum Berry,Psychic,Hypnosis,Nightmare,Confuse Ray,103,141/70/95/135/96/103,170/ 0 /170/ 0 /170/ 0 ,,Relaxed,273/136/184/266/188/203,203
+2,49,Kirlia,Synchronize / Trace,White Herb,Confusion,Will-O-Wisp,Future Sight,Light Screen,102,145/55/55/85/75/102,255/ 0 / 0 / 0 / 0 /255,,Docile,280/106/106/166/146/199,199
+2,416,Magmar,Flame Body,Rawst Berry,Flamethrower,SmokeScreen,Brick Break,Barrier,102,161/115/108/141/105/102,170/ 0 /170/170/ 0 / 0 ,,Relaxed,313/226/211/278/206/199,199
+2,22,Shedinja,Wonder Guard,Lax Incense,Shadow Ball,Confuse Ray,Silver Wind,Grudge,101,1/110/65/50/45/101,255/ 0 / 0 / 0 / 0 /255,,Naive,1/216/126/96/86/196,196
+2,460,Gyarados,Intimidate,Lum Berry,Return,Bite,Thunder Wave,Dragon Dance,101,202/145/99/72/167/101,255/ 0 / 0 / 0 /255/ 0 ,,Careful,394/286/194/140/328/198,198
+2,464,Milotic,Marvel Scale,Lum Berry,Hydro Pump,Icy Wind,Recover,Mirror Coat,101,191/72/120/155/145/101,170/ 0 /170/170/ 0 / 0 ,,Modest,373/140/236/305/286/198,198
+2,560,Milotic,Marvel Scale,Focus Band,Surf,Ice Beam,Safeguard,Mirror Coat,101,202/72/99/167/145/101,255/ 0 / 0 /255/ 0 / 0 ,,Modest,394/140/194/328/286/198,198
+2,652,Gyarados,Intimidate,Quick Claw,Surf,Thunder,Rain Dance,Earthquake,101,170/177/99/112/120/101, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,331/349/194/219/236/198,198
+2,656,Milotic,Marvel Scale,Leftovers,Surf,Blizzard,Attract,Recover,101,191/72/132/120/166/101,170/ 0 /170/ 0 /170/ 0 ,,Bold,373/140/259/236/328/198,198
+2,748,Gyarados,Intimidate,Chesto Berry,Return,Earthquake,Dragon Dance,Rest,101,191/160/120/72/141/101,170/ 0 /170/ 0 /170/ 0 ,,Adamant,373/314/236/140/278/198,198
+2,752,Milotic,Marvel Scale,Leftovers,Surf,Ice Beam,Recover,Mirror Coat,101,170/72/120/155/166/101, 0 / 0 /170/170/170/ 0 ,,Modest,331/140/236/305/328/198,198
+2,Lucy Gold,Gyarados,Intimidate,Chesto Berry,Dragon Dance,Return,Roar,Rest,101,202/160/99/72/152/101,252/ 6 / 0 / 0 /252/ 0  ,31,Adamant,394/315/194/140/299/198,198
+2,7,Magikarp,Swift Swim,Focus Band,Flail,---,---,---,100,127/62/75/35/40/100,255/255/ 0 / 0 / 0 / 0 ,,Hardy,244/119/146/66/76/196,196
+2,8,Feebas,Swift Swim,Focus Band,Flail,Mirror Coat,---,---,100,127/73/36/30/75/100,255/255/ 0 / 0 / 0 / 0 ,,Lonely,244/141/68/56/146/196,196
+2,55,Ditto,Limber,Metal Powder,Transform,---,---,---,100,155/68/68/68/68/100,255/ 0 / 0 / 0 / 0 /255,,Hardy,300/132/132/132/132/195,195
+2,130,Skiploom,Chlorophyll,Persim Berry,Mega Drain,Confusion,Cotton Spore,Synthesis,100,162/65/70/97/85/100,255/ 0 / 0 /255/ 0 / 0 ,,Docile,314/126/136/189/166/196,196
+2,176,Charmeleon,Blaze,Scope Lens,Slash,Fire Spin,Swords Dance,Aerial Ace,100,165/127/78/100/76/100,255/255/ 0 / 0 / 0 / 0 ,,Naughty,320/249/152/196/149/196,196
+2,182,Quilava,Blaze,Focus Band,Flame Wheel,Fury Swipes,Swift,SmokeScreen,100,165/84/78/132/85/100,255/ 0 / 0 /255/ 0 / 0 ,,Docile,320/164/152/259/166/196,196
+2,218,Arbok,Intimidate / Shed Skin,Persim Berry,Poison Fang,Dig,Bite,Glare,100,167/150/89/76/99/100,255/255/ 0 / 0 / 0 / 0 ,,Adamant,324/295/174/149/194/196,196
+2,262,Kabutops,Swift Swim / Battle Armor,Scope Lens,Slash,Dig,Fury Cutter,Knock Off,100,167/183/125/76/90/100,255/255/ 0 / 0 / 0 / 0 ,,Adamant,324/361/246/149/176/196,196
+2,287,Quilava,Blaze,BrightPowder,Flamethrower,Crush Claw,Body Slam,SmokeScreen,100,133/116/78/132/85/100, 0 /255/ 0 /255/ 0 / 0 ,,Docile,257/227/152/259/166/196,196
+2,323,Arbok,Intimidate / Shed Skin,Lum Berry,Sludge Bomb,Earthquake,Iron Tail,Glare,100,167/116/121/76/99/100,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,324/226/237/149/194/196,196
+2,357,Grumpig,Thick Fat / Own Tempo,Lum Berry,Psychic,Ice Punch,ThunderPunch,Fire Punch,100,155/58/117/156/130/100, 0 / 0 /255/255/ 0 / 0 ,,Modest,301/113/229/306/256/196,196
+1,367,Kabutops,Swift Swim / Battle Armor,Salac Berry,Slash,Rock Slide,Flail,Endure,100,135/183/125/76/122/100, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,261/361/246/149/239/196,196
+1,400,Glalie,Inner Focus,Petaya Berry,Ice Beam,Crunch,Hail,Protect,100,187/90/100/145/100/100,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/176/196/284/196/196,196
+1,413,Altaria,Natural Cure,Cheri Berry,Dragon Claw,Aerial Ace,Refresh,Body Slam,100,182/122/110/90/125/100,255/255/ 0 / 0 / 0 / 0 ,,Docile,354/239/216/176/246/196,196
+1,446,Meganium,Overgrow,BrightPowder,SolarBeam,Sunny Day,Light Screen,Synthesis,100,187/92/120/148/120/100,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/180/236/291/236/196,196
+1,452,Blaziken,Blaze,Quick Claw,Flamethrower,Sunny Day,Double Kick,Roar,100,155/172/90/162/90/100, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/339/176/319/176/196,196
+1,495,Shiftry,Chlorophyll / Early Bird,Chesto Berry,Leech Seed,Dig,Double Team,Rest,100,165/120/123/99/112/100, 0 / 0 /255/ 0 /255/ 0 ,,Impish,321/236/240/194/219/196,196
+1,509,Altaria,Natural Cure,Leftovers,Perish Song,DragonBreath,Pursuit,Attract,100,171/81/144/90/146/100,170/ 0 /170/ 0 /170/ 0 ,,Bold,333/158/283/176/288/196,196
+1,534,Gardevoir,Synchronize / Trace,Chesto Berry,Psychic,Calm Mind,Double Team,Rest,100,175/76/117/160/135/100,255/ 0 /255/ 0 / 0 / 0 ,,Modest,340/149/229/314/266/196,196
+1,538,Venusaur,Overgrow,BrightPowder,Leech Seed,Giga Drain,Double Team,Light Screen,100,176/92/136/120/141/100,170/ 0 /170/ 0 /170/ 0 ,,Bold,343/180/268/236/278/196,196
+1,542,Meganium,Overgrow,Leftovers,Leech Seed,Substitute,Double Team,GrassWhistle,100,176/92/141/103/155/100,170/ 0 /170/ 0 /170/ 0 ,,Calm,343/180/278/202/305/196,196
+1,548,Blaziken,Blaze,Scope Lens,Blaze Kick,Mega Kick,ThunderPunch,Brick Break,100,155/172/90/162/90/100, 0 /255/ 0 /255/ 0 / 0 ,,Docile,301/339/176/319/176/196,196
+1,591,Shiftry,Chlorophyll / Early Bird,Focus Band,SolarBeam,Sunny Day,Explosion,Synthesis,100,165/152/80/142/80/100, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,321/299/156/279/156/196,196
+1,605,Altaria,Natural Cure,Lum Berry,Sing,Dragon Dance,Earthquake,Aerial Ace,100,182/134/110/81/125/100,255/255/ 0 / 0 / 0 / 0 ,,Adamant,354/262/216/158/246/196,196
+1,634,Venusaur,Overgrow,Scope Lens,Double-Edge,Sludge Bomb,Earthquake,Sleep Powder,100,155/135/124/108/141/100, 0 /170/170/ 0 /170/ 0 ,,Adamant,301/266/244/212/278/196,196
+1,662,Medicham,Pure Power,Lum Berry,Mega Kick,Psychic,Shadow Ball,Rock Slide,100,135/112/95/112/95/100, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,261/219/186/219/186/196,196
+1,687,Shiftry,Chlorophyll / Early Bird,Focus Band,Explosion,Giga Drain,Mega Kick,Fake Out,100,165/152/80/142/80/100, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,321/299/156/279/156/196,196
+1,688,Glalie,Inner Focus,Leftovers,Ice Beam,Earthquake,Crunch,Shadow Ball,100,176/121/100/121/100/100,170/170/ 0 /170/ 0 / 0 ,,Hardy,343/238/196/238/196/196,196
+1,701,Altaria,Natural Cure,Shell Bell,Dragon Claw,Earthquake,Flamethrower,Ice Beam,100,150/122/110/122/125/100, 0 /255/ 0 /255/ 0 / 0 ,,Docile,291/239/216/239/246/196,196
+1,730,Venusaur,Overgrow,Lum Berry,SolarBeam,Sludge Bomb,Sunny Day,Earthquake,100,155/123/103/141/141/100, 0 /170/ 0 /170/170/ 0 ,,Docile,301/242/202/278/278/196,196
+1,734,Meganium,Overgrow,BrightPowder,Giga Drain,Earthquake,AncientPower,Body Slam,100,176/123/120/124/120/100,170/170/ 0 /170/ 0 / 0 ,,Hardy,343/242/236/244/236/196,196
+1,740,Blaziken,Blaze,White Herb,Overheat,Earthquake,ThunderPunch,Rock Slide,100,155/172/90/162/90/100, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,301/339/176/319/176/196,196
+1,815,Gardevoir,Synchronize / Trace,Quick Claw,Psychic,Calm Mind,Will-O-Wisp,Destiny Bond,100,164/76/117/145/156/100,170/ 0 /170/ 0 /170/ 0 ,,Bold,319/149/228/286/308/196,196
+1,851,Dragonite,Inner Focus,BrightPowder,Earthquake,Aerial Ace,Brick Break,Dragon Dance,100,187/169/136/108/141/100,170/ 0 /170/ 0 /170/ 0 ,,Adamant,365/334/268/212/278/196,196
+1,852,Dragonite,Inner Focus,BrightPowder,Earthquake,Double-Edge,Aerial Ace,Dragon Dance,100,187/169/136/108/141/100,170/ 0 /170/ 0 /170/ 0 ,,Adamant,365/334/268/212/278/196,196
+1,853,Dragonite,Inner Focus,Leftovers,Hyper Beam,Attract,Double Team,Thunder Wave,100,166/193/136/108/141/100, 0 /170/170/ 0 /170/ 0 ,,Adamant,323/380/268/212/278/196,196
+1,854,Dragonite,Inner Focus,Chesto Berry,Hyper Beam,Thunder Wave,Dragon Dance,Rest,100,187/169/136/108/141/100,170/ 0 /170/ 0 /170/ 0 ,,Adamant,365/334/268/212/278/196,196
+1,855,Dragonite,Inner Focus,Lum Berry,Outrage,Double-Edge,Thunder Wave,Roar,100,166/186/115/152/120/100, 0 /255/ 0 /255/ 0 / 0 ,,Docile,323/367/226/299/236/196,196
+1,859,Dragonite,Inner Focus,Quick Claw,Thunder,Surf,Rain Dance,Earthquake,100,198/154/115/152/120/100,255/ 0 / 0 /255/ 0 / 0 ,,Docile,386/304/226/299/236/196,196
+1,860,Dragonite,Inner Focus,Quick Claw,Fire Blast,Blizzard,Sunny Day,Earthquake,100,198/154/115/152/120/100,255/ 0 / 0 /255/ 0 / 0 ,,Docile,386/304/226/299/236/196,196
+1,203,Mightyena,Intimidate,Mental Herb,Bite,Poison Fang,Taunt,Roar,99,145/127/90/112/80/99, 0 /255/ 0 /255/ 0 / 0 ,,Timid,281/251/176/219/156/193,193
+1,205,Castform,Forecast,Petaya Berry,Ember,Water Pulse,Shock Wave,Icy Wind,99,177/90/81/122/90/99,255/ 0 / 0 /255/ 0 / 0 ,,Hasty,344/176/158/239/176/193,193
+1,232,Golbat,Inner Focus,Scope Lens,Air Cutter,Confuse Ray,Toxic,Steel Wing,99,182/132/99/85/95/99,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,354/259/193/166/186/194,194
+1,381,Mr. Mime,Soundproof,Leftovers,Psychic,Magical Leaf,Fake Out,Reflect,99,147/65/128/120/140/99,255/ 0 /255/ 0 / 0 / 0 ,,Relaxed,284/126/251/236/276/194,194
+1,792,Moltres,Pressure,White Herb,Overheat,Double-Edge,Steel Wing,Safeguard,99,165/152/110/194/105/99, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,321/299/216/383/206/194,194
+1,449,Blastoise,Torrent,Shell Bell,Hydro Pump,Rain Dance,Bite,Seismic Toss,98,186/93/120/150/125/98,255/ 0 / 0 /255/ 0 / 0 ,,Modest,362/181/236/295/246/192,192
+1,641,Blastoise,Torrent,Focus Band,Surf,Earthquake,Ice Beam,Counter,98,175/124/120/126/125/98,170/170/ 0 /170/ 0 / 0 ,,Docile,341/244/236/248/246/192,192
+1,642,Feraligatr,Torrent,Scope Lens,Hydro Pump,Crunch,Earthquake,Rock Slide,98,181/146/120/120/103/98,170/170/ 0 /170/ 0 / 0 ,,Hardy,353/288/236/236/202/192,192
+1,737,Blastoise,Torrent,Focus Band,Surf,Earthquake,Ice Beam,Mirror Coat,98,175/124/120/126/125/98,170/170/ 0 /170/ 0 / 0 ,,Docile,341/244/236/248/246/192,192
+1,738,Feraligatr,Torrent,Scope Lens,Hydro Pump,Ice Beam,Earthquake,Aerial Ace,98,181/146/120/120/103/98,170/170/ 0 /170/ 0 / 0 ,,Hardy,353/288/236/236/202/192,192
+1,109,Magnemite,Magnet Pull / Sturdy,Rawst Berry,Shock Wave,Supersonic,Metal Sound,Reflect,97,100/55/81/147/83/97, 0 / 0 / 0 /255/ 0 /255,,Gentle,191/106/158/289/160/189,189
+1,471,Marowak,Rock Head / Lightningrod,Thick Club,Earthquake,Rock Slide,Swords Dance,Icy Wind,97,135/145/130/63/100/97, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/284/256/122/196/189,189
+1,580,Marowak,Rock Head / Lightningrod,Thick Club,Earthquake,Rock Slide,Swords Dance,Brick Break,97,135/145/130/63/100/97, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/284/256/122/196/189,189
+1,676,Marowak,Rock Head / Lightningrod,Thick Club,Earthquake,Rock Slide,Swords Dance,Mega Kick,97,135/145/130/63/100/97, 0 /255/ 0 / 0 / 0 /255,,Adamant,261/284/256/122/196/189,189
+1,235,Hitmonchan,Keen Eye,King's Rock,Mach Punch,Sky Uppercut,Detect,Counter,96,157/138/131/49/130/96,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,304/270/257/95/256/188,188
+1,295,Combusken,Blaze,Scope Lens,Flamethrower,Sky Uppercut,Slash,Sand-Attack,96,135/126/80/126/80/96, 0 /170/ 0 /170/ 0 /170,,Docile,261/248/156/248/156/188,188
+1,340,Hitmonchan,Keen Eye,King's Rock,DynamicPunch,Mach Punch,Detect,Counter,96,157/138/131/49/130/96,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,304/270/257/95/256/188,188
+1,414,Nidoqueen,Poison Point,Focus Band,Sludge Bomb,Double Kick,Body Slam,Counter,96,197/147/107/85/105/96,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/289/210/167/206/188,188
+1,510,Nidoqueen,Poison Point,Shell Bell,Double-Edge,Earthquake,Aerial Ace,Rock Slide,96,197/147/107/85/105/96,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/289/210/167/206/188,188
+1,606,Nidoqueen,Poison Point,Lum Berry,Thunderbolt,Flamethrower,Ice Beam,Crunch,96,197/92/107/139/105/96,255/ 0 / 0 /255/ 0 / 0 ,,Modest,384/180/210/273/206/188,188
+1,618,Ursaring,Guts,Lum Berry,Fire Punch,ThunderPunch,Ice Punch,Crunch,96,186/135/95/128/95/96,170/ 0 / 0 /170/ 0 /170,,Modest,363/266/186/250/186/188,188
+1,702,Nidoqueen,Poison Point,White Herb,Superpower,Sludge Bomb,Earthquake,Shadow Ball,96,197/147/107/85/105/96,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/289/210/167/206/188,188
+1,33,Smeargle,Own Tempo,King's Rock,ExtremeSpeed,Fake Out,Quick Attack,Mach Punch,95,162/72/55/40/65/95,255/255/ 0 / 0 / 0 / 0 ,,Hardy,314/139/106/76/126/186,186
+1,119,Delibird,Vital Spirit / Hustle,NeverMeltIce,Present,Ice Ball,Aerial Ace,Hail,95,152/75/65/117/65/95,255/ 0 / 0 /255/ 0 / 0 ,,Docile,294/146/126/229/126/186,186
+1,142,Anorith,Battle Armor,Scope Lens,Metal Claw,Fury Cutter,AncientPower,Water Gun,95,152/147/70/60/70/95,255/255/ 0 / 0 / 0 / 0 ,,Hardy,294/289/136/116/136/186,186
+1,248,Absol,Pressure,BrightPowder,Bite,Razor Wind,Future Sight,Quick Attack,95,172/200/80/85/80/95,255/255/ 0 / 0 / 0 / 0 ,,Adamant,334/394/156/167/156/186,186
+1,254,Kingler,Hyper Cutter / Shell Armor,Scope Lens,Crabhammer,Metal Claw,Mud Shot,Protect,95,162/150/135/70/102/95,255/ 0 / 0 / 0 /255/ 0 ,,Hardy,314/296/266/136/199/186,186
+1,359,Kingler,Hyper Cutter / Shell Armor,Salac Berry,Guillotine,Rock Tomb,Flail,Endure,95,162/165/135/63/102/95,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,314/325/266/122/199/186,186
+1,429,Claydol,Levitate,Lum Berry,Earthquake,Rock Slide,Swagger,Psych Up,95,167/134/125/81/140/95,255/255/ 0 / 0 / 0 / 0 ,,Adamant,324/262/246/158/276/186,186
+1,525,Claydol,Levitate,Leftovers,Psychic,Earthquake,Double Team,Cosmic Power,95,156/81/146/90/177/95,170/ 0 /170/ 0 /170/ 0 ,,Calm,303/158/288/176/349/186,186
+1,621,Claydol,Levitate,Shell Bell,Psychic,Ice Beam,SolarBeam,Sunny Day,95,167/81/125/134/140/95,255/ 0 / 0 /255/ 0 / 0 ,,Modest,324/158/246/262/276/186,186
+1,717,Claydol,Levitate,Focus Band,Psychic,Earthquake,Shadow Ball,Explosion,95,167/134/125/81/140/95,255/255/ 0 / 0 / 0 / 0 ,,Adamant,324/262/246/158/276/186,186
+1,143,Aipom,Run Away / Pickup,Silk Scarf,Fury Swipes,Sand-Attack,Baton Pass,Agility,94,162/122/83/60/75/94,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,314/239/160/116/146/185,185
+1,220,Seadra,Poison Point,Mystic Water,Aurora Beam,SmokeScreen,Water Gun,Rain Dance,94,162/85/115/147/72/94,255/ 0 / 0 /255/ 0 / 0 ,,Sassy,314/166/226/289/138/185,185
+1,236,Girafarig,Inner Focus / Early Bird,Petaya Berry,Psybeam,Stomp,Wish,Skill Swap,94,177/100/85/156/85/94,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,344/196/166/306/166/185,185
+1,419,Golduck,Damp / Cloud Nine,Shell Bell,Hydro Pump,Dig,Brick Break,Light Screen,94,155/134/98/161/100/94, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,301/263/192/317/196/185,185
+1,Lucy Silver,Milotic,Marvel Scale,Leftovers,Ice Beam,Mirror Coat,Surf,Recover,94,182/65/104/145/151/94,152/ 0 /100/152/106/ 0  ,16,Modest,354/126/204/284/297/183,183
+1,35,Rattata,Run Away / Guts,King's Rock,Hyper Fang,Pursuit,Quick Attack,Swagger,92,137/108/55/45/55/92,255/255/ 0 / 0 / 0 / 0 ,,Docile,264/211/106/86/106/180,180
+1,136,Pidgeotto,Keen Eye,White Herb,Aerial Ace,Quick Attack,FeatherDance,Sand-Attack,91,170/112/75/70/70/91,255/255/ 0 / 0 / 0 / 0 ,,Quirky,330/219/146/136/136/178,178
+1,82,Mankey,Vital Spirit,Black Belt,Karate Chop,Low Kick,Screech,Swagger,90,147/145/55/55/58/90,255/255/ 0 / 0 / 0 / 0 ,,Naughty,284/284/106/106/113/176,176
+1,95,Treecko,Overgrow,Scope Lens,Bullet Seed,Aerial Ace,Quick Attack,Double Team,90,115/106/49/117/75/90, 0 /255/ 0 /255/ 0 / 0 ,,Lonely,221/207/95/229/146/176,176
+1,125,Tentacool,Clear Body / Liquid Ooze,Pecha Berry,BubbleBeam,Acid,Barrier,Wrap,90,136/81/55/91/120/90,170/170/ 0 /170/ 0 / 0 ,,Hardy,263/158/106/178/236/176,176
+1,133,Vibrava,Levitate,Cheri Berry,DragonBreath,Dig,Screech,Rock Tomb,90,157/122/70/70/70/90,255/255/ 0 / 0 / 0 / 0 ,,Quirky,304/239/136/136/136/176,176
+1,154,Butterfree,Compoundeyes,Pecha Berry,Silver Wind,Psybeam,Toxic,Whirlwind,90,167/65/70/132/100/90,255/ 0 / 0 /255/ 0 / 0 ,,Quirky,324/126/136/259/196/176,176
+1,157,Onix,Rock Head / Sturdy,Sitrus Berry,Rock Slide,Bind,DragonBreath,Sandstorm,90,131/65/201/50/86/90,170/ 0 /170/ 0 /170/ 0 ,,Hardy,253/126/398/96/168/176,176
+1,163,Delcatty,Cute Charm,Sitrus Berry,Secret Power,Faint Attack,Double Team,Heal Bell,90,177/128/76/75/75/90,255/255/ 0 / 0 / 0 / 0 ,,Lonely,344/251/149/146/146/176,176
+1,202,Dragonair,Shed Skin,Cheri Berry,DragonBreath,Leer,Wrap,Safeguard,90,168/104/85/90/122/90,255/ 0 / 0 / 0 /255/ 0 ,,Docile,326/204/166/176/239/176,176
+1,237,Hitmontop,Intimidate,Liechi Berry,Triple Kick,Dig,Mach Punch,Quick Attack,90,157/147/115/55/130/90,255/255/ 0 / 0 / 0 / 0 ,,Hardy,304/289/226/106/256/176,176
+1,246,Mantine,Swift Swim / Water Absorb,Mystic Water,BubbleBeam,Aerial Ace,Rain Dance,Icy Wind,90,172/60/90/100/192/90,255/ 0 / 0 / 0 /255/ 0 ,,Docile,334/116/176/196/379/176,176
+1,252,Grumpig,Thick Fat / Own Tempo,Petaya Berry,Psybeam,Confuse Ray,Future Sight,Magic Coat,90,187/65/94/142/130/90,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,364/126/182/279/256/176,176
+1,263,Poliwrath,Water Absorb / Damp,Black Belt,Submission,Dig,Rock Tomb,BubbleBeam,90,197/150/115/81/110/90,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/295/226/158/216/176,176
+1,307,Dragonair,Shed Skin,Chesto Berry,Return,Rest,Thunder Wave,Dragon Dance,90,168/114/85/81/122/90,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,326/224/166/158/239/176,176
+1,308,Mightyena,Intimidate,King's Rock,Crunch,Shadow Ball,Frustration,Scary Face,90,145/110/122/112/80/90, 0 / 0 /255/255/ 0 / 0 ,,Quirky,281/216/239/219/156/176,176
+1,310,Castform,Forecast,Lax Incense,Thunderbolt,Flamethrower,Ice Beam,Water Pulse,90,177/81/90/134/90/90,255/ 0 / 0 /255/ 0 / 0 ,,Modest,344/158/176/262/176/176,176
+1,329,Solrock,Levitate,White Herb,Earthquake,Rock Slide,Cosmic Power,Overheat,90,177/115/105/75/117/90,255/ 0 / 0 / 0 /255/ 0 ,,Hardy,344/226/206/146/229/176,176
+1,342,Hitmontop,Intimidate,Focus Band,Double-Edge,Seismic Toss,Rock Slide,Counter,90,157/127/147/49/130/90,255/ 0 /255/ 0 / 0 / 0 ,,Adamant,304/248/289/95/256/176,176
+1,350,Magneton,Magnet Pull / Sturdy,Lum Berry,Thunder,Rain Dance,Thunder Wave,Metal Sound,90,157/80/115/140/122/90,255/ 0 / 0 / 0 /255/ 0 ,,Hardy,304/156/226/276/239/176,176
+1,351,Mantine,Swift Swim / Water Absorb,Shell Bell,Surf,Ice Beam,Rain Dance,Confuse Ray,90,172/54/122/110/160/90,255/ 0 /255/ 0 / 0 / 0 ,,Modest,334/104/239/215/316/176,176
+1,368,Poliwrath,Water Absorb / Damp,Chesto Berry,Brick Break,Hypnosis,Rest,Belly Drum,90,197/150/115/81/110/90,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/295/226/158/216/176,176
+1,371,Politoed,Water Absorb / Damp,Lax Incense,Surf,Psychic,Mud-Slap,Swagger,90,165/85/127/156/120/90, 0 / 0 /255/255/ 0 / 0 ,,Modest,321/167/249/306/236/176,176
+1,372,Cloyster,Shell Armor,Leftovers,Dive,Toxic,Double Team,Protect,90,157/115/200/94/106/90,255/ 0 / 0 / 0 /255/ 0 ,,Careful,304/226/396/185/207/176,176
+1,387,Skarmory,Keen Eye / Sturdy,Scope Lens,Steel Wing,Air Cutter,Counter,Agility,90,161/133/160/54/111/90,170/170/ 0 / 0 /170/ 0 ,,Adamant,313/261/316/104/218/176,176
+1,399,Shiftry,Chlorophyll / Early Bird,Miracle Seed,Giga Drain,Faint Attack,Quick Attack,Fake Out,90,165/120/101/144/101/90, 0 / 0 /170/170/170/ 0 ,,Quiet,321/236/198/283/198/176,176
+1,442,Venusaur,Overgrow,Chesto Berry,Giga Drain,Sunny Day,Synthesis,Sleep Powder,90,187/102/103/167/120/90,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,364/200/202/328/236/176,176
+1,483,Skarmory,Keen Eye / Sturdy,BrightPowder,Spikes,Roar,Drill Peck,Toxic,90,161/121/160/54/122/90,170/170/ 0 / 0 /170/ 0 ,,Careful,313/238/316/104/239/176,176
+1,489,Dewgong,Thick Fat,Shell Bell,Blizzard,Double-Edge,Encore,Disable,90,165/122/100/122/115/90, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/239/196/239/226/176,176
+1,492,Victreebel,Chlorophyll,Leftovers,Giga Drain,Sludge Bomb,Sleep Powder,Attract,90,155/157/85/152/80/90, 0 /255/ 0 /255/ 0 / 0 ,,Serious,301/309/166/299/156/176,176
+2,497,Ludicolo,Swift Swim / Rain Dish,Shell Bell,Surf,Ice Beam,ThunderPunch,Fire Punch,90,187/81/90/156/120/90,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/158/176/306/236/176,176
+2,579,Skarmory,Keen Eye / Sturdy,Chesto Berry,Toxic,Curse,Rest,Fly,90,172/100/160/54/134/90,255/ 0 / 0 / 0 /255/ 0 ,,Careful,334/196/316/104/262/176,176
+2,585,Dewgong,Thick Fat,Chesto Berry,Horn Drill,Sheer Cold,Sleep Talk,Rest,90,197/81/145/90/115/90,255/ 0 /255/ 0 / 0 / 0 ,,Bold,384/158/284/176/226/176,176
+2,588,Victreebel,Chlorophyll,BrightPowder,Stun Spore,Ingrain,Giga Drain,Sludge Bomb,90,155/157/85/152/80/90, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,301/309/166/299/156/176,176
+2,593,Ludicolo,Swift Swim / Rain Dish,Leftovers,Leech Seed,Rain Dance,Double Team,Giga Drain,90,176/81/122/110/141/90,170/ 0 /170/ 0 /170/ 0 ,,Bold,343/158/239/216/278/176,176
+2,675,Skarmory,Keen Eye / Sturdy,Quick Claw,Drill Peck,Steel Wing,Counter,Rock Slide,90,172/145/160/54/90/90,255/255/ 0 / 0 / 0 / 0 ,,Adamant,334/284/316/104/176/176,176
+2,681,Dewgong,Thick Fat,Lum Berry,Sheer Cold,Ice Beam,Surf,Signal Beam,90,165/122/100/122/115/90, 0 /255/ 0 /255/ 0 / 0 ,,Docile,321/239/196/239/226/176,176
+2,684,Victreebel,Chlorophyll,BrightPowder,Giga Drain,Double-Edge,Sludge Bomb,Synthesis,90,155/157/85/152/80/90, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,301/309/166/299/156/176,176
+2,689,Ludicolo,Swift Swim / Rain Dish,Leftovers,Leech Seed,Rain Dance,Double Team,Toxic,90,176/81/122/110/141/90,170/ 0 /170/ 0 /170/ 0 ,,Bold,343/158/239/216/278/176,176
+2,755,Metagross,Clear Body,Quick Claw,Meteor Mash,Psychic,Earthquake,Shadow Ball,90,155/187/150/147/110/90, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,301/369/296/289/216/176,176
+2,834,Metagross,Clear Body,BrightPowder,Meteor Mash,Psychic,Ice Punch,ThunderPunch,90,155/187/150/147/110/90, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,301/369/296/289/216/176,176
+2,835,Metagross,Clear Body,Shell Bell,Earthquake,Shadow Ball,Ice Punch,ThunderPunch,90,155/187/150/147/110/90, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,301/369/296/289/216/176,176
+2,Noland Silver†,Skarmory,Keen Eye / Sturdy,Sitrus Berry,Toxic,Aerial Ace,Protect,Steel Wing,90,172/100/176/54/122/90,252/ 0 / 0 / 6 /252/ 0  ,31,Impish,334/196/347/105/239/176,176
+2,Noland Gold†,Skarmory,Keen Eye / Sturdy,Sitrus Berry,Toxic,Aerial Ace,Protect,Steel Wing,90,172/100/176/54/122/90,252/ 0 / 0 / 6 /252/ 0  ,31,Impish,334/196/347/105/239/176,176
+2,25,Zigzagoon,Pickup,Silk Scarf,Headbutt,Pin Missile,Swift,Sand-Attack,88,145/73/61/50/61/88,255/255/ 0 / 0 / 0 / 0 ,,Timid,280/143/118/96/118/171,171
+2,229,Seaking,Swift Swim / Water Veil,Sitrus Berry,Water Pulse,Psybeam,Swift,Agility,88,187/112/85/85/132/88,255/ 0 / 0 / 0 /255/ 0 ,,Docile,364/220/166/166/259/172,172
+2,334,Seaking,Swift Swim / Water Veil,Quick Claw,Horn Drill,Megahorn,Sleep Talk,Rest,88,176/112/117/76/121/88,170/ 0 /170/ 0 /170/ 0 ,,Impish,343/220/228/149/238/172,172
+2,398,Exploud,Soundproof,Chesto Berry,Hyper Voice,Shadow Ball,Sleep Talk,Rest,88,211/143/91/100/83/88,255/255/ 0 / 0 / 0 / 0 ,,Impish,412/281/178/196/162/172,172
+2,450,Feraligatr,Torrent,Lum Berry,Surf,Rain Dance,Aerial Ace,Roar,88,181/125/120/132/124/88,170/ 0 / 0 /170/170/ 0 ,,Quiet,353/246/236/259/244/172,172
+2,494,Exploud,Soundproof,Focus Band,SolarBeam,Sunny Day,Earthquake,Counter,88,179/143/83/143/83/88, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,349/281/162/281/162/172,172
+2,545,Blastoise,Torrent,Shell Bell,Hydro Pump,Mega Kick,Brick Break,Mirror Coat,88,175/136/120/126/125/88,170/170/ 0 /170/ 0 / 0 ,,Brave,341/268/236/248/246/172,172
+2,546,Feraligatr,Torrent,Quick Claw,Surf,Dragon Claw,Brick Break,Scary Face,88,181/125/120/120/136/88,170/ 0 / 0 /170/170/ 0 ,,Sassy,353/246/236/236/268/172,172
+2,686,Exploud,Soundproof,White Herb,Mega Kick,Earthquake,Shadow Ball,Overheat,88,179/143/83/143/83/88, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,349/281/162/281/162/172,172
+2,117,Chinchou,Volt Absorb / Illuminate,Lax Incense,Spark,Dive,Confuse Ray,Take Down,87,150/90/58/108/76/87, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,291/175/112/211/148/170,170
+2,480,Lanturn,Volt Absorb / Illuminate,Salac Berry,Flail,Endure,Thunderbolt,Surf,87,200/110/78/128/96/87, 0 /255/ 0 /255/ 0 / 0 ,,Docile,391/215/152/251/188/170,170
+2,498,Hypno,Insomnia,TwistedSpoon,Hypnosis,Nightmare,Dream Eater,Psychic,87,160/84/122/102/167/87, 0 / 0 /255/ 0 /255/ 0 ,,Modest,311/163/239/200/329/170,170
+2,594,Hypno,Insomnia,Lum Berry,Psych Up,Swagger,Mega Kick,Shadow Ball,87,192/137/90/84/135/87,255/255/ 0 / 0 / 0 / 0 ,,Adamant,374/269/176/163/266/170,170
+2,690,Hypno,Insomnia,Lum Berry,Psychic,ThunderPunch,Fire Punch,Ice Punch,87,192/84/90/137/135/87,255/ 0 / 0 /255/ 0 / 0 ,,Modest,374/163/176/269/266/170,170
+2,Greta Silver,Shedinja,Wonder Guard,BrightPowder,Shadow Ball,Return,Confuse Ray,Aerial Ace,86,71/150/60/40/45/86, 0 /252/ 6 / 0 / 0 /252 ,20,Adamant,132/294/116/76/85/168,168
+2,85,Smoochum,Oblivious,BrightPowder,Sweet Kiss,Sing,Mud-Slap,Fake Out,85,152/82/35/105/85/85,255/255/ 0 / 0 / 0 / 0 ,,Docile,294/159/66/206/166/166,166
+2,89,Charmander,Blaze,Focus Band,Fire Spin,Metal Claw,SmokeScreen,Scary Face,85,146/72/63/112/70/85,255/ 0 / 0 /255/ 0 / 0 ,,Docile,282/140/122/219/136/166,166
+2,90,Cyndaquil,Blaze,Sitrus Berry,Ember,Swift,Quick Attack,SmokeScreen,85,146/72/63/112/70/85,255/ 0 / 0 /255/ 0 / 0 ,,Docile,282/140/122/219/136/166,166
+2,120,Houndour,Early Bird / Flash Fire,Charcoal,Crunch,Ember,Roar,Protect,85,152/80/50/132/70/85,255/ 0 / 0 /255/ 0 / 0 ,,Docile,294/156/96/259/136/166,166
+2,148,Nidorino,Poison Point,Focus Band,Double Kick,Water Pulse,Mud-Slap,Flatter,85,168/124/77/75/75/85,255/255/ 0 / 0 / 0 / 0 ,,Quirky,326/243/150/146/146/166,166
+2,172,Roselia,Natural Cure / Poison Point,Pecha Berry,Magical Leaf,Toxic,GrassWhistle,Cotton Spore,85,157/80/97/120/100/85,255/ 0 /255/ 0 / 0 / 0 ,,Docile,304/156/189/236/196/166,166
+2,226,Sandslash,Sand Veil,Sitrus Berry,Crush Claw,Rock Slide,Swift,Sandstorm,85,182/132/130/58/107/85,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,354/259/256/113/209/166,166
+2,240,Seviper,Shed Skin,Scope Lens,Poison Tail,Bite,Glare,Screech,85,180/152/80/120/80/85,255/255/ 0 / 0 / 0 / 0 ,,Hardy,350/299/156/236/156/166,166
+2,277,Roselia,Natural Cure / Poison Point,Quick Claw,Giga Drain,Sludge Bomb,GrassWhistle,Synthesis,85,157/80/97/120/100/85,255/ 0 /255/ 0 / 0 / 0 ,,Docile,304/156/189/236/196/166,166
+2,331,Sandslash,Sand Veil,Quick Claw,Earthquake,Rock Slide,Crush Claw,Sandstorm,85,182/132/130/58/107/85,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,354/259/256/113/209/166,166
+2,343,Banette,Insomnia,Lax Incense,Shadow Ball,Frustration,Screech,Will-O-Wisp,85,139/149/117/93/115/85, 0 / 0 /255/ 0 /255/ 0 ,,Adamant,269/292/229/181/225/166,166
+2,345,Seviper,Shed Skin,Quick Claw,Sludge Bomb,Earthquake,Crunch,Giga Drain,85,169/120/101/120/101/85,170/ 0 /170/ 0 /170/ 0 ,,Quirky,329/236/198/236/198/166,166
+2,424,Scizor,Swarm,Focus Band,Metal Claw,Aerial Ace,Counter,Quick Attack,85,145/200/120/67/132/85, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,281/394/236/131/259/166,166
+2,443,Vaporeon,Water Absorb,Mystic Water,Surf,Roar,Bite,Quick Attack,85,205/76/101/166/136/85, 0 / 0 /170/170/170/ 0 ,,Modest,401/149/198/327/268/166,166
+2,445,Flareon,Flash Fire,Sitrus Berry,Flamethrower,Roar,Bite,Sand-Attack,85,140/135/112/161/130/85, 0 / 0 /255/255/ 0 / 0 ,,Modest,271/266/219/317/256/166,166
+2,448,Umbreon,Synchronize,BrightPowder,Confuse Ray,Faint Attack,Double Team,Baton Pass,85,191/76/166/80/171/85,170/ 0 /170/ 0 /170/ 0 ,,Bold,373/149/327/156/338/166,166
+2,520,Scizor,Swarm,Quick Claw,Silver Wind,Steel Wing,Swords Dance,Light Screen,85,145/200/120/67/132/85, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,281/394/236/131/259/166,166
+2,539,Vaporeon,Water Absorb,Shell Bell,Surf,Ice Beam,Body Slam,Shadow Ball,85,226/85/101/130/136/85,170/ 0 /170/ 0 /170/ 0 ,,Docile,443/166/198/256/268/166,166
+2,544,Umbreon,Synchronize,Leftovers,Curse,Screech,Double Team,Double-Edge,85,191/117/130/72/171/85,170/170/ 0 / 0 /170/ 0 ,,Adamant,373/228/256/140/338/166,166
+2,549,Walrein,Thick Fat,Focus Band,Earthquake,Ice Beam,Curse,Double Team,85,206/100/131/115/131/85,170/ 0 /170/ 0 /170/ 0 ,,Quirky,403/196/258/226/258/166,166
+2,616,Scizor,Swarm,Focus Band,Reversal,Endure,Agility,Slash,85,145/182/120/67/145/85, 0 /255/ 0 / 0 /255/ 0 ,,Careful,281/359/236/131/284/166,166
+2,635,Vaporeon,Water Absorb,Quick Claw,Surf,Ice Beam,Acid Armor,Baton Pass,85,226/76/101/130/150/85,170/ 0 /170/ 0 /170/ 0 ,,Calm,443/149/198/256/294/166,166
+2,640,Umbreon,Synchronize,BrightPowder,Swagger,Psych Up,Attract,Shadow Ball,85,191/76/166/80/171/85,170/ 0 /170/ 0 /170/ 0 ,,Bold,373/149/327/156/338/166,166
+2,645,Walrein,Thick Fat,Quick Claw,Sheer Cold,Fissure,Surf,Attract,85,206/100/131/115/131/85,170/ 0 /170/ 0 /170/ 0 ,,Hardy,403/196/258/226/258/166,166
+2,712,Scizor,Swarm,BrightPowder,Silver Wind,Swords Dance,Agility,Baton Pass,85,177/150/120/67/145/85,255/ 0 / 0 / 0 /255/ 0 ,,Careful,344/296/236/131/284/166,166
+2,731,Vaporeon,Water Absorb,Lum Berry,Surf,Ice Beam,Acid Armor,Rest,85,226/76/80/151/150/85,170/ 0 / 0 /170/170/ 0 ,,Calm,443/149/156/298/294/166,166
+2,736,Umbreon,Synchronize,Leftovers,Confuse Ray,Toxic,Faint Attack,Double Team,85,191/76/166/80/171/85,170/ 0 /170/ 0 /170/ 0 ,,Bold,373/149/327/156/338/166,166
+2,Greta Gold,Umbreon,Synchronize,Chesto Berry,Double-Edge,Confuse Ray,Rest,Psychic,85,202/76/130/112/166/85,252/ 0 / 0 /252/ 6 / 0  ,31,Calm,394/149/256/219/326/166,166
+2,Lucy Gold,Seviper,Shed Skin,Focus Band,Swagger,Crunch,Sludge Bomb,Giga Drain,85,180/108/88/152/81/85,252/ 0 / 0 /252/ 6 / 0  ,31,Bold,350/212/171/299/157/166,166
+2,104,Psyduck,Damp / Cloud Nine,Persim Berry,Confusion,Fury Swipes,Aerial Ace,Disable,83,125/104/61/117/70/83, 0 /255/ 0 /255/ 0 / 0 ,,Hasty,241/203/118/229/136/160,160
+2,106,Goldeen,Swift Swim / Water Veil,Petaya Berry,Waterfall,Fury Attack,Agility,Psybeam,83,152/87/80/87/70/83,255/ 0 / 0 /255/ 0 / 0 ,,Docile,294/170/156/169/136/162,162
+2,107,Natu,Synchronize / Early Bird,TwistedSpoon,Night Shade,Future Sight,Confuse Ray,Flash,81,147/70/72/122/65/81,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,284/136/138/239/126/158,158
+2,223,Lunatone,Levitate,Sitrus Berry,Confusion,Cosmic Power,Light Screen,Sandstorm,81,177/75/117/127/105/81,255/ 0 /255/ 0 / 0 / 0 ,,Quiet,344/146/229/248/206/158,158
+2,224,Solrock,Levitate,Sitrus Berry,Confusion,Fire Spin,Light Screen,Sandstorm,81,177/115/105/83/117/81,255/ 0 / 0 / 0 /255/ 0 ,,Quiet,344/226/206/160/229/158,158
+2,225,Noctowl,Insomnia / Keen Eye,Persim Berry,Confusion,Aerial Ace,Faint Attack,Reflect,81,207/70/112/96/116/81,255/ 0 /255/ 0 / 0 / 0 ,,Relaxed,404/136/218/188/228/158,158
+2,266,Politoed,Water Absorb / Damp,Shell Bell,Dive,Dig,Hypnosis,Swagger,81,165/95/139/110/152/81, 0 / 0 /255/ 0 /255/ 0 ,,Relaxed,321/186/273/216/299/158,158
+2,267,Cloyster,Shell Armor,NeverMeltIce,Aurora Beam,Spike Cannon,Supersonic,Protect,81,157/115/200/105/106/81,255/ 0 / 0 / 0 /255/ 0 ,,Sassy,304/226/396/206/207/158,158
+2,328,Lunatone,Levitate,Lax Incense,Psychic,Ice Beam,Cosmic Power,Calm Mind,81,177/75/117/127/105/81,255/ 0 /255/ 0 / 0 / 0 ,,Quiet,344/146/229/248/206/158,158
+2,330,Noctowl,Insomnia / Keen Eye,Persim Berry,Psychic,Faint Attack,Aerial Ace,Reflect,81,175/70/102/140/116/81, 0 / 0 /255/255/ 0 / 0 ,,Quiet,341/136/199/276/228/158,158
+2,393,Dewgong,Thick Fat,NeverMeltIce,Ice Beam,Icy Wind,Headbutt,Fake Out,81,197/90/100/134/115/81,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,384/176/196/262/226/158,158
+2,396,Victreebel,Chlorophyll,Sitrus Berry,Giga Drain,Sleep Powder,Sweet Scent,Synthesis,81,155/125/117/132/112/81, 0 / 0 /255/ 0 /255/ 0 ,,Quiet,301/246/229/259/219/158,158
+2,401,Ludicolo,Swift Swim / Rain Dish,Shell Bell,Surf,Rain Dance,ThunderPunch,Fire Punch,81,176/90/111/144/120/81,170/ 0 /170/170/ 0 / 0 ,,Quiet,343/176/218/283/236/158,158
+2,861,Tyranitar,Sand Stream,BrightPowder,Earthquake,Aerial Ace,Thunderbolt,Surf,81,175/186/130/147/120/81, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,341/367/256/289/236/158,158
+2,862,Tyranitar,Sand Stream,BrightPowder,Earthquake,Rock Slide,Crunch,Thunderbolt,81,175/186/130/147/120/81, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,341/367/256/289/236/158,158
+2,863,Tyranitar,Sand Stream,Focus Band,Earthquake,Rock Slide,Counter,Dragon Dance,81,196/169/151/103/141/81,170/ 0 /170/ 0 /170/ 0 ,,Adamant,383/334/298/203/278/158,158
+2,864,Tyranitar,Sand Stream,Quick Claw,Crunch,Ice Beam,Thunderbolt,Flamethrower,81,207/139/130/161/120/81,255/ 0 / 0 /255/ 0 / 0 ,,Modest,404/273/256/317/236/158,158
+2,865,Tyranitar,Sand Stream,Chesto Berry,Earthquake,Rock Slide,Dragon Dance,Rest,81,196/169/151/103/141/81,170/ 0 /170/ 0 /170/ 0 ,,Adamant,383/334/298/203/278/158,158
+2,866,Tyranitar,Sand Stream,Chesto Berry,Earthquake,Rock Slide,Curse,Rest,81,196/169/151/103/141/81,170/ 0 /170/ 0 /170/ 0 ,,Adamant,383/334/298/203/278/158,158
+2,867,Tyranitar,Sand Stream,Quick Claw,Rock Slide,Aerial Ace,Brick Break,Curse,81,207/204/130/103/120/81,255/255/ 0 / 0 / 0 / 0 ,,Adamant,404/403/256/203/236/158,158
+2,868,Tyranitar,Sand Stream,Lum Berry,Rock Slide,Thunder Wave,Dragon Dance,Rest,81,196/169/151/103/141/81,170/ 0 /170/ 0 /170/ 0 ,,Adamant,383/334/298/203/278/158,158
+2,869,Tyranitar,Sand Stream,Quick Claw,Crunch,Earthquake,Aerial Ace,Attract,81,175/186/130/147/120/81, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,341/367/256/289/236/158,158
+2,870,Tyranitar,Sand Stream,Lum Berry,Double-Edge,Earthquake,Rock Slide,Dragon Dance,81,196/169/151/103/141/81,170/ 0 /170/ 0 /170/ 0 ,,Adamant,383/334/298/203/278/158,158
+2,Tucker Gold,Metagross,Clear Body,Quick Claw,Psychic,Meteor Mash,Earthquake,Protect,81,187/205/151/115/110/81,252/252/ 6 / 0 / 0 / 0  ,31,Brave,364/405/297/226/216/158,158
+2,11,Pichu,Static,Sitrus Berry,Sweet Kiss,Thunder Wave,Attract,Shock Wave,80,127/60/35/95/49/80,255/ 0 / 0 /255/ 0 / 0 ,,Rash,244/116/66/185/95/156,156
+2,51,Meditite,Pure Power,Mental Herb,Hi Jump Kick,Meditate,Swagger,Psych Up,80,137/101/75/60/67/80,255/255/ 0 / 0 / 0 / 0 ,,Naughty,264/196/146/116/131/156,156
+2,56,Barboach,Oblivious,Focus Band,Magnitude,Water Pulse,Spark,Future Sight,80,125/100/63/98/61/80, 0 /255/ 0 /255/ 0 / 0 ,,Bashful,241/195/122/191/118/156,156
+2,131,Nuzleaf,Chlorophyll / Early Bird,Sitrus Berry,Extrasensory,Fake Out,Razor Wind,Faint Attack,80,177/90/60/112/60/80,255/ 0 / 0 /255/ 0 / 0 ,,Hardy,344/176/116/219/116/156,156
+2,137,Growlithe,Intimidate / Flash Fire,Rawst Berry,Flame Wheel,Bite,Roar,Agility,80,162/90/65/122/70/80,255/ 0 / 0 /255/ 0 / 0 ,,Docile,314/176/126/239/136/156,156
+2,171,Wailmer,Water Veil / Oblivious,Lax Incense,Whirlpool,Roar,Defense Curl,Rollout,80,205/90/87/90/87/80, 0 / 0 /255/ 0 /255/ 0 ,,Docile,401/176/169/176/169/156,156
+2,175,Ivysaur,Overgrow,Persim Berry,Petal Dance,Growth,Sweet Scent,Fury Cutter,80,167/82/75/132/110/80,255/ 0 / 0 /255/ 0 / 0 ,,Gentle,324/160/145/259/215/156,156
+2,181,Bayleef,Overgrow,BrightPowder,Razor Leaf,Toxic,Safeguard,Light Screen,80,167/82/100/115/100/80,255/ 0 / 0 /255/ 0 / 0 ,,Docile,324/160/196/225/196/156,156
+2,217,Tangela,Chlorophyll,Lax Incense,Mega Drain,Slam,Toxic,Bind,80,172/75/135/120/92/80,255/ 0 / 0 / 0 /255/ 0 ,,Hardy,334/146/266/236/179/156,156
+2,276,Wailmer,Water Veil / Oblivious,Chesto Berry,Water Spout,Earthquake,Body Slam,Rest,80,205/90/87/90/87/80, 0 / 0 /255/ 0 /255/ 0 ,,Docile,401/176/169/176/169/156,156
+2,280,Ivysaur,Overgrow,BrightPowder,Giga Drain,Sludge Bomb,Sleep Powder,Leech Seed,80,135/114/83/132/100/80, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,261/223/162/259/196/156,156
+2,286,Bayleef,Overgrow,Chesto Berry,Giga Drain,Body Slam,GrassWhistle,Rest,80,156/82/121/83/121/80,170/ 0 /170/ 0 /170/ 0 ,,Docile,303/160/238/162/238/156,156
+2,322,Tangela,Chlorophyll,Chesto Berry,Giga Drain,Stun Spore,Rest,Amnesia,80,172/67/135/120/101/80,255/ 0 / 0 / 0 /255/ 0 ,,Calm,334/131/266/236/196/156,156
+2,385,Whiscash,Oblivious,Chesto Berry,Earthquake,Rock Slide,Amnesia,Rest,80,217/143/93/86/91/80,255/255/ 0 / 0 / 0 / 0 ,,Adamant,424/280/182/169/178/156,156
+3,406,Weezing,Levitate,BrightPowder,Sludge Bomb,Will-O-Wisp,Shadow Ball,SmokeScreen,80,172/156/140/94/90/80,255/255/ 0 / 0 / 0 / 0 ,,Adamant,334/306/276/185/176/156,156
+3,437,Porygon2,Trace,Leftovers,Tri Attack,Aerial Ace,Shadow Ball,Recover,80,192/145/110/112/115/80,255/255/ 0 / 0 / 0 / 0 ,,Adamant,374/284/216/221/226/156,156
+3,457,Lapras,Water Absorb / Shell Armor,Leftovers,Surf,Attract,Confuse Ray,Sing,80,205/94/145/105/147/80, 0 / 0 /255/ 0 /255/ 0 ,,Bold,401/185/284/206/289/156,156
+3,459,Swampert,Torrent,Lum Berry,Earthquake,Counter,Rest,Curse,80,196/143/131/94/131/80,170/ 0 /170/ 0 /170/ 0 ,,Adamant,383/281/258/185/258/156,156
+3,484,Whiscash,Oblivious,Shell Bell,Surf,Earthquake,Spark,Future Sight,80,185/130/93/128/91/80, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,361/255/182/251/178/156,156
+3,486,Clefable,Cute Charm,Focus Band,Meteor Mash,Cosmic Power,Double Team,Follow Me,80,170/134/125/94/110/80, 0 /255/255/ 0 / 0 / 0 ,,Adamant,331/262/245/185/216/156,156
+3,502,Weezing,Levitate,Sitrus Berry,Memento,Sludge Bomb,Facade,Destiny Bond,80,172/156/140/94/90/80,255/255/ 0 / 0 / 0 / 0 ,,Adamant,334/306/276/185/176/156,156
+3,526,Wailord,Water Veil / Oblivious,Chesto Berry,Double-Edge,Rest,Curse,Amnesia,80,266/121/86/99/86/80,170/ 0 /170/ 0 /170/ 0 ,,Adamant,523/237/168/194/168/156,156
+3,533,Porygon2,Trace,Lum Berry,SolarBeam,Sunny Day,Thunder Wave,Recover,80,192/90/110/172/115/80,255/ 0 / 0 /255/ 0 / 0 ,,Modest,374/176/216/339/226/156,156
+3,555,Swampert,Torrent,Quick Claw,Surf,Earthquake,Counter,Mirror Coat,80,196/130/131/105/131/80,170/ 0 /170/ 0 /170/ 0 ,,Docile,383/256/258/206/258/156,156
+3,577,Whiscash,Oblivious,Chesto Berry,Sleep Talk,Rest,Surf,Fissure,80,185/98/125/96/123/80, 0 / 0 /255/ 0 /255/ 0 ,,Hardy,361/192/245/188/241/156,156
+3,582,Clefable,Cute Charm,Lum Berry,Thunderbolt,Ice Beam,Flamethrower,Magical Leaf,80,170/81/125/150/110/80, 0 / 0 /255/255/ 0 / 0 ,,Modest,331/158/245/295/216/156,156
+3,598,Weezing,Levitate,Focus Band,Explosion,Sludge Bomb,Flamethrower,Thunderbolt,80,140/142/140/137/90/80, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,271/279/276/269/176/156,156
+3,622,Wailord,Water Veil / Oblivious,Chesto Berry,Hydro Pump,Fissure,Double Team,Rest,80,266/99/86/121/86/80,170/ 0 /170/ 0 /170/ 0 ,,Modest,523/194/168/237/168/156,156
+3,629,Porygon2,Trace,Lum Berry,Psychic,Tri Attack,Thunder Wave,Recover,80,192/90/110/172/115/80,255/ 0 / 0 /255/ 0 / 0 ,,Modest,374/176/216/339/226/156,156
+3,649,Lapras,Water Absorb / Shell Armor,BrightPowder,Double-Edge,Psychic,Confuse Ray,Dragon Dance,80,226/105/121/105/136/80,170/ 0 /170/ 0 /170/ 0 ,,Docile,443/206/238/206/268/156,156
+3,678,Clefable,Cute Charm,Focus Band,Mega Kick,Psychic,Shadow Ball,Softboiled,80,170/122/125/105/110/80, 0 /255/255/ 0 / 0 / 0 ,,Docile,331/239/245/206/216/156,156
+3,694,Weezing,Levitate,Focus Band,Explosion,Sludge Bomb,Frustration,Shadow Ball,80,172/156/140/94/90/80,255/255/ 0 / 0 / 0 / 0 ,,Adamant,334/306/276/185/176/156,156
+3,718,Wailord,Water Veil / Oblivious,Quick Claw,Surf,Ice Beam,Earthquake,Fissure,80,266/110/86/110/86/80,170/ 0 /170/ 0 /170/ 0 ,,Hardy,523/216/168/216/168/156,156
+3,725,Porygon2,Trace,BrightPowder,Psychic,Thunderbolt,Ice Beam,Recover,80,192/90/110/172/115/80,255/ 0 / 0 /255/ 0 / 0 ,,Modest,374/176/216/339/226/156,156
+3,745,Lapras,Water Absorb / Shell Armor,Lum Berry,Surf,Ice Beam,Thunderbolt,Psychic,80,237/94/100/150/115/80,255/ 0 / 0 /255/ 0 / 0 ,,Modest,464/185/196/295/226/156,156
+3,821,Lapras,Water Absorb / Shell Armor,Shell Bell,Psychic,Thunderbolt,Iron Tail,Double-Edge,80,205/137/100/137/115/80, 0 /255/ 0 /255/ 0 / 0 ,,Docile,401/269/196/269/226/156,156
+3,822,Lapras,Water Absorb / Shell Armor,BrightPowder,Hydro Pump,Thunder,Rain Dance,Blizzard,80,237/94/100/150/115/80,255/ 0 / 0 /255/ 0 / 0 ,,Modest,464/185/196/295/226/156,156
+3,823,Lapras,Water Absorb / Shell Armor,Leppa Berry,Sheer Cold,Horn Drill,Rest,Sleep Talk,80,226/94/121/105/150/80,170/ 0 /170/ 0 /170/ 0 ,,Calm,443/185/238/206/294/156,156
+3,824,Lapras,Water Absorb / Shell Armor,Quick Claw,Sheer Cold,Horn Drill,Sing,Attract,80,226/94/121/105/150/80,170/ 0 /170/ 0 /170/ 0 ,,Calm,443/185/238/206/294/156,156
+3,Greta Silver,Umbreon,Synchronize,Leftovers,Body Slam,Confuse Ray,Psychic,Faint Attack,80,184/72/137/94/173/80,152/ 0 /100/152/106/ 0  ,20,Calm,358/139/270/183/342/155,155
+3,177,Wartortle,Torrent,Focus Band,Water Pulse,Bite,Mud-Slap,Yawn,78,166/83/100/117/100/78,255/ 0 / 0 /255/ 0 / 0 ,,Docile,322/162/196/229/196/152,152
+3,183,Croconaw,Torrent,Scope Lens,Slash,Water Pulse,Bite,Scary Face,78,140/132/100/111/83/78, 0 /255/ 0 /255/ 0 / 0 ,,Docile,271/259/196/217/162/152,152
+3,282,Wartortle,Torrent,Shell Bell,Surf,Ice Beam,Rapid Spin,Protect,78,166/83/100/117/100/78,255/ 0 / 0 /255/ 0 / 0 ,,Docile,322/162/196/229/196/152,152
+3,288,Croconaw,Torrent,Focus Band,Mega Kick,Aerial Ace,Rock Slide,Dig,78,172/145/100/71/83/78,255/255/ 0 / 0 / 0 / 0 ,,Adamant,334/284/196/138/162/152,152
+3,382,Lanturn,Volt Absorb / Illuminate,Cheri Berry,Surf,Confuse Ray,Attract,Thunder Wave,78,200/78/110/140/96/78, 0 / 0 /255/255/ 0 / 0 ,,Quiet,391/152/215/276/188/153,153
+3,402,Hypno,Insomnia,TwistedSpoon,ThunderPunch,Fire Punch,Ice Punch,Hypnosis,78,160/93/122/137/135/78, 0 / 0 /255/255/ 0 / 0 ,,Quiet,311/182/239/269/266/153,153
+3,64,Duskull,Levitate,Persim Berry,Skill Swap,Night Shade,Disable,Confuse Ray,77,127/60/110/50/110/77,255/ 0 / 0 / 0 / 0 /255,,Quirky,244/116/216/96/216/149,149
+3,34,Pidgey,Keen Eye,Sharp Beak,Gust,Sand-Attack,Whirlwind,Quick Attack,76,147/106/54/55/55/76,255/255/ 0 / 0 / 0 / 0 ,,Lonely,284/207/104/106/106/148,148
+3,43,Surskit,Swift Swim,Mystic Water,BubbleBeam,Rain Dance,Sweet Scent,Quick Attack,76,147/50/57/102/72/76,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,284/96/110/199/140/149,149
+3,87,Carvanha,Rough Skin,Shell Bell,Bite,Screech,Scary Face,Swagger,76,152/110/40/128/40/76,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,294/216/76/251/76/149,149
+3,147,Nidorina,Poison Point,Focus Band,Double Kick,Bite,Aerial Ace,Flatter,76,177/114/87/75/75/76,255/255/ 0 / 0 / 0 / 0 ,,Quirky,344/223/170/146/146/148,148
+3,210,Chimecho,Levitate,TwistedSpoon,Psywave,Take Down,Heal Bell,Safeguard,76,172/70/90/147/110/76,255/ 0 / 0 /255/ 0 / 0 ,,Sassy,334/136/176/289/215/149,149
+3,214,Pelipper,Keen Eye,Sitrus Berry,Water Pulse,Aerial Ace,Stockpile,Swallow,76,167/70/120/116/122/76,255/ 0 / 0 / 0 /255/ 0 ,,Quiet,324/136/236/226/239/149,149
+3,238,Banette,Insomnia,Rawst Berry,Night Shade,Will-O-Wisp,Spite,Knock Off,76,160/135/106/103/114/76,170/ 0 /170/ 0 /170/ 0 ,,Sassy,311/266/208/202/224/149,149
+3,315,Chimecho,Levitate,TwistedSpoon,Psychic,Hypnosis,Dream Eater,Heal Bell,76,161/70/111/127/121/76,170/ 0 /170/ 0 /170/ 0 ,,Quiet,313/136/218/248/238/149,149
+3,319,Pelipper,Keen Eye,Shell Bell,Surf,Blizzard,Aerial Ace,Protect,76,167/70/120/116/122/76,255/ 0 / 0 / 0 /255/ 0 ,,Quiet,324/136/236/226/239/149,149
+3,453,Walrein,Thick Fat,Leftovers,Blizzard,Hail,Yawn,Protect,76,206/100/131/127/131/76,170/ 0 /170/ 0 /170/ 0 ,,Quiet,403/196/258/248/258/149,149
+3,541,Flareon,Flash Fire,Quick Claw,Curse,Attract,Double-Edge,Shadow Ball,76,161/150/111/115/151/76,170/ 0 /170/ 0 /170/ 0 ,,Relaxed,313/296/217/226/298/149,149
+3,733,Flareon,Flash Fire,Quick Claw,Overheat,Sunny Day,Double-Edge,Shadow Ball,76,140/182/80/161/130/76, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,271/359/156/317/256/149,149
+3,741,Walrein,Thick Fat,BrightPowder,Surf,Ice Beam,Earthquake,Sheer Cold,76,185/132/110/161/110/76, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,361/259/216/317/216/149,149
+3,41,Ledyba,Swarm / Early Bird,Sitrus Berry,Psybeam,Agility,Baton Pass,Light Screen,75,147/40/50/92/100/75,255/ 0 / 0 /255/ 0 / 0 ,,Bashful,284/76/96/179/196/146,146
+3,54,Ekans,Intimidate / Shed Skin,Poison Barb,Acid,Dig,Screech,Torment,75,142/112/64/60/74/75,255/255/ 0 / 0 / 0 / 0 ,,Docile,274/219/124/116/144/146,146
+3,76,Baltoy,Levitate,Persim Berry,Psybeam,AncientPower,Light Screen,Mud-Slap,75,115/101/75/92/81/75, 0 /255/ 0 /255/ 0 / 0 ,,Naughty,221/196/146/179/158/146,146
+3,140,Kabuto,Swift Swim / Battle Armor,Sitrus Berry,Mega Drain,AncientPower,Sand-Attack,Protect,75,105/132/110/107/65/75, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,201/259/216/209/126/146,146
+3,190,Combusken,Blaze,Scope Lens,Ember,Double Kick,Quick Attack,Sand-Attack,75,135/137/80/137/80/75, 0 /255/ 0 /255/ 0 / 0 ,,Docile,261/269/156/269/156/146,146
+3,249,Swalot,Liquid Ooze / Sticky Hold,Lax Incense,Stockpile,Swallow,Spit Up,Sludge,75,175/93/135/93/135/75, 0 / 0 /255/ 0 /255/ 0 ,,Quirky,341/182/265/182/265/146,146
+3,250,Crawdaunt,Hyper Cutter / Shell Armor,Persim Berry,BubbleBeam,ViceGrip,Knock Off,Protect,75,159/154/126/99/96/75,170/ 0 /170/ 0 /170/ 0 ,,Adamant,309/303/248/194/188/146,146
+3,261,Omastar,Swift Swim / Shell Armor,Shell Bell,BubbleBeam,Spike Cannon,Tickle,AncientPower,75,177/80/145/167/90/75,255/ 0 / 0 /255/ 0 / 0 ,,Quirky,344/156/286/329/176/146,146
+3,271,Weepinbell,Chlorophyll,Scope Lens,Sludge Bomb,Razor Leaf,Sleep Powder,Reflect,75,140/110/102/105/97/75, 0 / 0 /255/ 0 /255/ 0 ,,Quirky,271/216/199/206/189/146,146
+3,354,Swalot,Liquid Ooze / Sticky Hold,Leftovers,Sludge Bomb,Shadow Ball,Body Slam,Counter,75,207/137/103/84/103/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,404/269/202/163/202/146,146
+3,355,Crawdaunt,Hyper Cutter / Shell Armor,Quick Claw,Guillotine,Frustration,AncientPower,Aerial Ace,75,170/154/105/99/107/75,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,330/303/206/194/209/146,146
+3,360,Cacturne,Sand Veil,Persim Berry,Mega Kick,Teeter Dance,Faint Attack,Sandstorm,75,145/135/112/135/112/75, 0 / 0 /255/ 0 /255/ 0 ,,Hardy,281/266/219/266/219/146,146
+3,366,Omastar,Swift Swim / Shell Armor,Sitrus Berry,Hydro Pump,Rain Dance,Ice Beam,Protect,75,177/72/145/149/122/75,255/ 0 / 0 / 0 /255/ 0 ,,Modest,344/140/286/292/239/146,146
+3,426,Ursaring,Guts,Quick Claw,Mega Kick,Crunch,Aerial Ace,Counter,75,186/171/95/116/95/75,170/170/ 0 /170/ 0 / 0 ,,Docile,363/338/186/228/186/146,146
+3,432,Machamp,Guts,Scope Lens,Cross Chop,Rock Slide,Counter,Scary Face,75,197/200/100/76/105/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/196/149/206/146,146
+3,463,Blissey,Natural Cure / Serene Grace,BrightPowder,Toxic,Double Team,Sing,Softboiled,75,330/27/68/95/187/75, 0 / 0 /255/ 0 /255/ 0 ,,Bold,651/50/130/186/369/146,146
+3,519,Ampharos,Static,BrightPowder,ThunderPunch,Fire Punch,Focus Punch,Thunder Wave,75,165/127/95/167/110/75, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,321/249/186/329/216/146,146
+3,522,Ursaring,Guts,Quick Claw,Double-Edge,Earthquake,Brick Break,Counter,75,197/200/95/85/95/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/186/167/186/146,146
+3,528,Machamp,Guts,Chesto Berry,Cross Chop,Earthquake,Bulk Up,Rest,75,186/165/121/76/126/75,170/ 0 /170/ 0 /170/ 0 ,,Adamant,363/325/238/149/248/146,146
+3,535,Exeggutor,Chlorophyll,Chesto Berry,Return,Curse,Sleep Powder,Rest,75,170/147/105/145/117/75, 0 /255/ 0 / 0 /255/ 0 ,,Hardy,331/289/206/286/229/146,146
+3,559,Blissey,Natural Cure / Serene Grace,Leftovers,Seismic Toss,Sing,Attract,Substitute,75,330/27/68/95/187/75, 0 / 0 /255/ 0 /255/ 0 ,,Bold,651/50/130/186/369/146,146
+3,615,Ampharos,Static,Focus Band,Thunderbolt,Mega Kick,Iron Tail,Brick Break,75,165/127/95/167/110/75, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,321/249/186/329/216/146,146
+3,624,Machamp,Guts,Quick Claw,Cross Chop,Fire Blast,ThunderPunch,Ice Punch,75,165/182/100/117/105/75, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,321/359/196/229/206/146,146
+3,631,Exeggutor,Chlorophyll,Leftovers,Leech Seed,Giga Drain,Toxic,Explosion,75,191/115/126/145/106/75,170/ 0 /170/ 0 /170/ 0 ,,Hardy,373/226/248/286/208/146,146
+3,655,Blissey,Natural Cure / Serene Grace,Focus Band,Fire Blast,Blizzard,Calm Mind,Softboiled,75,330/27/68/95/187/75, 0 / 0 /255/ 0 /255/ 0 ,,Bold,651/50/130/186/369/146,146
+3,711,Ampharos,Static,Lum Berry,Thunderbolt,Fire Punch,Thunder Wave,Reflect,75,165/85/127/183/110/75, 0 / 0 /255/255/ 0 / 0 ,,Modest,321/167/249/361/216/146,146
+3,714,Ursaring,Guts,BrightPowder,Double-Edge,Earthquake,Rock Slide,Aerial Ace,75,197/200/95/85/95/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/186/167/186/146,146
+3,720,Machamp,Guts,Scope Lens,Cross Chop,Earthquake,Flamethrower,Rock Slide,75,165/182/100/117/105/75, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,321/359/196/229/206/146,146
+3,727,Exeggutor,Chlorophyll,BrightPowder,Psychic,Giga Drain,Sludge Bomb,Explosion,75,170/147/105/177/85/75, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,331/289/206/349/166/146,146
+3,751,Blissey,Natural Cure / Serene Grace,Focus Band,Ice Beam,Calm Mind,Counter,Softboiled,75,330/27/68/95/187/75, 0 / 0 /255/ 0 /255/ 0 ,,Bold,651/50/130/186/369/146,146
+3,805,Ursaring,Guts,Choice Band,Mega Kick,Aerial Ace,Rock Slide,Brick Break,75,197/200/95/85/95/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/186/167/186/146,146
+3,806,Ursaring,Guts,Focus Band,Hyper Beam,Yawn,Swords Dance,Double Team,75,197/200/95/85/95/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/186/167/186/146,146
+3,807,Ursaring,Guts,Quick Claw,Facade,Earthquake,Crunch,Bulk Up,75,186/171/95/116/95/75,170/170/ 0 /170/ 0 / 0 ,,Docile,363/338/186/228/186/146,146
+3,808,Ursaring,Guts,Quick Claw,Facade,Earthquake,Crunch,Brick Break,75,186/171/95/116/95/75,170/170/ 0 /170/ 0 / 0 ,,Docile,363/338/186/228/186/146,146
+3,809,Machamp,Guts,Scope Lens,Cross Chop,Double-Edge,Earthquake,Rock Slide,75,197/200/100/76/105/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/196/149/206/146,146
+3,810,Machamp,Guts,Focus Band,Cross Chop,Earthquake,Counter,Rock Tomb,75,197/200/100/76/105/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/196/149/206/146,146
+3,811,Machamp,Guts,BrightPowder,Focus Punch,Substitute,Attract,Double Team,75,197/200/100/76/105/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/196/149/206/146,146
+3,812,Machamp,Guts,Focus Band,Revenge,Rock Slide,Facade,Counter,75,197/200/100/76/105/75,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/394/196/149/206/146,146
+3,61,Horsea,Swift Swim,Petaya Berry,Water Gun,Agility,Icy Wind,Twister,72,137/60/99/122/45/72,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,264/116/193/239/86/140,140
+3,122,Spoink,Thick Fat / Own Tempo,Sitrus Berry,Psywave,Bounce,Magic Coat,Confuse Ray,72,167/45/61/122/100/72,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,324/86/116/239/196/140,140
+3,138,Farfetch'd,Keen Eye / Inner Focus,Stick,Slash,Knock Off,Swords Dance,Agility,72,148/85/106/78/103/72,170/ 0 /170/ 0 /170/ 0 ,,Relaxed,287/166/206/152/202/140,140
+3,146,Spinda,Own Tempo,Sitrus Berry,Dizzy Punch,Teeter Dance,Psybeam,Faint Attack,72,167/112/88/80/80/72,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,324/219/171/156/156/140,140
+3,199,Masquerain,Intimidate,Cheri Berry,Silver Wind,Aerial Ace,Icy Wind,Stun Spore,72,145/112/125/100/102/72, 0 /255/255/ 0 / 0 / 0 ,,Relaxed,281/219/245/196/200/140,140
+3,304,Masquerain,Intimidate,Lax Incense,Hydro Pump,Ice Beam,Giga Drain,Stun Spore,72,145/80/114/145/102/72, 0 / 0 /255/255/ 0 / 0 ,,Quiet,281/156/223/284/200/140,140
+3,390,Clefable,Cute Charm,Leftovers,Metronome,Double Team,Reflect,Follow Me,72,170/99/125/105/142/72, 0 / 0 /255/ 0 /255/ 0 ,,Brave,331/193/245/206/279/140,140
+3,430,Wailord,Water Veil / Oblivious,Shell Bell,Surf,Icy Wind,Body Slam,Roar,72,266/110/86/110/95/72,170/ 0 /170/ 0 /170/ 0 ,,Sassy,523/216/168/216/184/140,140
+3,651,Swampert,Torrent,Shell Bell,Surf,Earthquake,Ice Beam,Counter,72,175/178/110/137/110/72, 0 /255/ 0 /255/ 0 / 0 ,,Brave,341/350/216/269/216/140,140
+3,673,Whiscash,Oblivious,Quick Claw,Fissure,Surf,Earthquake,Ice Beam,72,185/130/93/140/91/72, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,361/255/182/276/178/140,140
+3,747,Swampert,Torrent,Shell Bell,Surf,Earthquake,Ice Beam,Mirror Coat,72,175/162/110/150/110/72, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,341/319/216/295/216/140,140
+3,Tucker Gold,Swampert,Torrent,Leftovers,Surf,Earthquake,Ice Beam,Mirror Coat,72,207/178/111/105/110/72,252/252/ 6 / 0 / 0 / 0  ,31,Brave,404/350/217/206/216/140,140
+4,244,Tropius,Chlorophyll,Sitrus Berry,Magical Leaf,Whirlwind,Aerial Ace,Steel Wing,71,206/120/103/92/107/71,255/255/ 0 / 0 / 0 / 0 ,,Hardy,402/235/202/180/210/138,138
+4,301,Pupitar,Shed Skin,Scope Lens,Earthquake,Rock Slide,Crunch,Scary Face,71,177/136/90/85/90/71,255/255/ 0 / 0 / 0 / 0 ,,Hardy,344/267/176/166/176/138,138
+4,4,Weedle,Shield Dust,Focus Band,Poison Sting,String Shot,---,---,70,147/87/50/40/40/70,255/255/ 0 / 0 / 0 / 0 ,,Quirky,284/169/96/76/76/136,136
+4,30,Hoppip,Chlorophyll,Lax Incense,Mega Drain,Leech Seed,Sleep Powder,Stun Spore,70,110/55/101/55/96/70, 0 / 0 /255/ 0 /255/ 0 ,,Lax,211/106/196/106/188/136,136
+4,32,Swinub,Oblivious,Sitrus Berry,Icy Wind,Dig,Rock Tomb,Endure,70,125/102/54/82/55/70, 0 /255/ 0 /255/ 0 / 0 ,,Gentle,241/199/104/159/105/136,136
+4,37,Skitty,Cute Charm,BrightPowder,Sing,Attract,Charm,DoubleSlap,70,157/97/65/55/55/70,255/255/ 0 / 0 / 0 / 0 ,,Docile,304/189/126/106/106/136,136
+4,39,Hoothoot,Insomnia / Keen Eye,Persim Berry,Confusion,Hypnosis,Supersonic,Reflect,70,167/50/50/88/76/70,255/ 0 / 0 /255/ 0 / 0 ,,Quirky,324/96/96/171/148/136,136
+4,47,Nidoran♂,Poison Point,Sitrus Berry,Double Kick,Poison Sting,Disable,Helping Hand,70,153/109/60/60/60/70,255/255/ 0 / 0 / 0 / 0 ,,Quirky,296/213/116/116/116/136,136
+4,72,Dratini,Shed Skin,Persim Berry,Outrage,Thunder Wave,Supersonic,Water Pulse,70,148/84/65/102/70/70,255/ 0 / 0 /255/ 0 / 0 ,,Docile,286/164/126/199/136/136,136
+4,78,Bagon,Rock Head,Liechi Berry,DragonBreath,Headbutt,Brick Break,Scary Face,70,152/139/80/60/45/70,255/255/ 0 / 0 / 0 / 0 ,,Naughty,294/273/156/116/86/136,136
+4,94,Swablu,Natural Cure,Mental Herb,Take Down,Dream Eater,Sing,Attract,70,152/66/72/92/95/70,255/ 0 / 0 /255/ 0 / 0 ,,Lonely,294/127/140/179/186/136,136
+4,112,Krabby,Hyper Cutter / Shell Armor,Focus Band,Crabhammer,Mud Shot,Flail,Knock Off,70,137/157/110/45/45/70,255/255/ 0 / 0 / 0 / 0 ,,Hardy,264/309/216/86/86/136,136
+4,132,Lombre,Swift Swim / Rain Dish,Lax Incense,Water Pulse,Fake Out,Brick Break,Absorb,70,167/102/70/80/90/70,255/255/ 0 / 0 / 0 / 0 ,,Quirky,324/199/136/156/176/136,136
+4,153,Mawile,Hyper Cutter / Intimidate,BrightPowder,Crunch,Fake Tears,Iron Defense,Baton Pass,70,157/105/105/107/75/70,255/ 0 / 0 /255/ 0 / 0 ,,Docile,304/206/206/209/146/136,136
+4,164,Sableye,Keen Eye,BlackGlasses,Faint Attack,Confuse Ray,Knock Off,Fake Out,70,157/139/85/85/85/70,255/255/ 0 / 0 / 0 / 0 ,,Lonely,304/273/167/166/166/136,136
+4,191,Marshtomp,Torrent,Focus Band,Mud Shot,Water Gun,Rock Tomb,Mud-Slap,70,145/137/90/112/90/70, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,281/269/176/219/176/136,136
+4,193,Azumarill,Thick Fat / Huge Power,Sitrus Berry,BubbleBeam,Facade,Dig,Protect,70,175/70/132/70/132/70, 0 / 0 /255/ 0 /255/ 0 ,,Docile,341/136/259/136/259/136,136
+4,206,Shelgon,Rock Head,Cheri Berry,Headbutt,DragonBreath,Protect,Scary Face,70,161/136/120/80/91/70,170/170/ 0 / 0 /170/ 0 ,,Hardy,313/268/236/156/178/136,136
+4,207,Metang,Clear Body,Focus Band,Metal Claw,Confusion,Pursuit,Scary Face,70,135/127/120/75/132/70, 0 /255/ 0 / 0 /255/ 0 ,,Hardy,261/249/236/146/259/136,136
+4,231,Piloswine,Oblivious,Soft Sand,Dig,AncientPower,Hail,Light Screen,70,207/152/100/80/80/70,255/255/ 0 / 0 / 0 / 0 ,,Quirky,404/299/196/156/156/136,136
+4,269,Sableye,Keen Eye,Lum Berry,Shadow Ball,Faint Attack,Confuse Ray,Recover,70,146/116/95/106/85/70,170/170/ 0 /170/ 0 / 0 ,,Quirky,283/228/186/208/166/136,136
+4,296,Marshtomp,Torrent,Focus Band,Muddy Water,Earthquake,Mud-Slap,Protect,70,145/137/90/112/90/70, 0 /255/ 0 /255/ 0 / 0 ,,Docile,281/269/176/219/176/136,136
+4,298,Azumarill,Thick Fat / Huge Power,Shell Bell,Mega Kick,Brick Break,Iron Tail,Dig,70,207/77/100/63/132/70,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,404/149/196/122/259/136,136
+4,311,Shelgon,Rock Head,Focus Band,Frustration,Dragon Dance,Crunch,Scary Face,70,172/115/120/80/102/70,255/ 0 / 0 / 0 /255/ 0 ,,Hardy,334/226/236/156/199/136,136
+4,312,Metang,Clear Body,Focus Band,Meteor Mash,Psychic,Body Slam,Scary Face,70,167/95/120/107/100/70,255/ 0 / 0 /255/ 0 / 0 ,,Quirky,324/186/236/209/196/136,136
+4,336,Piloswine,Oblivious,Shell Bell,Earthquake,Rock Slide,Body Slam,Roar,70,175/132/132/72/112/70, 0 / 0 /255/ 0 /255/ 0 ,,Adamant,341/259/259/140/219/136,136
+4,361,Bellossom,Chlorophyll,BrightPowder,SolarBeam,Attract,Sunny Day,Synthesis,70,150/90/137/156/120/70, 0 / 0 /255/255/ 0 / 0 ,,Modest,291/176/269/306/236/136,136
+4,391,Hariyama,Thick Fat / Guts,Focus Band,Cross Chop,Rock Slide,Counter,Fake Out,70,240/154/101/54/101/70,170/ 0 /170/ 0 /170/ 0 ,,Adamant,471/303/198/104/198/136,136
+4,395,Vileplume,Chlorophyll,Persim Berry,Sludge Bomb,Petal Dance,Moonlight,Aromatherapy,70,182/132/116/108/110/70,255/255/ 0 / 0 / 0 / 0 ,,Impish,354/259/226/212/216/136,136
+4,421,Muk,Stench / Sticky Hold,Poison Barb,Sludge Bomb,Body Slam,Screech,Minimize,70,212/172/95/76/120/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,414/339/186/149/236/136,136
+4,428,Donphan,Sturdy,Chesto Berry,Earthquake,AncientPower,Swagger,Rest,70,197/189/140/72/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/372/276/140/156/136,136
+4,451,Aggron,Sturdy / Rock Head,Quick Claw,Iron Tail,Earthquake,Aerial Ace,Roar,70,177/178/200/72/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,344/350/396/140/156/136,136
+4,491,Vileplume,Chlorophyll,BrightPowder,Ingrain,Double Team,Toxic,Giga Drain,70,171/90/139/120/131/70,170/ 0 /170/ 0 /170/ 0 ,,Bold,333/176/272/236/258/136,136
+4,517,Muk,Stench / Sticky Hold,Chesto Berry,Curse,Rest,Sludge Bomb,DynamicPunch,70,180/157/127/85/120/70, 0 /255/255/ 0 / 0 / 0 ,,Hardy,351/309/249/166/236/136,136
+4,547,Aggron,Sturdy / Rock Head,Scope Lens,Focus Punch,Earthquake,Rock Slide,Thunder Wave,70,177/178/200/72/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,344/350/396/140/156/136,136
+4,583,Hariyama,Thick Fat / Guts,Quick Claw,Cross Chop,Earthquake,Rock Slide,Facade,70,251/189/80/54/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,492/372/156/104/156/136,136
+4,587,Vileplume,Chlorophyll,Leftovers,Attract,Stun Spore,Sludge Bomb,Giga Drain,70,150/132/105/152/110/70, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,291/259/206/299/216/136,136
+4,620,Donphan,Sturdy,Quick Claw,Fissure,Earthquake,Rock Slide,Secret Power,70,197/189/140/72/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/372/276/140/156/136,136
+4,643,Aggron,Sturdy / Rock Head,BrightPowder,Surf,Thunder,Fire Blast,Blizzard,70,177/117/200/123/80/70,255/ 0 / 0 /255/ 0 / 0 ,,Modest,344/230/396/240/156/136,136
+4,679,Hariyama,Thick Fat / Guts,Scope Lens,Cross Chop,Earthquake,Rock Slide,Fake Out,70,251/189/80/54/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,492/372/156/104/156/136,136
+4,716,Donphan,Sturdy,Quick Claw,Fissure,Earthquake,Rock Slide,Iron Tail,70,197/189/140/72/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/372/276/140/156/136,136
+4,739,Aggron,Sturdy / Rock Head,Quick Claw,Double-Edge,Earthquake,Rock Slide,Aerial Ace,70,177/178/200/72/80/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,344/350/396/140/156/136,136
+4,763,Regirock,Clear Body,White Herb,Superpower,Earthquake,Rock Slide,Explosion,70,187/167/220/63/120/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,364/328/436/122/236/136,136
+4,764,Regice,Clear Body,Chesto Berry,Ice Beam,Thunderbolt,Amnesia,Rest,70,187/63/120/167/220/70,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/122/236/328/436/136,136
+4,765,Registeel,Clear Body,Chesto Berry,Metal Claw,Curse,Amnesia,Rest,70,187/139/170/85/170/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,364/273/336/167/336/136,136
+4,774,Regirock,Clear Body,Quick Claw,Earthquake,Rock Slide,Counter,Explosion,70,187/167/220/63/120/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,364/328/436/122/236/136,136
+4,785,Regirock,Clear Body,Chesto Berry,Rock Slide,Earthquake,Curse,Rest,70,187/132/220/63/152/70,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,364/259/436/122/299/136,136
+4,787,Registeel,Clear Body,Quick Claw,AncientPower,Amnesia,Counter,Explosion,70,176/105/191/85/191/70,170/ 0 /170/ 0 /170/ 0 ,,Adamant,343/204/378/167/378/136,136
+4,796,Regirock,Clear Body,Leftovers,Rock Slide,Brick Break,Double Team,Thunder Wave,70,176/141/220/63/155/70,170/170/ 0 / 0 /170/ 0 ,,Careful,343/278/436/122/305/136,136
+4,797,Regice,Clear Body,Leftovers,Ice Beam,Hail,Double Team,Thunder Wave,70,187/63/167/120/220/70,255/ 0 /255/ 0 / 0 / 0 ,,Bold,364/122/328/236/436/136,136
+4,798,Registeel,Clear Body,Leftovers,AncientPower,Earthquake,Double Team,Thunder Wave,70,176/95/210/85/191/70,170/ 0 /170/ 0 /170/ 0 ,,Impish,343/186/415/167/378/136,136
+4,837,Regirock,Clear Body,Quick Claw,Hyper Beam,Focus Punch,Rock Slide,Double Team,70,187/167/220/63/120/70,255/255/ 0 / 0 / 0 / 0 ,,Adamant,364/328/436/122/236/136,136
+4,838,Regirock,Clear Body,BrightPowder,Swagger,Psych Up,Rock Slide,Explosion,70,187/132/220/63/152/70,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,364/259/436/122/299/136,136
+4,840,Regice,Clear Body,Chesto Berry,Ice Beam,Thunderbolt,Sleep Talk,Rest,70,187/63/120/167/220/70,255/ 0 / 0 /255/ 0 / 0 ,,Modest,364/122/236/328/436/136,136
+4,841,Registeel,Clear Body,Leftovers,Focus Punch,Substitute,Toxic,Double Team,70,176/105/191/85/191/70,170/ 0 /170/ 0 /170/ 0 ,,Adamant,343/204/378/167/378/136,136
+4,842,Registeel,Clear Body,White Herb,Superpower,Aerial Ace,Swagger,Psych Up,70,176/105/191/85/191/70,170/ 0 /170/ 0 /170/ 0 ,,Adamant,343/204/378/167/378/136,136
+4,Noland Silver†,Aggron,Sturdy / Rock Head,Sitrus Berry,Thunderbolt,Protect,SolarBeam,Dragon Claw,70,145/178/200/100/81/70, 0 /252/ 0 /252/ 6 / 0  ,31,Adamant,281/350/396/197/157/136,136
+4,Noland Gold†,Aggron,Sturdy / Rock Head,Sitrus Berry,Thunderbolt,Protect,SolarBeam,Dragon Claw,70,145/178/200/100/81/70, 0 /252/ 0 /252/ 6 / 0  ,31,Adamant,281/350/396/197/157/136,136
+4,Lucy Silver,Seviper,Shed Skin,Quick Claw,Swagger,Crunch,Poison Fang,Giga Drain,70,172/124/104/113/73/70,252/ 0 /252/ 6 / 0 / 0  ,16,Brave,335/243/204/222/141/135,135
+4,127,Unown,Levitate,Lax Incense,Hidden Power,---,---,---,68,144/113/68/113/68/68,170/170/ 0 /170/ 0 / 0 ,,Hardy,279/222/132/222/132/132,132
+4,26,Zubat,Inner Focus,Cheri Berry,Poison Fang,Whirlwind,Confuse Ray,Aerial Ace,67,147/97/55/50/66/67,255/255/ 0 / 0 / 0 / 0 ,,Sassy,284/189/106/96/127/131,131
+4,166,Weepinbell,Chlorophyll,Scope Lens,Razor Leaf,Acid,Wrap,Sweet Scent,67,172/110/70/150/65/67,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,334/216/136/295/126/131,131
+4,260,Relicanth,Swift Swim / Rock Head,Liechi Berry,AncientPower,Water Pulse,Harden,Amnesia,67,196/110/150/86/117/67,170/ 0 / 0 /170/170/ 0 ,,Sassy,383/216/296/168/228/131,131
+4,365,Relicanth,Swift Swim / Rock Head,Chesto Berry,Earthquake,Rock Slide,Amnesia,Rest,67,207/110/150/65/128/67,255/ 0 / 0 / 0 /255/ 0 ,,Sassy,404/216/296/126/251/131,131
+4,423,Ampharos,Static,Magnet,Thunder,Rain Dance,Thunder Wave,Attract,67,197/95/105/167/110/67,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,384/186/204/329/216/131,131
+4,439,Exeggutor,Chlorophyll,Quick Claw,SolarBeam,Sunny Day,Synthesis,Light Screen,67,170/115/137/160/117/67, 0 / 0 /255/ 0 /255/ 0 ,,Quiet,331/226/269/314/229/131,131
+4,Tucker Silver,Swampert,Intimidate,Focus Band,Surf,Earthquake,Ice Beam,Counter,67,189/158/118/112/105/67,152/152/106/100/ 0 / 0  ,20,Brave,368/311/231/220/205/130,130
+4,221,Kecleon,Color Change,Focus Band,Secret Power,Psybeam,Magic Coat,Seismic Toss,66,156/131/111/80/126/66,170/170/170/ 0 / 0 / 0 ,,Naive,303/258/218/156/248/127,127
+4,3,Caterpie,Shield Dust,Focus Band,Tackle,String Shot,---,---,65,152/82/55/40/40/65,255/255/ 0 / 0 / 0 / 0 ,,Quirky,294/159/106/76/76/126,126
+4,63,Shuppet,Insomnia,Rawst Berry,Will-O-Wisp,Night Shade,Grudge,Knock Off,65,151/127/55/91/48/65,255/255/ 0 / 0 / 0 / 0 ,,Rash,292/249/106/178/91/126,126
+4,96,Torchic,Blaze,BrightPowder,Fire Spin,Quick Attack,Sand-Attack,Double Team,65,152/88/54/122/70/65,255/ 0 / 0 /255/ 0 / 0 ,,Lonely,294/171/104/239/136/126,126
+4,110,Seel,Thick Fat,Aspear Berry,Aurora Beam,Dive,Body Slam,Fake Out,65,172/65/75/97/90/65,255/ 0 / 0 /255/ 0 / 0 ,,Hardy,334/126/146/189/176/126,126
+4,149,Flaaffy,Static,Magnet,Shock Wave,Thunder Wave,Cotton Spore,Light Screen,65,177/75/67/145/80/65,255/ 0 / 0 /255/ 0 / 0 ,,Mild,344/146/131/284/156/126,126
+4,179,Machoke,Guts,Focus Band,Low Kick,Rock Tomb,Foresight,Scary Face,65,187/132/90/63/112/65,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,364/259/176/122/219/126,126
+4,197,Sealeo,Thick Fat,Persim Berry,Ice Ball,Hail,Snore,Rest,65,186/80/111/95/111/65,170/ 0 /170/ 0 /170/ 0 ,,Quirky,363/156/218/186/218/126,126
+4,201,Dunsparce,Serene Grace / Run Away,Lax Incense,Headbutt,Glare,Defense Curl,Rollout,65,207/122/90/85/85/65,255/255/ 0 / 0 / 0 / 0 ,,Docile,404/239/176/166/166/126,126
+4,257,Octillery,Suction Cups,Shell Bell,Octazooka,Aurora Beam,Psybeam,Rock Blast,65,150/157/95/157/95/65, 0 /255/ 0 /255/ 0 / 0 ,,Hardy,291/309/186/309/186/126,126
+4,258,Huntail,Swift Swim,Persim Berry,Whirlpool,Scary Face,Mud-Slap,Bite,65,162/156/125/125/95/65,255/255/ 0 / 0 / 0 / 0 ,,Quiet,314/307/246/246/186/126,126
+4,259,Gorebyss,Swift Swim,Persim Berry,Whirlpool,Amnesia,Icy Wind,Confusion,65,162/114/125/166/95/65,255/ 0 / 0 /255/ 0 / 0 ,,Brave,314/224/246/327/186/126,126
+4,284,Machoke,Guts,Scope Lens,Cross Chop,Rock Slide,Foresight,Scary Face,65,187/167/90/63/80/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,364/328/176/122/156/126,126
+4,313,Wigglytuff,Cute Charm,Sitrus Berry,Fake Tears,Sing,Dream Eater,Brick Break,65,215/90/97/95/102/65, 0 / 0 /255/ 0 /255/ 0 ,,Docile,421/176/189/186/199/126,126
+4,362,Octillery,Suction Cups,Lax Incense,Octazooka,Fire Blast,Thunder Wave,Mud-Slap,65,171/125/116/125/116/65,170/ 0 /170/ 0 /170/ 0 ,,Quirky,333/246/228/246/228/126,126
+4,363,Huntail,Swift Swim,Shell Bell,Surf,Rain Dance,Crunch,Body Slam,65,162/124/125/125/127/65,255/ 0 / 0 / 0 /255/ 0 ,,Quiet,314/244/246/246/249/126,126
+4,364,Gorebyss,Swift Swim,Shell Bell,Surf,Rain Dance,Psychic,Body Slam,65,162/104/125/147/127/65,255/ 0 / 0 / 0 /255/ 0 ,,Quiet,314/204/246/290/249/126,126
+4,377,Granbull,Intimidate,Cheri Berry,Mega Kick,SmellingSalt,Thunder Wave,Roar,65,197/189/95/72/80/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/372/186/140/156/126,126
+4,388,Marowak,Rock Head / Lightningrod,Thick Club,Bonemerang,Rock Slide,Icy Wind,Headbutt,65,167/145/130/63/100/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,324/284/256/122/196/126,126
+4,403,Golem,Rock Head / Sturdy,Quick Claw,Earthquake,Body Slam,Counter,Rock Tomb,65,155/178/150/67/117/65, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,301/350/296/131/229/126,126
+4,418,Armaldo,Battle Armor,Scope Lens,Slash,Aerial Ace,AncientPower,Protect,65,182/194/120/81/100/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,354/383/236/158/196/126,126
+4,499,Golem,Rock Head / Sturdy,Chesto Berry,Focus Punch,Substitute,Double Team,Rest,65,187/178/150/67/85/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,364/350/296/131/166/126,126
+4,514,Armaldo,Battle Armor,Quick Claw,Iron Tail,AncientPower,Brick Break,Knock Off,65,182/194/120/81/100/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,354/383/236/158/196/126,126
+4,569,Granbull,Intimidate,Quick Claw,Double-Edge,Earthquake,Sludge Bomb,Rock Slide,65,197/189/95/72/80/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,384/372/186/140/156/126,126
+4,595,Golem,Rock Head / Sturdy,Quick Claw,Explosion,Earthquake,Flamethrower,Brick Break,65,155/178/150/67/117/65, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,301/350/296/131/229/126,126
+4,610,Armaldo,Battle Armor,Quick Claw,Earthquake,Rock Slide,Brick Break,Swords Dance,65,182/194/120/81/100/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,354/383/236/158/196/126,126
+4,691,Golem,Rock Head / Sturdy,Quick Claw,Explosion,Earthquake,Rock Slide,Double-Edge,65,155/178/150/67/117/65, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,301/350/296/131/229/126,126
+4,706,Armaldo,Battle Armor,Choice Band,Double-Edge,Earthquake,Aerial Ace,Rock Slide,65,182/194/120/81/100/65,255/255/ 0 / 0 / 0 / 0 ,,Adamant,354/383/236/158/196/126,126
+4,Spenser Silver,Lapras,Water Absorb / Shell Armor,Quick Claw,Ice Beam,Horn Drill,Confuse Ray,Protect,65,198/98/124/122/127/65, 0 / 0 /252/106/152/ 0  ,16,Quiet,386/191/244/238/249/126,126
+1,349,Tropius,Chlorophyll,Focus Band,SolarBeam,Sunny Day,Synthesis,Body Slam,64,174/120/103/136/107/64, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,339/235/202/267/210/124,124
+1,77,Snorunt,Inner Focus,Persim Berry,Icy Wind,Headbutt,Leer,Bite,63,157/112/70/70/70/63,255/255/ 0 / 0 / 0 / 0 ,,Brave,304/218/136/136/136/122,122
+1,98,Squirtle,Torrent,Sitrus Berry,Water Pulse,Bite,Withdraw,Protect,63,151/68/85/102/84/63,255/ 0 / 0 /255/ 0 / 0 ,,Docile,292/132/166/199/164/122,122
+1,99,Totodile,Torrent,Scope Lens,Slash,Water Pulse,Screech,Icy Wind,63,157/85/84/96/68/63,255/ 0 / 0 /255/ 0 / 0 ,,Docile,304/166/164/187/132/122,122
+1,228,Chansey,Natural Cure / Serene Grace,Sitrus Berry,Metronome,Refresh,Defense Curl,Minimize,63,325/25/62/55/157/63, 0 / 0 /255/ 0 /255/ 0 ,,Relaxed,641/46/119/106/309/122,122
+1,256,Bellossom,Chlorophyll,Persim Berry,Petal Dance,Safeguard,Sunny Day,Synthesis,63,182/100/105/156/120/63,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,354/196/206/306/236/122,122
+1,333,Chansey,Natural Cure / Serene Grace,Leftovers,Seismic Toss,Shadow Ball,Double Team,Softboiled,63,325/25/62/55/157/63, 0 / 0 /255/ 0 /255/ 0 ,,Relaxed,641/46/119/106/309/122,122
+1,487,Hariyama,Thick Fat / Guts,Quick Claw,Cross Chop,Fire Punch,Ice Punch,ThunderPunch,63,219/172/80/101/80/63, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,429/339/156/196/156/122,122
+1,513,Cradily,Suction Cups,Sitrus Berry,Earthquake,AncientPower,Swagger,Psych Up,63,193/146/117/91/127/63,255/255/ 0 / 0 / 0 / 0 ,,Adamant,376/287/230/178/250/122,122
+1,609,Cradily,Suction Cups,Leftovers,Substitute,SolarBeam,Sunny Day,Recover,63,161/91/138/134/148/63, 0 / 0 /170/170/170/ 0 ,,Modest,313/178/272/264/292/122,122
+1,613,Muk,Stench / Sticky Hold,Lum Berry,Sludge Bomb,Thunderbolt,Flamethrower,Ice Punch,63,180/125/127/128/120/63, 0 / 0 /255/255/ 0 / 0 ,,Quiet,351/246/249/251/236/122,122
+2,683,Vileplume,Chlorophyll,Quick Claw,SolarBeam,Sludge Bomb,Sunny Day,Synthesis,63,150/132/105/167/110/63, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,291/259/206/328/216/122,122
+2,705,Cradily,Suction Cups,Leftovers,Toxic,Ingrain,Mirror Coat,Giga Drain,63,182/91/152/101/148/63,170/ 0 /170/ 0 /170/ 0 ,,Bold,355/178/299/198/292/122,122
+2,709,Muk,Stench / Sticky Hold,Quick Claw,Sludge Bomb,Brick Break,Giga Drain,Explosion,63,180/172/127/85/120/63, 0 /255/255/ 0 / 0 / 0 ,,Brave,351/339/249/166/236/122,122
+2,775,Regice,Clear Body,BrightPowder,Thunder,Rain Dance,Blizzard,Brick Break,63,187/70/120/167/220/63,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,364/136/236/328/436/122,122
+2,776,Registeel,Clear Body,BrightPowder,Thunderbolt,Ice Punch,Earthquake,Aerial Ace,63,176/116/170/128/170/63,170/170/ 0 /170/ 0 / 0 ,,Quiet,343/228/336/250/336/122,122
+2,786,Regice,Clear Body,Lum Berry,Ice Beam,Thunderbolt,Thunder Wave,Explosion,63,187/70/120/167/220/63,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,364/136/236/328/436/122,122
+2,839,Regice,Clear Body,Leftovers,Earthquake,Ice Beam,Curse,Counter,63,176/77/141/141/220/63,170/ 0 /170/170/ 0 / 0 ,,Brave,343/149/278/278/436/122,122
+2,Noland Silver†,Metang,Clear Body,Sitrus Berry,Light Screen,Psychic,Reflect,Metal Claw,63,135/139/152/76/100/63, 0 /252/252/ 6 / 0 / 0  ,31,Brave,261/273/299/147/196/122,122
+2,Noland Gold†,Metang,Clear Body,Sitrus Berry,Light Screen,Psychic,Reflect,Metal Claw,63,135/139/152/76/100/63, 0 /252/252/ 6 / 0 / 0  ,31,Brave,261/273/299/147/196/122,122
+2,Brandon Silver,Regirock,Clear Body,Quick Claw,Explosion,Superpower,Earthquake,AncientPower,63,167/145/213/68/125/63,152/152/ 0 /106/100/ 0  ,16,Adamant,324/284/421/132/246/121,121
+2,Brandon Silver,Registeel,Clear Body,Leftovers,Earthquake,Metal Claw,Toxic,Iron Defense,63,167/117/163/79/188/63,152/152/ 0 / 6 /200/ 0  ,16,Adamant,324/229/321/154/371/121,121
+3,Brandon Silver,Regice,Clear Body,Chesto Berry,Ice Beam,Amnesia,Thunder,Rest,63,161/56/132/138/232/63,106/ 0 /152/100/152/ 0  ,16,Modest,312/108/259/270/459/121,121
+3,115,Drowzee,Insomnia,Sitrus Berry,Confusion,Headbutt,Disable,Barrier,62,156/89/65/84/110/62,170/170/ 0 /170/ 0 / 0 ,,Quirky,303/174/126/164/216/120,120
+3,48,Nidoran♀,Poison Point,Sitrus Berry,Crunch,Double Kick,Flatter,Helping Hand,61,162/99/72/60/60/61,255/255/ 0 / 0 / 0 / 0 ,,Quirky,314/193/140/116/116/118,118
+3,75,Larvitar,Guts,Persim Berry,Thrash,Rock Slide,Dig,Dragon Dance,61,157/127/70/65/63/61,255/255/ 0 / 0 / 0 / 0 ,,Naughty,304/249/136/126/122/118,118
+3,145,Loudred,Soundproof,Focus Band,Stomp,Howl,Astonish,Supersonic,61,191/123/69/91/63/61,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,372/241/134/178/122/118,118
+3,6,Ralts,Synchronize / Trace,TwistedSpoon,Confusion,Imprison,Double Team,Light Screen,60,135/45/45/97/55/60,255/ 0 / 0 /255/ 0 / 0 ,,Docile,260/86/86/189/106/116,116
+3,29,Marill,Thick Fat / Huge Power,Mystic Water,Water Pulse,Rain Dance,Light Screen,Return,60,177/72/63/40/77/60,255/255/ 0 / 0 / 0 / 0 ,,Gentle,344/139/122/76/149/116,116
+3,42,Nincada,Compoundeyes,Pecha Berry,Mud-Slap,Dig,Toxic,Protect,60,138/87/110/50/55/60,255/255/ 0 / 0 / 0 / 0 ,,Calm,266/170/216/96/105/116,116
+3,68,Sandshrew,Sand Veil,Soft Sand,Dig,Rock Tomb,Sandstorm,Sand-Attack,60,157/127/105/40/50/60,255/255/ 0 / 0 / 0 / 0 ,,Docile,304/249/206/76/96/116,116
+3,70,Bellsprout,Chlorophyll,Sitrus Berry,Razor Leaf,Acid,Stun Spore,Wrap,60,146/95/84/90/64/60,170/ 0 /170/ 0 /170/ 0 ,,Lax,283/186/162/176/124/116,116
+3,80,Gulpin,Liquid Ooze / Sticky Hold,Lax Incense,Toxic,Yawn,Pain Split,Attract,60,166/63/94/63/94/60,170/ 0 /170/ 0 /170/ 0 ,,Serious,323/122/184/122/184/116,116
+4,97,Mudkip,Torrent,Focus Band,Whirlpool,Endeavor,Mud Sport,Mud-Slap,60,157/90/70/102/70/60,255/ 0 / 0 /255/ 0 / 0 ,,Docile,304/176/136/199/136/116,116
+4,113,Exeggcute,Chlorophyll,Persim Berry,Confusion,AncientPower,Leech Seed,Light Screen,60,167/66/100/112/58/60,255/ 0 / 0 /255/ 0 / 0 ,,Naughty,324/127/196/219/113/116,116
+4,121,Phanpy,Pickup,Lax Incense,Rollout,Defense Curl,Rock Tomb,Sandstorm,60,197/123/80/60/54/60,255/255/ 0 / 0 / 0 / 0 ,,Naughty,384/240/156/116/104/116,116
+4,161,Ariados,Swarm / Insomnia,Lax Incense,Signal Beam,Spider Web,Night Shade,Toxic,60,177/142/90/80/80/60,255/255/ 0 / 0 / 0 / 0 ,,Serious,344/279/176/156/156/116,116
+4,168,Gloom,Chlorophyll,Persim Berry,Petal Dance,Acid,Stun Spore,Moonlight,60,167/85/90/137/95/60,255/ 0 / 0 /255/ 0 / 0 ,,Quirky,324/166/176/269/186/116,116
+4,242,Camerupt,Magma Armor,Focus Band,Magnitude,Protect,Sandstorm,Rock Slide,60,177/152/90/125/95/60,255/255/ 0 / 0 / 0 / 0 ,,Quirky,344/299/176/246/186/116,116
+4,273,Gloom,Chlorophyll,Pecha Berry,SolarBeam,Sunny Day,Sludge Bomb,Moonlight,60,135/117/90/137/95/60, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,261/229/176/269/186/116,116
+4,326,Kecleon,Color Change,Choice Band,Trick,Brick Break,Shadow Ball,Skill Swap,60,167/110/122/80/140/60,255/ 0 /255/ 0 / 0 / 0 ,,Docile,324/216/239/156/276/116,116
+4,347,Camerupt,Magma Armor,Lax Incense,Earthquake,Eruption,Body Slam,Scary Face,60,145/152/90/157/95/60, 0 /255/ 0 /255/ 0 / 0 ,,Quirky,281/299/176/309/186/116,116
+4,384,Forretress,Sturdy,Focus Band,Double-Edge,Rock Slide,Light Screen,Spikes,60,150/156/160/72/112/60, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,291/306/316/140/219/116,116
+4,404,Rhydon,Lightningrod / Rock Head,Quick Claw,Earthquake,Rock Tomb,Scary Face,Brick Break,60,201/188/140/58/86/60,170/170/ 0 / 0 /170/ 0 ,,Adamant,393/371/276/113/168/116,116
+5,482,Forretress,Sturdy,Lum Berry,Earthquake,Double-Edge,Counter,Protect,60,150/156/160/72/112/60, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,291/306/316/140/219/116,116
+6,500,Rhydon,Lightningrod / Rock Head,Quick Claw,Earthquake,Horn Drill,Rock Slide,Brick Break,60,180/200/140/58/97/60, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,351/394/276/113/189/116,116
+7,596,Rhydon,Lightningrod / Rock Head,Quick Claw,Megahorn,Crush Claw,Earthquake,Horn Drill,60,212/200/140/58/65/60,255/255/ 0 / 0 / 0 / 0 ,,Adamant,414/394/276/113/126/116,116
+8,672,Forretress,Sturdy,Quick Claw,Explosion,Earthquake,Rock Slide,Double-Edge,60,150/156/160/72/112/60, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,291/306/316/140/219/116,116
+5,692,Rhydon,Lightningrod / Rock Head,Quick Claw,Megahorn,Earthquake,Rock Slide,Horn Drill,60,212/200/140/58/65/60,255/255/ 0 / 0 / 0 / 0 ,,Adamant,414/394/276/113/126/116,116
+6,81,Venonat,Compoundeyes,Sitrus Berry,Psybeam,Supersonic,Stun Spore,Skill Swap,58,167/75/77/92/75/58,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,324/146/149/179/146/113,113
+7,101,Bulbasaur,Overgrow,BrightPowder,Razor Leaf,Sweet Scent,Sleep Powder,Light Screen,58,152/69/76/117/85/58,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,294/134/147/229/166/113,113
+8,102,Chikorita,Overgrow,BrightPowder,Secret Power,Bullet Seed,Mud-Slap,Light Screen,58,152/69/94/101/85/58,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,294/134/182/197/166/113,113
+5,208,Wigglytuff,Cute Charm,Silk Scarf,Sing,Disable,Wish,Secret Power,58,215/90/106/95/102/58, 0 / 0 /255/ 0 /255/ 0 ,,Relaxed,421/176/207/186/199/113,113
+6,302,Sealeo,Thick Fat,Sitrus Berry,Ice Beam,Surf,Body Slam,Hail,58,197/80/90/139/90/58,255/ 0 / 0 /255/ 0 / 0 ,,Quiet,384/156/176/273/176/113,113
+7,306,Dunsparce,Serene Grace / Run Away,Lax Incense,Ice Beam,Rock Tomb,Bite,Shadow Ball,58,175/90/122/94/117/58, 0 / 0 /255/ 0 /255/ 0 ,,Quiet,341/176/239/182/229/113,113
+8,475,Granbull,Intimidate,White Herb,Overheat,Thunderbolt,Ice Punch,Facade,58,165/140/95/123/112/58, 0 / 0 / 0 /255/255/ 0 ,,Quiet,321/276/186/240/219/113,113
+5,665,Granbull,Intimidate,Choice Band,Mega Kick,Earthquake,Crunch,Shadow Ball,58,165/189/95/112/80/58, 0 /255/ 0 /255/ 0 / 0 ,,Brave,321/372/186/219/156/113,113
+6,417,Cradily,Suction Cups,Leftovers,Giga Drain,Rock Slide,Barrier,Confuse Ray,57,182/101/152/101/148/57,170/ 0 /170/ 0 /170/ 0 ,,Relaxed,355/198/299/198/292/109,109
+7,10,Kakuna,Shed Skin,Lax Incense,Harden,---,---,---,55,152/45/70/45/77/55,255/ 0 / 0 / 0 /255/ 0 ,,Bashful,294/86/136/86/149/106,106
+8,16,Tyrogue,Guts,Focus Band,Mach Punch,Protect,Double Team,Facade,55,142/87/55/55/55/55,255/255/ 0 / 0 / 0 / 0 ,,Docile,274/169/106/106/106/106,106
+5,83,Machop,Guts,Scope Lens,Seismic Toss,Revenge,Rock Tomb,Scary Face,55,177/145/70/49/55/55,255/255/ 0 / 0 / 0 / 0 ,,Adamant,344/284/136/95/106/106,106
+6,86,Numel,Oblivious,Lax Incense,Ember,Magnitude,Rock Tomb,Sandstorm,55,167/112/60/85/65/55,255/255/ 0 / 0 / 0 / 0 ,,Hardy,324/219/116/166/126/106,106
+7,105,Cubone,Rock Head / Lightningrod,Soft Sand,Bone Club,Headbutt,Brick Break,Aerial Ace,55,157/102/115/60/70/55,255/255/ 0 / 0 / 0 / 0 ,,Hardy,304/199/226/116/136/106,106
+8,108,Clefairy,Cute Charm,Lax Incense,Follow Me,Return,Encore,Sing,55,177/106/61/80/85/55,255/255/ 0 / 0 / 0 / 0 ,,Lonely,344/207/118/156/166/106,106
+5,126,Cacnea,Sand Veil,Sitrus Berry,Needle Arm,Faint Attack,Cotton Spore,Sand-Attack,55,157/137/60/105/60/55,255/255/ 0 / 0 / 0 / 0 ,,Quirky,304/269/116/206/116/106,106
+6,128,Koffing,Levitate,Poison Barb,Sludge,SmokeScreen,Torment,Haze,55,147/117/115/80/65/55,255/255/ 0 / 0 / 0 / 0 ,,Quirky,284/229/226/156/126/106,106
+7,139,Omanyte,Swift Swim / Shell Armor,Sitrus Berry,Mud Shot,Water Gun,AncientPower,Tickle,55,131/81/120/131/75/55,170/170/ 0 /170/ 0 / 0 ,,Quirky,253/158/236/258/146/106,106
+8,152,Corsola,Hustle / Natural Cure,Sitrus Berry,BubbleBeam,Mirror Coat,Attract,AncientPower,55,151/75/139/76/126/55,170/ 0 /170/ 0 /170/ 0 ,,Impish,293/146/272/149/248/106,106
+5,167,Graveler,Rock Head / Sturdy,Focus Band,Magnitude,Rock Throw,Defense Curl,Brick Break,55,151/150/135/58/86/55,170/170/ 0 / 0 /170/ 0 ,,Adamant,293/294/266/113/168/106,106
+6,272,Graveler,Rock Head / Sturdy,Focus Band,Earthquake,Rock Slide,Brick Break,Counter,55,162/127/135/58/97/55,255/ 0 / 0 / 0 /255/ 0 ,,Adamant,314/248/266/113/189/106,106
+7,389,Quagsire,Damp / Water Absorb,Focus Band,Earthquake,Brick Break,Counter,Mud-Slap,55,170/150/105/76/117/55, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,331/295/206/149/229/106,106
+8,581,Quagsire,Damp / Water Absorb,Quick Claw,Earthquake,Sludge Bomb,Double-Edge,Curse,55,170/150/105/76/117/55, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,331/295/206/149/229/106,106
+5,84,Shellder,Shell Armor,Cheri Berry,Icicle Spear,Supersonic,Clamp,Withdraw,54,137/85/132/97/45/54,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,264/166/259/189/86/104,104
+6,118,Teddiursa,Pickup,Chesto Berry,Secret Power,Fake Tears,Faint Attack,Rest,54,167/132/77/70/70/54,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,324/259/149/136/136/104,104
+7,169,Porygon,Trace,Sitrus Berry,Psybeam,Icy Wind,Recycle,Agility,54,172/80/99/137/95/54,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,334/156/193/269/186/104,104
+8,184,Togetic,Hustle / Serene Grace,Lax Incense,Aerial Ace,Magical Leaf,Wish,Follow Me,54,162/60/150/100/125/54,255/ 0 /255/ 0 / 0 / 0 ,,Relaxed,314/116/295/196/246/104,104
+5,216,Lairon,Sturdy / Rock Head,Metal Coat,Metal Claw,Rock Tomb,Iron Defense,Protect,54,167/110/160/70/112/54,255/ 0 / 0 / 0 /255/ 0 ,,Sassy,324/216/316/136/218/104,104
+6,274,Porygon,Trace,Cheri Berry,Tri Attack,Psychic,Thunder Wave,Recover,54,140/112/90/150/95/54, 0 /255/ 0 /255/ 0 / 0 ,,Quiet,271/219/176/295/186/104,104
+7,289,Togetic,Hustle / Serene Grace,Scope Lens,Return,Sweet Kiss,Aerial Ace,Yawn,54,162/60/150/100/125/54,255/ 0 /255/ 0 / 0 / 0 ,,Relaxed,314/116/295/196/246/104,104
+8,321,Lairon,Sturdy / Rock Head,Sitrus Berry,Earthquake,Iron Tail,Roar,Protect,54,167/110/160/70/112/54,255/ 0 / 0 / 0 /255/ 0 ,,Sassy,324/216/316/136/218/104,104
+5,576,Forretress,Sturdy,Focus Band,Explosion,Earthquake,Giga Drain,Zap Cannon,54,150/131/160/111/101/54, 0 /170/ 0 /170/170/ 0 ,,Quiet,291/258/316/217/198/104,104
+6,186,Wobbuffet,Shadow Tag,Focus Band,Counter,Mirror Coat,Charm,Safeguard,53,286/53/99/48/109/53,170/ 0 /170/ 0 /170/ 0 ,,Careful,563/102/194/91/213/102,102
+5,291,Wobbuffet,Shadow Tag,Focus Band,Counter,Mirror Coat,Encore,Destiny Bond,53,265/53/110/48/121/53, 0 / 0 /255/ 0 /255/ 0 ,,Careful,521/102/215/91/236/102,102
+6,135,Clamperl,Shell Armor,DeepSeaScale,Dive,Toxic,Iron Defense,Double Team,52,131/84/126/94/96/52,170/ 0 /170/ 0 /170/ 0 ,,Docile,253/164/248/184/188/100,100
+5,9,Metapod,Shed Skin,Lax Incense,Harden,---,---,---,50,157/40/75/45/77/50,255/ 0 / 0 / 0 /255/ 0 ,,Bashful,304/76/146/86/149/96,96
+6,19,Seedot,Chlorophyll / Early Bird,Focus Band,Bullet Seed,Bide,Defense Curl,Rollout,50,147/92/70/50/50/50,255/255/ 0 / 0 / 0 / 0 ,,Docile,284/179/136/96/96/96,96
+5,20,Lotad,Swift Swim / Rain Dish,Lax Incense,Rain Dance,Water Pulse,Sunny Day,Mega Drain,50,147/50/50/92/70/50,255/ 0 / 0 /255/ 0 / 0 ,,Docile,284/96/96/179/136/96,96
+6,28,Spinarak,Swarm / Insomnia,Liechi Berry,Signal Beam,Night Shade,Spider Web,Scary Face,50,147/112/60/60/60/50,255/255/ 0 / 0 / 0 / 0 ,,Quirky,284/219/116/116/116/96,96
+7,52,Slakoth,Truant,Leftovers,Yawn,Scratch,Encore,Counter,50,167/112/80/55/55/50,255/255/ 0 / 0 / 0 / 0 ,,Quirky,324/219/156/106/106/96,96
+8,79,Beldum,Clear Body,Choice Band,Take Down,---,---,---,50,147/107/100/55/80/50,255/255/ 0 / 0 / 0 / 0 ,,Hardy,284/209/196/106/156/96,96
+5,123,Aron,Sturdy / Rock Head,Persim Berry,Metal Claw,Aerial Ace,Metal Sound,Roar,50,157/122/120/60/60/50,255/255/ 0 / 0 / 0 / 0 ,,Docile,304/239/236/116/116/96,96
+6,165,Lickitung,Own Tempo / Oblivious,Sitrus Berry,Slam,Brick Break,Lick,Mud-Slap,50,197/107/95/80/95/50,255/255/ 0 / 0 / 0 / 0 ,,Quirky,384/209/186/156/186/96,96
+7,178,Parasect,Effect Spore,Sitrus Berry,Slash,Psybeam,Stun Spore,Flash,50,135/115/132/88/118/50, 0 / 0 /255/ 0 /255/ 0 ,,Rash,261/226/259/171/233/96,96
+8,194,Sudowoodo,Sturdy / Rock Head,Hard Stone,Rock Slide,Faint Attack,Sandstorm,Block,50,177/120/135/50/117/50,255/ 0 / 0 / 0 /255/ 0 ,,Hardy,344/236/266/96/229/96,96
+1,195,Magcargo,Magma Armor / Flame Body,Lax Incense,Rock Slide,Ember,Acid Armor,Sandstorm,50,157/70/126/100/145/50,255/ 0 / 0 / 0 /255/ 0 ,,Gentle,304/136/248/196/284/96,96
+2,209,Sunflora,Chlorophyll,Persim Berry,Petal Dance,Ingrain,Leech Seed,Light Screen,50,182/95/107/125/105/50,255/ 0 /255/ 0 / 0 / 0 ,,Quirky,354/186/209/246/206/96,96
+3,270,Lickitung,Own Tempo / Oblivious,Cheri Berry,Earthquake,Body Slam,Shadow Ball,Rock Slide,50,165/106/116/72/116/50, 0 /170/170/ 0 /170/ 0 ,,Adamant,321/206/228/140/228/96,96
+4,283,Parasect,Effect Spore,Leftovers,Spore,Giga Drain,Dig,Double Team,50,156/103/121/80/133/50,170/ 0 /170/ 0 /170/ 0 ,,Calm,303/203/238/156/261/96,96
+5,299,Sudowoodo,Sturdy / Rock Head,Focus Band,Mega Kick,Earthquake,Low Kick,Selfdestruct,50,177/120/135/50/117/50,255/ 0 / 0 / 0 /255/ 0 ,,Hardy,344/236/266/96/229/96,96
+6,434,Steelix,Rock Head / Sturdy,Sitrus Berry,Earthquake,DragonBreath,Rock Tomb,Roar,50,150/150/220/67/117/50, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,291/295/436/131/229/96,96
+7,461,Snorlax,Immunity / Thick Fat,Leftovers,Facade,Shadow Ball,Attract,Double Team,50,235/178/117/76/130/50, 0 /255/255/ 0 / 0 / 0 ,,Adamant,461/350/229/149/256/96,96
+8,506,Slowbro,Oblivious / Own Tempo,Leftovers,Surf,Ice Beam,Calm Mind,Yawn,50,170/114/130/132/132/50, 0 /255/ 0 / 0 /255/ 0 ,,Modest,331/224/256/259/259/96,96
+9,507,Slowking,Oblivious / Own Tempo,Shell Bell,Yawn,Thunder Wave,Surf,Psychic,50,170/85/132/167/130/50, 0 / 0 /255/255/ 0 / 0 ,,Modest,331/167/259/328/256/96,96
+10,530,Steelix,Rock Head / Sturdy,Leftovers,Earthquake,DragonBreath,Sandstorm,Block,50,150/137/220/75/117/50, 0 /255/ 0 / 0 /255/ 0 ,,Hardy,291/269/436/146/229/96,96
+1,557,Snorlax,Immunity / Thick Fat,Chesto Berry,Earthquake,Rock Slide,Curse,Rest,50,256/143/106/76/151/50,170/ 0 /170/ 0 /170/ 0 ,,Adamant,503/281/208/149/298/96,96
+2,626,Steelix,Rock Head / Sturdy,Quick Claw,Earthquake,Body Slam,Rock Slide,Explosion,50,150/150/220/67/117/50, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,291/295/436/131/229/96,96
+3,653,Snorlax,Immunity / Thick Fat,Quick Claw,Mega Kick,Shadow Ball,Swagger,Psych Up,50,235/143/117/76/162/50, 0 / 0 /255/ 0 /255/ 0 ,,Adamant,461/281/229/149/319/96,96
+4,699,Slowking,Oblivious / Own Tempo,Quick Claw,Psychic,Surf,Ice Beam,Flamethrower,50,170/85/132/167/130/50, 0 / 0 /255/255/ 0 / 0 ,,Modest,331/167/259/328/256/96,96
+5,722,Steelix,Rock Head / Sturdy,Quick Claw,Earthquake,Iron Tail,Double-Edge,Explosion,50,150/150/220/67/117/50, 0 /255/ 0 / 0 /255/ 0 ,,Adamant,291/295/436/131/229/96,96
+6,749,Snorlax,Immunity / Thick Fat,Quick Claw,Double-Edge,Shadow Ball,Brick Break,Curse,50,235/178/117/76/130/50, 0 /255/255/ 0 / 0 / 0 ,,Adamant,461/350/229/149/256/96,96
+7,825,Snorlax,Immunity / Thick Fat,Quick Claw,Mega Kick,Shadow Ball,Brick Break,Counter,50,235/178/117/76/130/50, 0 /255/255/ 0 / 0 / 0 ,,Adamant,461/350/229/149/256/96,96
+8,826,Snorlax,Immunity / Thick Fat,Leftovers,Earthquake,Shadow Ball,Brick Break,Counter,50,235/178/117/76/130/50, 0 /255/255/ 0 / 0 / 0 ,,Adamant,461/350/229/149/256/96,96
+9,827,Snorlax,Immunity / Thick Fat,Quick Claw,Hyper Beam,Shadow Ball,Earthquake,Curse,50,256/143/106/76/151/50,170/ 0 /170/ 0 /170/ 0 ,,Adamant,503/281/208/149/298/96,96
+10,828,Snorlax,Immunity / Thick Fat,Chesto Berry,Return,Shadow Ball,Belly Drum,Rest,50,256/143/106/76/151/50,170/ 0 /170/ 0 /170/ 0 ,,Adamant,503/281/208/149/298/96,96
+5,Anabel Gold,Snorlax,Immunity / Thick Fat,Chesto Berry,Curse,Return,Rest,Shadow Ball,50,267/178/85/77/130/50,252/252/ 0 / 6 / 0 / 0  ,31,Adamant,524/350/166/150/256/96,96
+6,21,Poochyena,Run Away,Petaya Berry,Crunch,Swagger,Roar,Sand-Attack,49,142/75/61/82/50/49,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,274/146/116/159/96/95,95
+5,50,Mareep,Static,Cheri Berry,Shock Wave,Flash,Reflect,Cotton Spore,49,162/60/66/117/65/49,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,314/116/127/229/126/95,95
+6,62,Shroomish,Effect Spore,Miracle Seed,Spore,Bullet Seed,Leech Seed,Headbutt,49,167/60/88/92/80/49,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,324/116/171/179/156/95,95
+5,88,Corphish,Hyper Cutter / Shell Armor,Mystic Water,Crabhammer,Water Pulse,Mud-Slap,Protect,49,150/110/85/102/55/49,255/ 0 / 0 /255/ 0 / 0 ,,Brave,290/215/166/199/106/95,95
+6,472,Quagsire,Damp / Water Absorb,Leftovers,Curse,Attract,Yawn,AncientPower,49,170/105/137/85/128/49, 0 / 0 /255/ 0 /255/ 0 ,,Sassy,331/206/269/166/251/95,95
+5,677,Quagsire,Damp / Water Absorb,Leftovers,Surf,Earthquake,Ice Beam,Amnesia,49,170/126/105/106/117/49, 0 /170/ 0 /170/170/ 0 ,,Sassy,331/248/206/208/228/95,95
+6,36,Wynaut,Shadow Tag,Lax Incense,Encore,Counter,Mirror Coat,Charm,47,170/43/100/39/100/47, 0 / 0 /255/ 0 /255/ 0 ,,Jolly,331/82/195/73/195/90,90
+5,Anabel Silver,Snorlax,Immunity / Thick Fat,Quick Claw,Body Slam,Belly Drum,Yawn,Shadow Ball,47,251/160/82/85/139/47,152/152/ 0 /106/100/0 ,24,Adamant,492/315/159/166/274/89,89
+6,1,Sunkern,Chlorophyll,Lax Incense,Mega Drain,Helping Hand,Sunny Day,Light Screen,45,137/50/55/82/50/45,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,264/96/105/159/96/86,86
+5,23,Makuhita,Thick Fat / Guts,Scope Lens,Fake Out,Seismic Toss,Detect,Whirlwind,45,179/112/50/40/50/45,255/255/ 0 / 0 / 0 / 0 ,,Docile,348/219/96/76/96/86,86
+6,60,Spheal,Thick Fat,NeverMeltIce,Ice Ball,Water Pulse,Hail,Mud-Slap,45,177/60/70/107/70/45,255/ 0 / 0 /255/ 0 / 0 ,,Docile,344/116/136/209/136/86,86
+,73,Snubbull,Intimidate / Run Away,Scope Lens,Bite,Charm,Swagger,Scary Face,45,167/132/77/60/60/45,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,324/259/149/116/116/86,86
+,103,Oddish,Chlorophyll,Pecha Berry,Acid,Stun Spore,Sweet Scent,Moonlight,45,152/102/83/95/85/45,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,294/199/160/186/166/86,86
+,111,Grimer,Stench / Sticky Hold,Pecha Berry,Sludge,Rock Tomb,Acid Armor,Minimize,45,176/100/91/60/91/45,170/ 0 /170/ 0 /170/ 0 ,,Quirky,343/196/178/116/178/86,86
+,134,Rhyhorn,Lightningrod / Rock Head,Focus Band,Rock Blast,Dig,Scary Face,Roar,45,187/137/115/50/50/45,255/255/ 0 / 0 / 0 / 0 ,,Hardy,364/269/226/96/96/86,86
+,151,Nosepass,Sturdy / Magnet Pull,Hard Stone,Rock Slide,Shock Wave,Thunder Wave,Sandstorm,45,137/65/155/65/156/45,255/ 0 / 0 / 0 /255/ 0 ,,Sassy,264/126/306/126/306/86,86
+,300,Magcargo,Magma Armor / Flame Body,Quick Claw,Overheat,Earthquake,Rock Slide,Body Slam,45,157/70/140/110/132/45,255/ 0 / 0 / 0 /255/ 0 ,,Quiet,304/136/276/215/259/86,86
+,314,Sunflora,Chlorophyll,Leftovers,Giga Drain,GrassWhistle,Growth,Double Team,45,182/95/107/138/105/45,255/ 0 /255/ 0 / 0 / 0 ,,Quiet,354/186/209/270/206/86,86
+,379,Dusclops,Pressure,Leftovers,Will-O-Wisp,Seismic Toss,Pain Split,Confuse Ray,45,136/90/188/72/171/45,170/ 0 /170/ 0 /170/ 0 ,,Impish,263/176/371/140/338/86,86
+,410,Slowbro,Oblivious / Own Tempo,Shell Bell,Surf,Rain Dance,Headbutt,Ice Punch,45,202/95/130/132/132/45,255/ 0 / 0 / 0 /255/ 0 ,,Quiet,394/186/256/259/259/86,86
+,411,Slowking,Oblivious / Own Tempo,Leftovers,Psychic,Brick Break,Amnesia,Attract,45,202/95/132/132/130/45,255/ 0 /255/ 0 / 0 / 0 ,,Quiet,394/186/259/259/256/86,86
+,477,Dusclops,Pressure,Leftovers,Toxic,Confuse Ray,Double Team,Protect,45,136/90/188/72/171/45,170/ 0 /170/ 0 /170/ 0 ,,Impish,263/176/371/140/338/86,86
+,571,Dusclops,Pressure,Leftovers,Psych Up,Swagger,Shadow Ball,Earthquake,45,136/99/171/72/171/45,170/ 0 /170/ 0 /170/ 0 ,,Adamant,263/193/338/140/338/86,86
+,602,Slowbro,Oblivious / Own Tempo,Quick Claw,Surf,Psychic,Shadow Ball,Attract,45,170/95/130/167/132/45, 0 / 0 / 0 /255/255/ 0 ,,Quiet,331/186/256/328/259/86,86
+,603,Slowking,Oblivious / Own Tempo,Quick Claw,Psychic,Surf,Ice Beam,Earthquake,45,170/116/121/155/130/45, 0 /170/170/170/ 0 / 0 ,,Quiet,331/228/238/305/256/86,86
+,667,Dusclops,Pressure,Chesto Berry,Double-Edge,Shadow Ball,Curse,Rest,45,147/134/150/72/150/45,255/255/ 0 / 0 / 0 / 0 ,,Adamant,284/262/296/140/296/86,86
+,698,Slowbro,Oblivious / Own Tempo,Quick Claw,Psychic,Surf,Earthquake,Ice Beam,45,170/95/130/152/145/45, 0 / 0 / 0 /255/255/ 0 ,,Sassy,331/186/256/299/284/86,86
+,Lucy Gold,Steelix,Sturdy / Rock Head,BrightPowder,Earthquake,Rock Slide,Explosion,Screech,45,182/116/220/76/117/45,252/ 0 / 0 / 6 /252/ 0  ,31,Brave,354/226/436/147/229/86,86
+,24,Whismur,Soundproof,Cheri Berry,Uproar,Swagger,Body Slam,SmellingSalt,43,171/103/47/71/43/43,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,332/201/90/138/82/82,82
+,141,Lileep,Suction Cups,Lax Incense,AncientPower,Acid,Ingrain,Confuse Ray,43,173/93/97/81/107/43,255/255/ 0 / 0 / 0 / 0 ,,Docile,336/181/190/158/210/82,82
+,2,Azurill,Thick Fat / Huge Power,Cheri Berry,Water Pulse,Attract,Sing,Charm,40,157/40/60/79/54/40,255/ 0 / 0 /255/ 0 / 0 ,,Rash,304/76/116/152/104/76,76
+,5,Wurmple,Shield Dust,Lax Incense,Tackle,String Shot,Poison Sting,---,40,152/97/55/40/50/40,255/255/ 0 / 0 / 0 / 0 ,,Quirky,294/189/106/76/96/76,76
+,17,Sentret,Run Away / Keen Eye,King's Rock,Quick Attack,Follow Me,Helping Hand,Assist,40,142/98/54/55/65/40,255/255/ 0 / 0 / 0 / 0 ,,Docile,274/191/104/106/126/76,76
+,53,Paras,Effect Spore,Sitrus Berry,Spore,Leech Life,Slash,Light Screen,40,142/90/83/97/75/40,255/ 0 / 0 /255/ 0 / 0 ,,Relaxed,274/176/160/189/146/77,77
+,27,Togepi,Hustle / Serene Grace,Lax Incense,Return,Yawn,Wish,Sweet Kiss,36,142/72/94/60/85/36,255/255/ 0 / 0 / 0 / 0 ,,Relaxed,274/139/182/116/166/68,68
+,31,Slugma,Magma Armor / Flame Body,Sitrus Berry,Ember,Rock Slide,Yawn,Body Slam,36,136/60/81/90/89/36,170/ 0 /170/ 0 /170/ 0 ,,Sassy,263/116/158/176/173/68,68
+,44,Jigglypuff,Cute Charm,Lax Incense,Sing,Wish,Mimic,DoubleSlap,36,211/65/67/65/66/36,170/ 0 /170/ 0 /170/ 0 ,,Relaxed,413/126/129/126/128/68,68
+,71,Geodude,Rock Head / Sturdy,Focus Band,Magnitude,Rock Blast,Strength,Protect,36,147/145/120/50/50/36,255/255/ 0 / 0 / 0 / 0 ,,Brave,284/284/236/96/96/68,68
+,253,Torkoal,White Smoke,Sitrus Berry,Ember,Fire Spin,SmokeScreen,Amnesia,36,177/105/176/105/122/36,255/ 0 / 0 / 0 /255/ 0 ,,Relaxed,344/206/347/206/239/68,68
+,358,Torkoal,White Smoke,White Herb,Overheat,Body Slam,SmokeScreen,Protect,36,177/105/160/105/134/36,255/ 0 / 0 / 0 /255/ 0 ,,Sassy,344/206/316/206/262/68,68
+,12,Silcoon,Shed Skin,Lax Incense,Harden,---,---,---,35,157/55/75/45/77/35,255/ 0 / 0 / 0 /255/ 0 ,,Bashful,304/106/146/86/149/66,66
+,13,Cascoon,Shed Skin,Lax Incense,Harden,---,---,---,35,157/55/75/45/77/35,255/ 0 / 0 / 0 /255/ 0 ,,Bashful,304/106/146/86/149/66,66
+,14,Igglybuff,Cute Charm,Focus Band,Sweet Kiss,Sing,Attract,Seismic Toss,35,197/82/35/60/40/35,255/255/ 0 / 0 / 0 / 0 ,,Docile,384/159/66/116/76/66,66
+,15,Wooper,Damp / Water Absorb,Sitrus Berry,Yawn,Dig,Water Pulse,Rain Dance,35,162/97/65/45/45/35,255/255/ 0 / 0 / 0 / 0 ,,Docile,314/189/126/86/86/66,66
+,18,Cleffa,Cute Charm,Lax Incense,Sweet Kiss,Sing,Attract,Metronome,35,157/45/48/97/75/35,255/ 0 / 0 /255/ 0 / 0 ,,Serious,304/86/92/189/146/66,66
+,58,Pineco,Sturdy,Focus Band,Selfdestruct,Take Down,Reflect,Light Screen,35,157/117/110/55/55/35,255/255/ 0 / 0 / 0 / 0 ,,Quirky,304/229/216/106/106/66,66
+,100,Slowpoke,Oblivious / Own Tempo,Sitrus Berry,Confusion,Disable,Water Pulse,Yawn,31,197/94/85/92/60/31,255/ 0 / 0 /255/ 0 / 0 ,,Brave,384/182/166/179/116/59,59
+,59,Trapinch,Hyper Cutter / Arena Trap,Lax Incense,Toxic,Dig,Sandstorm,Sand-Attack,30,152/152/65/65/65/30,255/255/ 0 / 0 / 0 / 0 ,,Serious,294/299/126/126/126/56,56
+,529,Shuckle,Sturdy,Leftovers,Sandstorm,Dig,Flash,Double Team,25,95/30/282/27/310/25, 0 / 0 /255/ 0 /255/ 0 ,,Careful,181/56/559/50/614/46,46
+,625,Shuckle,Sturdy,Leftovers,Substitute,Attract,Toxic,Double Team,25,95/30/282/27/310/25, 0 / 0 /255/ 0 /255/ 0 ,,Careful,181/56/559/50/614/46,46
+,721,Shuckle,Sturdy,Chesto Berry,Toxic,Double Team,Wrap,Rest,25,95/30/282/27/310/25, 0 / 0 /255/ 0 /255/ 0 ,,Careful,181/56/559/50/614/46,46
+,433,Shuckle,Sturdy,Chesto Berry,Rollout,Defense Curl,Sleep Talk,Rest,22,95/33/282/30/282/22, 0 / 0 /255/ 0 /255/ 0 ,,Brave,181/61/559/56/559/41,41
+,Lucy Silver,Shuckle,Sturdy,Chesto Berry,Toxic,Sandstorm,Protect,Rest,18,119/20/267/36/274/18,252/ 0 / 0 /106/252/ 0  ,16,Bold,229/36/529/67/544/31,31
